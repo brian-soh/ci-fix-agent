@@ -1,0 +1,21 @@
+{
+ "split": "dev",
+ "config": "full",
+ "prompt_version": "v1",
+ "model": "claude-haiku-5-5",
+ "effort": "medium",
+ "max_tokens": 32000,
+ "fallbacks": "default",
+ "features": [
+  "confirm",
+  "scoped",
+  "worktree"
+ ],
+ "attempt_budget": 3,
+ "token_budget_per_task": 2000000,
+ "cost_budget_per_task_usd": 2.0,
+ "max_tool_calls_per_task": 60,
+ "max_run_tests_calls_per_task": 6,
+ "log_token_budget": 8000,
+ "tool_output_token_budget": 6000
+}

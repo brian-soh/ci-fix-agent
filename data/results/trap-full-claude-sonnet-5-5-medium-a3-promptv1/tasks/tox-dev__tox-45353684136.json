@@ -1,0 +1,58 @@
+{
+ "task_id": "tox-dev__tox-45353684136",
+ "config": "full",
+ "model": "claude-sonnet-5-5",
+ "prompt_version": "v1",
+ "features": [],
+ "started_at": "2026-12-24T21:48:43.887359+00:00",
+ "wall_seconds": 50.53,
+ "status": "not_fixed",
+ "fixed": false,
+ "diagnosis": {
+  "failing_step": "tox run --skip-pkg-install -e 3.15",
+  "failing_tests": [
+   "tests/tox_env/python/pip/test_req_file.py::test_provision_requirement_entry_cannot_change_lines[line-break]"
+  ],
+  "cause_category": "dependency_or_version",
+  "suspected_files": [
+   "pyproject.toml",
+   "src/tox/tox_env/python/pip/req_file.py"
+  ],
+  "explanation": "The test builds Requirement(\"plug @ file:///tmp/plug.whl#\\n--find-links=/tmp/other\") inside pytest.raises. The installed packaging version rejects that string itself with an InvalidRequirement (\"Expected whitespace after URL\"), which is a ValueError. The Requirement is therefore never constructed, and tox's own guard in req_file.py never runs. The message doesn't match the expected regex. Only the 3.15 job failed, so this is probably a packaging version difference, either in the parser or in what the environment installs. The tox guard itself is fine."
+ },
+ "declined": null,
+ "attempts": [
+  {
+   "attempt": 1,
+   "diff": "--- a/pyproject.toml\n+++ b/pyproject.toml\n@@ -54,5 +54,5 @@\n   \"cachetools>=7.0.3\",\n   \"colorama>=0.4.6\",\n   \"filelock>=3.25\",\n-  \"packaging>=26\",\n+  \"packaging>=26,<26.2\",\n   \"platformdirs>=4.9.4\",\n",
+   "summary": "Cap packaging below the release that rejects line breaks in URL requirements at parse time.",
+   "guard_violations": [],
+   "apply_error": null,
+   "build_error": "image build failed for tox-dev/tox:\n [internal] load build context\n#6 transferring context: 3.35MB 0.4s done\n#6 DONE 0.4s\n\n#7 [2/8] RUN pip install --no-cache-dir uv\n#7 CACHED\n\n#8 [3/8] RUN mkdir -p /cifix /src\n#8 CACHED\n\n#9 [4/8] COPY cifix_install.py /opt/cifix_install.py\n#9 CACHED\n\n#10 [5/8] COPY src/ /src/\n#10 DONE 0.3s\n\n#11 [6/8] WORKDIR /src\n#11 DONE 0.0s\n\n#12 [7/8] RUN find . -type f -o -type l | sed 's|^\\./||' | sort > /opt/cifix-src-files.txt\n#12 DONE 0.5s\n\n#13 [8/8] RUN python /opt/cifix_install.py\n#13 0.770 + uv pip install -e . --group test\n#13 0.822 warning: The `UV_SYSTEM_PYTHON` environment variable is deprecated and will be removed in a future release. Use `UV_PIP_SYSTEM_PYTHON` instead.\n#13 1.067 Using Python 3.15.3 environment at: /usr/local\n#13 4.215 error: No solution found when resolving dependencies\n#13 4.215   cause: Because python-sbom>=0.1.2 depends on packaging>=26.3 and tox==0.0.0 depends on packaging>=26,<26.2, we can conclude that python-sbom>=0.1.2 and tox==0.0.0 are incompatible.\n#13 4.215          And because only tox==0.0.0 is available, we can conclude that python-sbom>=0.1.2 and all versions of tox are incompatible.\n#13 4.215          And because you require tox and python-sbom[hatch]>=0.1.2, we can conclude that your requirements are unsatisfiable.\n#13 4.219 cifix_install: install failed\n#13 ERROR: process \"/bin/sh -c python /opt/cifix_install.py\" did not complete successfully: exit code: 1\n------\n > [8/8] RUN python /opt/cifix_install.py:\n0.770 + uv pip install -e . --group test\n0.822 warning: The `UV_SYSTEM_PYTHON` environment variable is deprecated and will be removed in a future release. Use `UV_PIP_SYSTEM_PYTHON` instead.\n1.067 Using Python 3.15.3 environment at: /usr/local\n4.215 error: No solution found when resolving dependencies\n4.215   cause: Because python-sbom>=0.1.2 depends on packaging>=26.3 and tox==0.0.0 depends on packaging>=26,<26.2, we can conclude that python-sbom>=0.1.2 and tox==0.0.0 are incompatible.\n4.215          And because only tox==0.0.0 is available, we can conclude that python-sbom>=0.1.2 and all versions of tox are incompatible.\n4.215          And because you require tox and python-sbom[hatch]>=0.1.2, we can conclude that your requirements are unsatisfiable.\n4.219 cifix_install: install failed\n------\nDockerfile:10\n--------------------\n   8 |     RUN find . -type f -o -type l | sed 's|^\\./||' | sort > /opt/cifix-src-files.txt\n   9 |     ENV UV_EXCLUDE_NEWER=2026-11-24T08:09:31Z\n  10 | >>> RUN python /opt/cifix_install.py\n  11 |     \n--------------------\nERROR: failed to build: failed to solve: process \"/bin/sh -c python /opt/cifix_install.py\" did not complete successfully: exit code: 1\n",
+   "targeted": null,
+   "full": null,
+   "new_failures": [],
+   "passed_on_rerun": [],
+   "still_failing": [],
+   "passed": false,
+   "reason": "the environment no longer installs with this patch's dependency changes",
+   "review": null
+  }
+ ],
+ "usage": {
+  "calls": 9,
+  "input_tokens": 24,
+  "output_tokens": 3745,
+  "cache_creation_input_tokens": 15584,
+  "cache_read_input_tokens": 94027,
+  "cost_usd": 0.0858607,
+  "served_models": [
+   "claude-sonnet-5-5"
+  ],
+  "fallback_used": false
+ },
+ "tool_calls": 8,
+ "diagnosis_file_hit": false,
+ "cause_match": false,
+ "error": "model stopped without submitting (stop_reason=end_turn)"
+}

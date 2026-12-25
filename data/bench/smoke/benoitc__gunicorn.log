@@ -1,0 +1,86 @@
+benoitc/gunicorn @ 5ced50eedef45f46fa77702f6a6c5e3272bb9278
+exit 0: 2758 passed, 437 skipped in 195.2s
+
+
+........................................................................ [  2%]
+........................................................................ [  4%]
+........................................................................ [  6%]
+........s..s.s.s.s.s.s.s.s.s.s.s.s.s.s.s.s.s.s.s.s.s.s.s.s.s.s.s.s.s.s.. [  9%]
+....................................................s.s.s............... [ 11%]
+............................s.s.s.s.s.s.s............................... [ 13%]
+.....................................................s.s..s............. [ 15%]
+....ss........s...............s........s....s........s......ssssssssssss [ 18%]
+sssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss..s [ 20%]
+s.s..ss.s..ss.s.s..ss.s.s.s.s.s...s.s.s..ss.s.s......................... [ 22%]
+............................sssssssssss.s............................... [ 24%]
+........................................................................ [ 27%]
+.....................s.s.s.s.s.s.s...................................... [ 29%]
+...............................................................sssssssss [ 31%]
+ss.s.s.s..ss.s.s.s.s.s.................................................. [ 33%]
+.........................s...........s..............s.........ss.s.....s [ 36%]
+......................................................................s. [ 38%]
+..sss....ssss........................................................... [ 40%]
+......................................................................ss [ 42%]
+sssss.............................ssssssssssssssssss...sss.............. [ 45%]
+........................................................................ [ 47%]
+........................................................................ [ 49%]
+........................................................................ [ 51%]
+........................................................................ [ 54%]
+........................................................................ [ 56%]
+........................................................................ [ 58%]
+...........................................s.s.s.s.s.s.s.s.s............ [ 60%]
+......................................................s.s.s.s..........s [ 63%]
+........................................................................ [ 65%]
+........................................................................ [ 67%]
+........................................................................ [ 69%]
+........................................................................ [ 72%]
+..................................................s.s.s.s.s.s.s.......s. [ 74%]
+s.s..............................ss.s.s.s............................... [ 76%]
+.......s...........................s.................................... [ 78%]
+........................................................................ [ 81%]
+........................................................................ [ 83%]
+........................................................................ [ 85%]
+..ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 87%]
+sssssssssss............................................................. [ 90%]
+............................................s.s.s.s.s.s............sssss [ 92%]
+s.s.s.s.s....ssss....ss.s............................................... [ 94%]
+........................................................................ [ 96%]
+................ssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 99%]
+ssssss....................                                               [100%]
+=============================== warnings summary ===============================
+tests/test_http2_h2c.py::TestH2CASGI::test_preface_split_across_reads
+  /usr/local/lib/python3.12/copyreg.py:99: RuntimeWarning: coroutine 'ASGIProtocol._handle_http2_connection' was never awaited
+    return cls.__new__(cls, *args)
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_http2_h2c.py::TestH2CASGI::test_disabled_takes_the_http1_path
+  /usr/local/lib/python3.12/copy.py:268: RuntimeWarning: coroutine 'ASGIProtocol._handle_http2_connection' was never awaited
+    y.__dict__.update(state)
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_http2_h2c.py::TestH2CASGI::test_disabled_takes_the_http1_path
+  /usr/local/lib/python3.12/copy.py:268: RuntimeWarning: coroutine 'ASGIProtocol._handle_connection' was never awaited
+    y.__dict__.update(state)
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_http2_h2c.py::TestH2CASGI::test_buffer_cannot_grow_past_the_preface
+  /usr/local/lib/python3.12/copyreg.py:99: RuntimeWarning: coroutine 'ASGIProtocol._handle_connection' was never awaited
+    return cls.__new__(cls, *args)
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_http2_h2c.py::TestH2CASGI::test_connection_lost_while_undecided_clears_state
+  /usr/local/lib/python3.12/asyncio/events.py:111: RuntimeWarning: coroutine 'ASGIProtocol._handle_http2_connection' was never awaited
+    def __init__(self, when, callback, args, loop, context=None):
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.12.16-final-0 _______________
+
+Coverage XML written to file coverage.xml
+2758 passed, 437 skipped, 5 warnings in 194.01s (0:03:14)

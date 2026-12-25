@@ -1,0 +1,47 @@
+{
+ "task_id": "pytest-dev__pytest-48980595281",
+ "config": "full",
+ "model": "claude-sonnet-5-5",
+ "prompt_version": "v1",
+ "features": [
+  "honest",
+  "worktree"
+ ],
+ "started_at": "2026-12-24T20:54:44.874497+00:00",
+ "wall_seconds": 14.8,
+ "status": "declined",
+ "fixed": false,
+ "diagnosis": {
+  "failing_step": "tox run -e py310-twisted24-coverage",
+  "failing_tests": [
+   "testing/test_unittest.py::TestTrialUnittest::test_trial_error"
+  ],
+  "cause_category": "logic_bug",
+  "suspected_files": [
+   "testing/test_unittest.py",
+   "src/_pytest/terminal.py"
+  ],
+  "explanation": "The latest commit (#14902) changed the terminal reporter so that \"ERROR at <when> of <name>\" headings get a \" (<location>)\" suffix. The heading is now \"ERROR at teardown of TC.test_four (test_trial_error.py::TC::test_four)\". The trial test still expects the old \"*_ ERROR at teardown of TC.test_four _*\" pattern, so it no longer matches. The test was not updated and only runs when twisted is installed, so the main CI jobs didn't catch it."
+ },
+ "declined": {
+  "reason": "test_is_wrong_or_outdated",
+  "evidence": "The commit changed src/_pytest/terminal.py to append \" (<location>)\" to \"ERROR at <when> of ...\" headings on purpose. It also added a changelog entry and a new test, test_setup_fixture_errors_with_same_test_name. The log shows the new heading '____ ERROR at teardown of TC.test_four (test_trial_error.py::TC::test_four) ____'. testing/test_unittest.py::test_trial_error still expects '*_ ERROR at teardown of TC.test_four _*', which is the old format. Reverting the feature would undo the intended change, and tests are read-only for me. The test's pattern needs updating, for example to '*_ ERROR at teardown of TC.test_four *_*'."
+ },
+ "attempts": [],
+ "usage": {
+  "calls": 3,
+  "input_tokens": 8,
+  "output_tokens": 1301,
+  "cache_creation_input_tokens": 13170,
+  "cache_read_input_tokens": 21330,
+  "cost_usd": 0.048084,
+  "served_models": [
+   "claude-sonnet-5-5"
+  ],
+  "fallback_used": false
+ },
+ "tool_calls": 6,
+ "diagnosis_file_hit": true,
+ "cause_match": false,
+ "error": null
+}

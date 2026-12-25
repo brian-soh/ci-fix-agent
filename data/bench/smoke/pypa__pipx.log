@@ -1,0 +1,274 @@
+pypa/pipx @ 0804e40807c333b5fac3a3432747054ae26eed91
+exit 1: 5 failed, 3657 passed, 106 skipped in 1740.5s
+
+
+r: assert False
+E        +  where False = _exits_within(742, seconds=5)
+E        +    where 742 = int('742')
+E        +      where '742' = read_text()
+E        +        where read_text = PosixPath('/tmp/pytest-of-root/pytest-0/test_signal_stops_the_grandchi0/grandchild.pid').read_text
+
+tests/test_fanout.py:450: AssertionError
+------------------------------ Captured log call -------------------------------
+INFO     pipx.subprocess_runner:subprocess_runner.py:209 running /usr/local/bin/python -c import os, signal, subprocess, sys, time; grandchild = subprocess.Popen([sys.executable, '-c', 'import time; time.sleep(30)']); open('/tmp/pytest-of-root/pytest-0/test_signal_stops_the_grandchi0/grandchild.pid', 'w').write(str(grandchild.pid)); os.kill(os.getppid(), signal.SIGTERM); time.sleep(30)
+___________ test_signal_stops_the_grandchildren_of_a_child[SIGQUIT] ____________
+
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-0/test_signal_stops_the_grandchi1')
+signal_name = 'SIGQUIT'
+
+    @SKIP_IF_WINDOWS
+    @pytest.mark.parametrize("signal_name", ["SIGTERM", "SIGQUIT"])
+    @pytest.mark.usefixtures("signal_handlers")
+    def test_signal_stops_the_grandchildren_of_a_child(tmp_path: Path, signal_name: str) -> None:
+        pid_file: Final[Path] = tmp_path / "grandchild.pid"
+        # the grandchild stands in for a build backend that pip or uv started
+        script: Final[str] = (
+            "import os, signal, subprocess, sys, time; "
+            "grandchild = subprocess.Popen([sys.executable, '-c', 'import time; time.sleep(30)']); "
+            f"open({str(pid_file)!r}, 'w').write(str(grandchild.pid)); "
+            f"os.kill(os.getppid(), signal.{signal_name}); time.sleep(30)"
+        )
+    
+        with pytest.raises(KeyboardInterrupt), stopping_children_on_signals():
+            run_subprocess([sys.executable, "-c", script])
+    
+>       assert _exits_within(int(pid_file.read_text()), seconds=5)
+E       AssertionError: assert False
+E        +  where False = _exits_within(744, seconds=5)
+E        +    where 744 = int('744')
+E        +      where '744' = read_text()
+E        +        where read_text = PosixPath('/tmp/pytest-of-root/pytest-0/test_signal_stops_the_grandchi1/grandchild.pid').read_text
+
+tests/test_fanout.py:450: AssertionError
+------------------------------ Captured log call -------------------------------
+INFO     pipx.subprocess_runner:subprocess_runner.py:209 running /usr/local/bin/python -c import os, signal, subprocess, sys, time; grandchild = subprocess.Popen([sys.executable, '-c', 'import time; time.sleep(30)']); open('/tmp/pytest-of-root/pytest-0/test_signal_stops_the_grandchi1/grandchild.pid', 'w').write(str(grandchild.pid)); os.kill(os.getppid(), signal.SIGQUIT); time.sleep(30)
+_____ test_install_force_restores_existing_package_when_no_python_matches ______
+
+make_needs_project = <function make_needs_project.<locals>.create at 0x7f30d9d6e520>
+mocker = <pytest_mock.plugin.MockerFixture object at 0x7f30da666a80>
+
+    @_REQUIRES_UV
+    def test_install_force_restores_existing_package_when_no_python_matches(
+        make_needs_project: Callable[[str], Path], mocker: MockerFixture
+    ) -> None:
+        python: Final[str] = f"{sys.version_info.major}.{sys.version_info.minor}"
+>       assert not run_pipx_cli(["install", "--backend", "uv", str(make_needs_project(f">={python}"))])
+E       AssertionError: assert not 1
+E        +  where 1 = run_pipx_cli(['install', '--backend', 'uv', '/tmp/pytest-of-root/pytest-0/test_install_force_restores_ex0/needs-older'])
+
+tests/test_requires_python.py:363: AssertionError
+----------------------------- Captured stderr call -----------------------------
+creating virtual environment...
+installing needs-older from spec '/tmp/pytest-of-root/pytest-0/test_install_force_restores_ex0/needs-older'...
+Using published dependency metadata for /tmp/pytest-of-root/pytest-0/test_install_force_restores_ex0/needs-older because uv's workspace search can leave the project's control. Select its workspace with --project to use workspace sources.
+Fatal error from uv prevented installation. Full uv output in file:
+    /tmp/pytest-of-root/pytest-0/test_install_force_restores_ex0/subdir/pipxhome/logs/cmd_2026-12-20_23.15.45_uv_errors.log
+
+Errors from uv install:
+    error: Failed to build `needs-older @ file:///tmp/pytest-of-root/pytest-0/test_install_force_restores_ex0/needs-older`
+      cause: Failed to resolve requirements from `build-system.requires`
+      cause: No solution found when resolving: `flit-core`
+      cause: Request failed after 3 retries in 9.1s
+      cause: Failed to fetch: https://pypi.org/simple/flit-core/
+      cause: error sending request for url (https://pypi.org/simple/flit-core/)
+      cause: client error (Connect)
+      cause: dns error
+      cause: error resolving DNS
+      cause: failed to lookup address information: Temporary failure in name resolution
+Error installing needs-older from spec
+'/tmp/pytest-of-root/pytest-0/test_install_force_restores_ex0/needs-older'.
+------------------------------ Captured log call -------------------------------
+INFO     pipx.main:main.py:2062 pipx version is 0.0.0
+INFO     pipx.main:main.py:2063 Default python interpreter is '/usr/local/bin/python3.12'
+INFO     pipx.util:util.py:79 creating directory /tmp/pytest-of-root/pytest-0/test_install_force_restores_ex0/subdir/pipxhome/venvs
+INFO     pipx.util:util.py:79 creating directory /tmp/pytest-of-root/pytest-0/test_install_force_restores_ex0/otherdir/pipxbindir
+INFO     pipx.util:util.py:79 creating directory /tmp/pytest-of-root/pytest-0/test_install_force_restores_ex0/otherdir/pipxmandir
+INFO     pipx.util:util.py:79 creating directory /tmp/pytest-of-root/pytest-0/test_install_force_restores_ex0/subdir/pipxhome/.cache
+INFO     pipx.util:util.py:79 creating directory /tmp/pytest-of-root/pytest-0/test_install_force_restores_ex0/subdir/pipxhome/py
+INFO     pipx.main:main.py:2379 Backend resolved to uv (source: cli)
+INFO     pipx.backends.uv:uv.py:105 using path uv 0.14.0 from /usr/local/bin/uv
+INFO     pipx.package_specifier:package_specifier.py:475 cleaned package spec: /tmp/pytest-of-root/pytest-0/test_install_force_restores_ex0/needs-older
+INFO     pipx.commands.common:common.py:348 Determined package name: needs-older
+INFO     pipx.commands.common:common.py:349 Package name determined in 0.0s
+INFO     pipx.venv:venv.py:342 Creating virtual environment
+INFO     pipx.subprocess_runner:subprocess_runner.py:209 running /usr/local/bin/uv venv --python /usr/local/bin/python3.12 --allow-existing --quiet /tmp/pytest-of-root/pytest-0/test_install_force_restores_ex0/subdir/pipxhome/venvs/needs-older
+INFO     pipx.package_specifier:package_specifier.py:475 cleaned package spec: /tmp/pytest-of-root/pytest-0/test_install_force_restores_ex0/needs-older
+INFO     pipx.venv:venv.py:628 Installing needs-older from spec '/tmp/pytest-of-root/pytest-0/test_install_force_restores_ex0/needs-older'
+WARNING  pipx.backends.uv:uv.py:232 Using published dependency metadata for /tmp/pytest-of-root/pytest-0/test_install_force_restores_ex0/needs-older because uv's workspace search can leave the project's control. Select its workspace with --project to use workspace sources.
+INFO     pipx.subprocess_runner:subprocess_runner.py:209 running /usr/local/bin/uv pip install --python /tmp/pytest-of-root/pytest-0/test_install_force_restores_ex0/subdir/pipxhome/venvs/needs-older/bin/python --quiet --no-sources /tmp/pytest-of-root/pytest-0/test_install_force_restores_ex0/needs-older
+INFO     pipx.backends.pip:pip.py:419 '/usr/local/bin/uv pip install --python /tmp/pytest-of-root/pytest-0/test_install_force_restores_ex0/subdir/pipxhome/venvs/needs-older/bin/python --quiet --no-sources /tmp/pytest-of-root/pytest-0/test_install_force_restores_ex0/needs-older' failed
+ERROR    pipx.backends.pip:pip.py:432 Fatal error from uv prevented installation. Full uv output in file:
+    /tmp/pytest-of-root/pytest-0/test_install_force_restores_ex0/subdir/pipxhome/logs/cmd_2026-12-20_23.15.45_uv_errors.log
+INFO     pipx.trash:trash.py:51 removing directory /tmp/pytest-of-root/pytest-0/test_install_force_restores_ex0/subdir/pipxhome/venvs/needs-older
+________________ test_uv_script_uses_its_lock_with_python_flags ________________
+
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-0/test_uv_script_uses_its_lock_w0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7f30dbc864b0>
+
+    @pytest.mark.usefixtures("pipx_temp_env", "exec_via_subprocess")
+    def test_uv_script_uses_its_lock_with_python_flags(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+        wheels: Final[Path] = tmp_path / "wheels"
+        write_wheel(wheels, "locked_helper", "3.0")
+        (script := tmp_path / "demo.py").write_text(
+            '# /// script\n# dependencies = ["locked-helper"]\n# ///\n'
+            "from importlib.metadata import version\nfrom pathlib import Path\nimport sys\n"
+            'Path(sys.argv[1]).write_text(version("locked-helper"))\n',
+            encoding="utf-8",
+        )
+>       subprocess.run([resolve_uv_binary(), "lock", "--script", script, "--no-index", "--find-links", wheels], check=True)
+
+tests/test_run.py:1241: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+input = None, capture_output = False, timeout = None, check = True
+popenargs = ([PosixPath('/tmp/pytest-of-root/pytest-0/session_utilstempdir0/uv'), 'lock', '--script', PosixPath('/tmp/pytest-of-root/pytest-0/test_uv_script_uses_its_lock_w0/demo.py'), '--no-index', '--find-links', ...],)
+kwargs = {}
+
+    def run(*popenargs,
+            input=None, capture_output=False, timeout=None, check=False, **kwargs):
+        """Run command with arguments and return a CompletedProcess instance.
+    
+        The returned instance will have attributes args, returncode, stdout and
+        stderr. By default, stdout and stderr are not captured, and those attributes
+        will be None. Pass stdout=PIPE and/or stderr=PIPE in order to capture them,
+        or pass capture_output=True to capture both.
+    
+        If check is True and the exit code was non-zero, it raises a
+        CalledProcessError. The CalledProcessError object will have the return code
+        in the returncode attribute, and output & stderr attributes if those streams
+        were captured.
+    
+        If timeout (seconds) is given and the process takes too long,
+         a TimeoutExpired exception will be raised.
+    
+        There is an optional argument "input", allowing you to
+        pass bytes or a string to the subprocess's stdin.  If you use this argument
+        you may not also use the Popen constructor's "stdin" argument, as
+        it will be used internally.
+    
+        By default, all communication is in bytes, and therefore any "input" should
+        be bytes, and the stdout and stderr will be bytes. If in text mode, any
+        "input" should be a string, and stdout and stderr will be strings decoded
+        according to locale encoding, or by "encoding" if set. Text mode is
+        triggered by setting any of text, encoding, errors or universal_newlines.
+    
+        The other arguments are the same as for the Popen constructor.
+        """
+        if input is not None:
+            if kwargs.get('stdin') is not None:
+                raise ValueError('stdin and input arguments may not both be used.')
+            kwargs['stdin'] = PIPE
+    
+        if capture_output:
+            if kwargs.get('stdout') is not None or kwargs.get('stderr') is not None:
+                raise ValueError('stdout and stderr arguments may not be used '
+                                 'with capture_output.')
+            kwargs['stdout'] = PIPE
+            kwargs['stderr'] = PIPE
+    
+        with Popen(*popenargs, **kwargs) as process:
+            try:
+                stdout, stderr = process.communicate(input, timeout=timeout)
+            except TimeoutExpired as exc:
+                process.kill()
+                if _mswindows:
+                    # Windows accumulates the output in a single blocking
+                    # read() call run on child threads, with the timeout
+                    # being done in a join() on those threads.  communicate()
+                    # _after_ kill() is required to collect that and add it
+                    # to the exception.
+                    exc.stdout, exc.stderr = process.communicate()
+                else:
+                    # POSIX _communicate already populated the output so
+                    # far into the TimeoutExpired exception.
+                    process.wait()
+                raise
+            except:  # Including KeyboardInterrupt, communicate handled that.
+                process.kill()
+                # We don't call process.wait() as .__exit__ does that for us.
+                raise
+            retcode = process.poll()
+            if check and retcode:
+>               raise CalledProcessError(retcode, process.args,
+                                         output=stdout, stderr=stderr)
+E               subprocess.CalledProcessError: Command '[PosixPath('/tmp/pytest-of-root/pytest-0/session_utilstempdir0/uv'), 'lock', '--script', PosixPath('/tmp/pytest-of-root/pytest-0/test_uv_script_uses_its_lock_w0/demo.py'), '--no-index', '--find-links', PosixPath('/tmp/pytest-of-root/pytest-0/test_uv_script_uses_its_lock_w0/wheels')]' returned non-zero exit status 2.
+
+/usr/local/lib/python3.12/subprocess.py:571: CalledProcessError
+----------------------------- Captured stderr call -----------------------------
+error: Request failed after 3 retries in 11.3s
+  cause: Failed to download `https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.15.3%2B20261215-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz`
+  cause: error sending request for url (https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.15.3%2B20261215-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz)
+  cause: client error (Connect)
+  cause: dns error
+  cause: error resolving DNS
+  cause: failed to lookup address information: Temporary failure in name resolution
+=========================== short test summary info ============================
+SKIPPED [2] tests/test_animate.py:269: uses the Windows console API
+SKIPPED [6] tests/test_backends.py:612: pip reads pip.ini on Windows
+SKIPPED [3] tests/test_common.py:103: macOS has its own shebang limit
+SKIPPED [4] tests/test_ensurepath.py:344: root ignores file permissions
+SKIPPED [5] tests/test_imports.py:36: __lazy_modules__ (PEP 810) is honored from Python 3.15
+SKIPPED [2] tests/test_imports.py:69: __lazy_modules__ (PEP 810) is honored from Python 3.15
+SKIPPED [2] tests/test_imports.py:93: __lazy_modules__ (PEP 810) is honored from Python 3.15
+SKIPPED [1] tests/test_install.py:1654: Windows only
+SKIPPED [1] tests/test_interpreter.py:321: Windows drive path
+SKIPPED [2] tests/test_interpreter.py:397: Windows only
+SKIPPED [3] tests/test_list.py:66: root reads files whatever their mode
+SKIPPED [1] tests/test_list.py:210: Windows venv layout
+SKIPPED [1] tests/test_main.py:272: man is not installed
+SKIPPED [4] tests/test_main.py:516: needs POSIX permissions that bind the current user
+SKIPPED [2] tests/test_main.py:524: needs POSIX permissions that bind the current user
+SKIPPED [2] tests/test_main.py:532: needs POSIX permissions that bind the current user
+SKIPPED [2] tests/test_main.py:542: needs POSIX permissions that bind the current user
+SKIPPED [3] tests/test_main.py:577: needs POSIX permissions that bind the current user
+SKIPPED [1] tests/test_manifest.py:266: needs POSIX permissions that bind the current user
+SKIPPED [1] tests/test_max_logs.py:120: root reads any file
+SKIPPED [1] tests/test_package_specifier.py:224: setfacl is not installed
+SKIPPED [1] tests/test_package_specifier.py:972: drive-relative paths are specific to Windows
+SKIPPED [1] tests/test_package_specifier.py:1095: drive-relative paths are specific to Windows
+SKIPPED [1] tests/test_recorded_pip_args.py:451: root owns the files it creates
+SKIPPED [1] tests/test_reinstall.py:468: lazy imports require Python 3.15
+SKIPPED [1] tests/test_reinstall.py:1642: Windows copies
+SKIPPED [1] tests/test_reinstall.py:1697: Windows copies
+SKIPPED [1] tests/test_reinstall_all.py:521: requires case-insensitive paths
+SKIPPED [2] tests/test_requires_python.py:227: no supported Python older than the one running the tests
+SKIPPED [1] tests/test_requires_python.py:283: no supported Python older than the one running the tests
+SKIPPED [4] tests/test_requires_python.py:292: no supported Python older than the one running the tests
+SKIPPED [1] tests/test_requires_python.py:383: no supported Python older than the one running the tests
+SKIPPED [2] tests/test_requires_python.py:396: no supported Python older than the one running the tests
+SKIPPED [1] tests/test_requires_python.py:413: no supported Python older than the one running the tests
+SKIPPED [2] tests/test_requires_python.py:434: no supported Python older than the one running the tests
+SKIPPED [6] tests/test_requires_python.py:463: no supported Python older than the one running the tests
+SKIPPED [2] tests/test_requires_python.py:544: no supported Python older than the one running the tests
+SKIPPED [1] tests/test_requires_python.py:573: no supported Python older than the one running the tests
+SKIPPED [1] tests/test_requires_python.py:599: no supported Python older than the one running the tests
+SKIPPED [1] tests/test_requires_python.py:617: no supported Python older than the one running the tests
+SKIPPED [1] tests/test_requires_python.py:649: no supported Python older than the one running the tests
+SKIPPED [2] tests/test_requires_python.py:672: no supported Python older than the one running the tests
+SKIPPED [1] tests/test_requires_python.py:776: no supported Python older than the one running the tests
+SKIPPED [1] tests/test_requires_python.py:813: no supported Python older than the one running the tests
+SKIPPED [1] tests/test_resource_copies.py:34: checks Windows path spelling
+SKIPPED [1] tests/test_resource_copies.py:43: checks Windows path spelling
+SKIPPED [1] tests/test_run.py:540: python3.14 unavailable
+SKIPPED [1] tests/test_run.py:669: needs POSIX permissions that bind the current user
+SKIPPED [1] tests/test_run.py:1528: on POSIX pipx hands its process to uv, so it cannot remove the environment after
+SKIPPED [1] tests/test_run.py:2060: uses windows version format
+SKIPPED [1] tests/test_script.py:745: needs POSIX permissions that bind the current user
+SKIPPED [1] tests/test_script.py:788: needs POSIX permissions that bind the current user
+SKIPPED [2] tests/test_shared_libs.py:201: Windows-specific test
+SKIPPED [1] tests/test_standalone_interpreter.py:948: Windows layout
+SKIPPED [1] tests/test_subprocess_runner.py:380: only macOS drops what a closing pseudo-terminal still queues
+SKIPPED [1] tests/test_uninject.py:244: Windows-specific test
+SKIPPED [1] tests/test_uninstall.py:313: the test user can search the directory despite its mode
+SKIPPED [1] tests/test_uninstall.py:455: UNC paths are a Windows spelling
+SKIPPED [1] tests/test_upgrade.py:140: root owns the files it creates
+SKIPPED [1] tests/test_upgrade.py:169: root owns the files it creates
+SKIPPED [1] tests/test_upgrade.py:663: only Windows refuses to delete a running launcher
+SKIPPED [2] tests/test_util.py:37: PATHEXT applies on Windows
+SKIPPED [1] tests/test_util.py:52: checks the Windows PATH lookup
+FAILED tests/test_expose.py::test_expose_keeps_recorded_exposure_when_linking_fails_after_a_link
+FAILED tests/test_fanout.py::test_signal_stops_the_grandchildren_of_a_child[SIGTERM]
+FAILED tests/test_fanout.py::test_signal_stops_the_grandchildren_of_a_child[SIGQUIT]
+FAILED tests/test_requires_python.py::test_install_force_restores_existing_package_when_no_python_matches
+FAILED tests/test_run.py::test_uv_script_uses_its_lock_with_python_flags - su...
+5 failed, 3657 passed, 106 skipped in 1738.73s (0:28:58)

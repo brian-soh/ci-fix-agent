@@ -1,0 +1,397 @@
+Pyomo/pyomo @ 4ac01f58be3e998126883318e658c508375985e6
+exit 1: 5 failed, 7464 passed, 9002 skipped, 4 xfailed in 84.8s
+
+
+ssssssssssssssssssssssssssssssssss [ 84%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 84%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 85%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 85%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 85%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 86%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 86%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 87%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 87%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 88%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 88%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 88%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 89%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 89%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 90%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 90%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 91%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 91%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 92%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 92%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 92%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 93%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 93%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 94%]
+sssssssssssssssssssssssssssssss......sssss.............sssss............ [ 94%]
+..ssssssssssssssssssssssssssss..................ssssssssssssssssssssssss [ 95%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 95%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 95%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 96%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 96%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 97%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 97%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 98%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 98%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 99%]
+ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss [ 99%]
+....s...sss.ssssss......................................s......sss..ss.. [ 99%]
+s......s.....F                                                           [100%]
+=================================== FAILURES ===================================
+____________ TestSystemCallSolver.test_set_executable_isexe_abspath ____________
+
+self = <pyomo.opt.tests.solver.test_shellcmd.TestSystemCallSolver testMethod=test_set_executable_isexe_abspath>
+
+    def test_set_executable_isexe_abspath(self):
+        with SystemCallSolver(type='test') as opt:
+            self.assertEqual(id(opt._user_executable), id(None))
+>           opt.set_executable(isexe_abspath)
+
+/src/pyomo/opt/tests/solver/test_shellcmd.py:227: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <pyomo.opt.solver.shellcmd.SystemCallSolver object at 0x7f357f4674d0>
+name = '/src/pyomo/opt/tests/solver/exe_dir/file_is_executable', validate = True
+
+    def set_executable(self, name=None, validate=True):
+        """
+        Set the executable for this solver.
+    
+        The 'name' keyword can be assigned a relative,
+        absolute, or base filename. If it is unset (None),
+        the executable will be reset to the default value
+        associated with the solver interface.
+    
+        When 'validate' is True (default) extra checks take
+        place that ensure an executable file with that name
+        exists, and then 'name' is converted to an absolute
+        path. On Windows platforms, a '.exe' extension will
+        be appended if necessary when validating 'name'. If
+        a file named 'name' does not appear to be a relative
+        or absolute path, the search will be performed
+        within the directories assigned to the PATH
+        environment variable.
+        """
+        # Clear any previously cached version number
+        self._version = None
+    
+        if name is None:
+            self._user_executable = None
+            if validate:
+                if self._default_executable() is None:
+                    raise ValueError(
+                        "Failed to set executable for solver %s to "
+                        "its default value. No available solver "
+                        "executable was found." % (self.name)
+                    )
+            return
+    
+        if not validate:
+            self._user_executable = name
+        else:
+            exe = pyomo.common.Executable(name)
+            # This is a bit awkward, but we want Executable to re-check
+            # the PATH, so we will explicitly call rehash().  In the
+            # future, we should move to have the solver directly use the
+            # Executable() singleton to manage getting / setting /
+            # overriding paths to various executables.  Setting the
+            # executable through the Executable() singleton will
+            # automatically re-check the PATH.
+            exe.rehash()
+            exe = exe.path()
+            if exe is None:
+>               raise ValueError(
+                    "Failed to set executable for solver %s. File "
+                    "with name=%s either does not exist or it is "
+                    "not executable. To skip this validation, "
+                    "call set_executable with validate=False." % (self.name, name)
+                )
+E               ValueError: Failed to set executable for solver test. File with name=/src/pyomo/opt/tests/solver/exe_dir/file_is_executable either does not exist or it is not executable. To skip this validation, call set_executable with validate=False.
+
+/src/pyomo/opt/solver/shellcmd.py:113: ValueError
+_________ TestSystemCallSolver.test_set_executable_isexe_abspath_user __________
+
+self = <pyomo.opt.tests.solver.test_shellcmd.TestSystemCallSolver testMethod=test_set_executable_isexe_abspath_user>
+
+    def test_set_executable_isexe_abspath_user(self):
+        with SystemCallSolver(type='test') as opt:
+            self.assertEqual(id(opt._user_executable), id(None))
+>           opt.set_executable(isexe_abspath_user)
+
+/src/pyomo/opt/tests/solver/test_shellcmd.py:238: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <pyomo.opt.solver.shellcmd.SystemCallSolver object at 0x7f357ec27f20>
+name = '/src/pyomo/opt/tests/solver/exe_dir/file_is_executable', validate = True
+
+    def set_executable(self, name=None, validate=True):
+        """
+        Set the executable for this solver.
+    
+        The 'name' keyword can be assigned a relative,
+        absolute, or base filename. If it is unset (None),
+        the executable will be reset to the default value
+        associated with the solver interface.
+    
+        When 'validate' is True (default) extra checks take
+        place that ensure an executable file with that name
+        exists, and then 'name' is converted to an absolute
+        path. On Windows platforms, a '.exe' extension will
+        be appended if necessary when validating 'name'. If
+        a file named 'name' does not appear to be a relative
+        or absolute path, the search will be performed
+        within the directories assigned to the PATH
+        environment variable.
+        """
+        # Clear any previously cached version number
+        self._version = None
+    
+        if name is None:
+            self._user_executable = None
+            if validate:
+                if self._default_executable() is None:
+                    raise ValueError(
+                        "Failed to set executable for solver %s to "
+                        "its default value. No available solver "
+                        "executable was found." % (self.name)
+                    )
+            return
+    
+        if not validate:
+            self._user_executable = name
+        else:
+            exe = pyomo.common.Executable(name)
+            # This is a bit awkward, but we want Executable to re-check
+            # the PATH, so we will explicitly call rehash().  In the
+            # future, we should move to have the solver directly use the
+            # Executable() singleton to manage getting / setting /
+            # overriding paths to various executables.  Setting the
+            # executable through the Executable() singleton will
+            # automatically re-check the PATH.
+            exe.rehash()
+            exe = exe.path()
+            if exe is None:
+>               raise ValueError(
+                    "Failed to set executable for solver %s. File "
+                    "with name=%s either does not exist or it is "
+                    "not executable. To skip this validation, "
+                    "call set_executable with validate=False." % (self.name, name)
+                )
+E               ValueError: Failed to set executable for solver test. File with name=/src/pyomo/opt/tests/solver/exe_dir/file_is_executable either does not exist or it is not executable. To skip this validation, call set_executable with validate=False.
+
+/src/pyomo/opt/solver/shellcmd.py:113: ValueError
+____________ TestSystemCallSolver.test_set_executable_isexe_nopath _____________
+
+self = <pyomo.opt.tests.solver.test_shellcmd.TestSystemCallSolver testMethod=test_set_executable_isexe_nopath>
+
+    def test_set_executable_isexe_nopath(self):
+        with SystemCallSolver(type='test') as opt:
+            self.assertEqual(id(opt._user_executable), id(None))
+            # because it is not in the PATH
+            with self.assertRaises(ValueError):
+                opt.set_executable(isexe_nopath)
+            self.assertEqual(id(opt._user_executable), id(None))
+            opt.set_executable(isexe_nopath, validate=False)
+            self.assertEqual(opt._user_executable, isexe_nopath)
+            self.assertEqual(opt.executable(), isexe_nopath)
+            opt._user_executable = None
+    
+            # now add the exedir to the PATH
+            rm_PATH = False
+            orig_PATH = None
+            if "PATH" in os.environ:
+                orig_PATH = os.environ["PATH"]
+            else:
+                rm_PATH = True
+                os.environ["PATH"] = ""
+            os.environ["PATH"] = exedir + os.pathsep + os.environ["PATH"]
+            try:
+>               opt.set_executable(isexe_nopath)
+
+/src/pyomo/opt/tests/solver/test_shellcmd.py:204: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <pyomo.opt.solver.shellcmd.SystemCallSolver object at 0x7f359574e690>
+name = 'file_is_executable', validate = True
+
+    def set_executable(self, name=None, validate=True):
+        """
+        Set the executable for this solver.
+    
+        The 'name' keyword can be assigned a relative,
+        absolute, or base filename. If it is unset (None),
+        the executable will be reset to the default value
+        associated with the solver interface.
+    
+        When 'validate' is True (default) extra checks take
+        place that ensure an executable file with that name
+        exists, and then 'name' is converted to an absolute
+        path. On Windows platforms, a '.exe' extension will
+        be appended if necessary when validating 'name'. If
+        a file named 'name' does not appear to be a relative
+        or absolute path, the search will be performed
+        within the directories assigned to the PATH
+        environment variable.
+        """
+        # Clear any previously cached version number
+        self._version = None
+    
+        if name is None:
+            self._user_executable = None
+            if validate:
+                if self._default_executable() is None:
+                    raise ValueError(
+                        "Failed to set executable for solver %s to "
+                        "its default value. No available solver "
+                        "executable was found." % (self.name)
+                    )
+            return
+    
+        if not validate:
+            self._user_executable = name
+        else:
+            exe = pyomo.common.Executable(name)
+            # This is a bit awkward, but we want Executable to re-check
+            # the PATH, so we will explicitly call rehash().  In the
+            # future, we should move to have the solver directly use the
+            # Executable() singleton to manage getting / setting /
+            # overriding paths to various executables.  Setting the
+            # executable through the Executable() singleton will
+            # automatically re-check the PATH.
+            exe.rehash()
+            exe = exe.path()
+            if exe is None:
+>               raise ValueError(
+                    "Failed to set executable for solver %s. File "
+                    "with name=%s either does not exist or it is "
+                    "not executable. To skip this validation, "
+                    "call set_executable with validate=False." % (self.name, name)
+                )
+E               ValueError: Failed to set executable for solver test. File with name=file_is_executable either does not exist or it is not executable. To skip this validation, call set_executable with validate=False.
+
+/src/pyomo/opt/solver/shellcmd.py:113: ValueError
+____________ TestSystemCallSolver.test_set_executable_isexe_relpath ____________
+
+self = <pyomo.opt.tests.solver.test_shellcmd.TestSystemCallSolver testMethod=test_set_executable_isexe_relpath>
+
+    def test_set_executable_isexe_relpath(self):
+        with SystemCallSolver(type='test') as opt:
+            self.assertEqual(id(opt._user_executable), id(None))
+>           opt.set_executable(isexe_relpath)
+
+/src/pyomo/opt/tests/solver/test_shellcmd.py:216: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <pyomo.opt.solver.shellcmd.SystemCallSolver object at 0x7f357f4645c0>
+name = './exe_dir/file_is_executable', validate = True
+
+    def set_executable(self, name=None, validate=True):
+        """
+        Set the executable for this solver.
+    
+        The 'name' keyword can be assigned a relative,
+        absolute, or base filename. If it is unset (None),
+        the executable will be reset to the default value
+        associated with the solver interface.
+    
+        When 'validate' is True (default) extra checks take
+        place that ensure an executable file with that name
+        exists, and then 'name' is converted to an absolute
+        path. On Windows platforms, a '.exe' extension will
+        be appended if necessary when validating 'name'. If
+        a file named 'name' does not appear to be a relative
+        or absolute path, the search will be performed
+        within the directories assigned to the PATH
+        environment variable.
+        """
+        # Clear any previously cached version number
+        self._version = None
+    
+        if name is None:
+            self._user_executable = None
+            if validate:
+                if self._default_executable() is None:
+                    raise ValueError(
+                        "Failed to set executable for solver %s to "
+                        "its default value. No available solver "
+                        "executable was found." % (self.name)
+                    )
+            return
+    
+        if not validate:
+            self._user_executable = name
+        else:
+            exe = pyomo.common.Executable(name)
+            # This is a bit awkward, but we want Executable to re-check
+            # the PATH, so we will explicitly call rehash().  In the
+            # future, we should move to have the solver directly use the
+            # Executable() singleton to manage getting / setting /
+            # overriding paths to various executables.  Setting the
+            # executable through the Executable() singleton will
+            # automatically re-check the PATH.
+            exe.rehash()
+            exe = exe.path()
+            if exe is None:
+>               raise ValueError(
+                    "Failed to set executable for solver %s. File "
+                    "with name=%s either does not exist or it is "
+                    "not executable. To skip this validation, "
+                    "call set_executable with validate=False." % (self.name, name)
+                )
+E               ValueError: Failed to set executable for solver test. File with name=./exe_dir/file_is_executable either does not exist or it is not executable. To skip this validation, call set_executable with validate=False.
+
+/src/pyomo/opt/solver/shellcmd.py:113: ValueError
+______________________________ Tests.test_version ______________________________
+
+self = <pyomo.version.tests.test_version.Tests testMethod=test_version>
+
+    def test_version(self):
+        try:
+            from importlib.metadata import version
+    
+            pyomo_version = version('pyomo')
+        except:
+            self.skipTest('importlib.metadata is not available')
+    
+        if pyomo_ver.version_info[3] == 'final':
+            self.assertEqual(pyomo_ver.version, pyomo_version)
+    
+        else:
+            tmp_ = pyomo_version.split('.')
+            self.assertEqual(str(tmp_[0]), str(pyomo_ver.version_info[0]))
+            self.assertEqual(str(tmp_[1]), str(pyomo_ver.version_info[1]))
+            if tmp_[-1].startswith('dev'):
+                import pyomo.version.info as info
+    
+                self.assertEqual(int(tmp_[-1][3:]), info.serial)
+                tmp_.pop()
+            if len(tmp_) > 2:
+>               self.assertEqual(str(tmp_[2]), str(pyomo_ver.version_info[2]))
+E               AssertionError: '0a0' != '0'
+E               - 0a0
+E               + 0
+
+pyomo/version/tests/test_version.py:45: AssertionError
+=============================== warnings summary ===============================
+../usr/local/lib/python3.12/site-packages/pytest_parallel/__init__.py:106
+  /usr/local/lib/python3.12/site-packages/pytest_parallel/__init__.py:106: PytestRemovedIn10Warning: The hookimpl pytest_configure uses old-style configuration options (marks or attributes).
+  Please use the pytest.hookimpl(trylast=True) decorator instead
+   to configure the hooks.
+   See https://docs.pytest.org/en/latest/deprecations.html#configuring-hook-specs-impls-using-markers
+    @pytest.mark.trylast
+
+pyomo/common/tests/test_unittest.py: 12 warnings
+  /usr/local/lib/python3.12/multiprocessing/popen_fork.py:66: DeprecationWarning: This process (pid=7) is multi-threaded, use of fork() may lead to deadlocks in the child.
+    self.pid = os.fork()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED pyomo/opt/tests/solver/test_shellcmd.py::TestSystemCallSolver::test_set_executable_isexe_abspath
+FAILED pyomo/opt/tests/solver/test_shellcmd.py::TestSystemCallSolver::test_set_executable_isexe_abspath_user
+FAILED pyomo/opt/tests/solver/test_shellcmd.py::TestSystemCallSolver::test_set_executable_isexe_nopath
+FAILED pyomo/opt/tests/solver/test_shellcmd.py::TestSystemCallSolver::test_set_executable_isexe_relpath
+FAILED pyomo/version/tests/test_version.py::Tests::test_version - AssertionEr...
+5 failed, 7464 passed, 9002 skipped, 1765 deselected, 4 xfailed, 13 warnings, 4 subtests passed in 81.71s (0:01:21)

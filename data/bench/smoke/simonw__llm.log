@@ -1,0 +1,234 @@
+simonw/llm @ 57caccaf48cd7cac0db6b8c20d38d2d24bb1e077
+exit 1: 3 failed, 1614 passed in 198.5s
+
+
+........................................................................ [  4%]
+........................................................................ [  8%]
+........................................................................ [ 13%]
+........................................................................ [ 17%]
+........................................................................ [ 22%]
+........................................................................ [ 26%]
+........................................................................ [ 31%]
+........................................................................ [ 35%]
+........................................................................ [ 40%]
+........................................................................ [ 44%]
+........................................................................ [ 48%]
+........................................................................ [ 53%]
+........................................................................ [ 57%]
+....................................................................F... [ 62%]
+.................................................................FF..... [ 66%]
+........................................................................ [ 71%]
+........................................................................ [ 75%]
+........................................................................ [ 80%]
+........................................................................ [ 84%]
+........................................................................ [ 89%]
+........................................................................ [ 93%]
+........................................................................ [ 97%]
+.................................                                        [100%]
+=================================== FAILURES ===================================
+_____________ test_responses_web_search_request_and_result_capture _____________
+
+httpx2_mock = <pytest_httpx2._httpx_mock.HTTPXMock object at 0x7f5ecf223560>
+
+    def test_responses_web_search_request_and_result_capture(httpx2_mock):
+        sources = [
+            {"type": "url", "url": "https://openai.com/news/"},
+            {"type": "url", "url": "https://example.com/report"},
+        ]
+        results = [
+            {
+                "type": "image_result",
+                "image_url": "https://example.com/image.jpg",
+                "source_website_url": "https://example.com/report",
+                "thumbnail_url": "https://example.com/thumb.jpg",
+                "caption": "An example image",
+            }
+        ]
+        response_json = _text_response_json(text="A cited answer")
+        response_json["output"].insert(
+            0,
+            {
+                "type": "web_search_call",
+                "id": "ws_123",
+                "status": "completed",
+                "action": {
+                    "type": "search",
+                    "query": "OpenAI news",
+                    "queries": ["OpenAI news"],
+                    "sources": sources,
+                },
+                "results": results,
+            },
+        )
+        httpx2_mock.add_response(
+            method="POST",
+            url="https://api.openai.com/v1/responses",
+            json=response_json,
+            headers={"Content-Type": "application/json"},
+        )
+    
+        response = llm.get_model("gpt-5.6-luna").prompt(
+            "Search for OpenAI news",
+            tools=[
+                WebSearch(
+                    allowed_domains=["openai.com"],
+                    include_sources=True,
+                    include_results=True,
+                )
+            ],
+            stream=False,
+            key="test",
+        )
+    
+        assert response.text() == "A cited answer"
+        request_body = json.loads(httpx2_mock.get_requests()[-1].content)
+        assert request_body["tools"] == [
+            {
+                "type": "web_search",
+                "filters": {"allowed_domains": ["openai.com"]},
+            }
+        ]
+        assert request_body["include"] == [
+            "reasoning.encrypted_content",
+            "web_search_call.action.sources",
+            "web_search_call.results",
+        ]
+        message = response.messages()[0]
+        assert [type(part).__name__ for part in message.parts] == [
+            "ToolCallPart",
+            "ToolResultPart",
+            "TextPart",
+        ]
+        assert message.parts[0].server_executed
+        assert message.parts[0].arguments["sources"] == sources
+        assert message.parts[1].server_executed
+>       assert json.loads(message.parts[1].output) == results
+E       AssertionError: assert [{'caption': ...mb.jpg', ...}] == [{'type': 'im...mb.jpg', ...}]
+E         
+E         At index 0 diff: {'caption': 'An example image', 'image_url': 'https://example.com/image.jpg', 'source_website_url': 'https://example.com/report', 'thumbnail_url': 'https://example.com/thumb.jpg', 'type': 'image_result', 'image_height': None, 'image_width': None, 'thumbnail_height': None, 'thumbnail_width': None} != {'type': 'image_result', 'image_url': 'https://example.com/image.jpg', 'source_website_url': 'https://example.com/report', 'thumbnail_url': 'https://example.com/thumb.jpg', 'caption': 'An example image'}
+E         Use -v to get more diff
+
+tests/test_openai_responses.py:250: AssertionError
+____________ test_web_search_streaming_refreshes_from_final_payload ____________
+
+httpx2_mock = <pytest_httpx2._httpx_mock.HTTPXMock object at 0x7f5ecd6cbe90>
+
+    def test_web_search_streaming_refreshes_from_final_payload(httpx2_mock):
+        httpx2_mock.add_response(
+            method="POST",
+            url="https://api.openai.com/v1/responses",
+            stream=IteratorStream(_web_search_refresh_stream()),
+            headers={"Content-Type": "text/event-stream"},
+        )
+        response = llm.get_model("gpt-5.6-luna").prompt(
+            "Search",
+            tools=[WebSearch(include_sources=True, include_results=True)],
+            key="test",
+        )
+    
+        assert response.text() == "done"
+>       _assert_web_search_streaming_uses_final_payload(response, response.messages())
+
+tests/test_openai_responses.py:1585: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+response = <Response prompt='Search' text='done'>
+messages = [Message(role='assistant', parts=[ToolCallPart(name='web_search', arguments={'type': 'search', 'queries': ['example im...s=[], exception=None, provider_metadata=None), TextPart(text='done', provider_metadata=None)], provider_metadata=None)]
+
+    def _assert_web_search_streaming_uses_final_payload(response, messages):
+        parts = [part for message in messages for part in message.parts]
+        server_parts = [
+            part
+            for part in parts
+            if isinstance(part, (llm.parts.ToolCallPart, llm.parts.ToolResultPart))
+        ]
+        assert [type(part).__name__ for part in server_parts] == [
+            "ToolCallPart",
+            "ToolResultPart",
+        ]
+        tool_call, tool_result = server_parts
+        final_item = next(
+            item
+            for item in response.response_json["output"]
+            if item["type"] == "web_search_call"
+        )
+        assert len(final_item["action"]["sources"]) == 2
+        assert len(final_item["results"]) == 2
+        assert tool_call.arguments == final_item["action"]
+>       assert json.loads(tool_result.output) == final_item["results"]
+E       AssertionError: assert [{'caption': ...mb.jpg', ...}] == [{'caption': ...mb.jpg', ...}]
+E         
+E         At index 0 diff: {'caption': 'First image', 'image_url': 'https://example.com/first.jpg', 'source_website_url': 'https://example.com/first', 'thumbnail_url': 'https://example.com/first-thumb.jpg', 'type': 'image_result', 'image_height': None, 'image_width': None, 'thumbnail_height': None, 'thumbnail_width': None} != {'caption': 'First image', 'image_url': 'https://example.com/first.jpg', 'source_website_url': 'https://example.com/first', 'thumbnail_url': 'https://example.com/first-thumb.jpg', 'type': 'image_result'}
+E         Use -v to get more diff
+
+tests/test_openai_responses.py:1568: AssertionError
+_________ test_async_web_search_streaming_refreshes_from_final_payload _________
+
+httpx2_mock = <pytest_httpx2._httpx_mock.HTTPXMock object at 0x7f5ecd72d790>
+
+    @pytest.mark.asyncio
+    async def test_async_web_search_streaming_refreshes_from_final_payload(httpx2_mock):
+        httpx2_mock.add_response(
+            method="POST",
+            url="https://api.openai.com/v1/responses",
+            stream=IteratorStream(_web_search_refresh_stream()),
+            headers={"Content-Type": "text/event-stream"},
+        )
+        response = llm.get_async_model("gpt-5.6-luna").prompt(
+            "Search",
+            tools=[WebSearch(include_sources=True, include_results=True)],
+            key="test",
+        )
+    
+        assert await response.text() == "done"
+>       _assert_web_search_streaming_uses_final_payload(response, await response.messages())
+
+tests/test_openai_responses.py:1603: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+response = <AsyncResponse prompt='Search' text='done'>
+messages = [Message(role='assistant', parts=[ToolCallPart(name='web_search', arguments={'type': 'search', 'queries': ['example im...s=[], exception=None, provider_metadata=None), TextPart(text='done', provider_metadata=None)], provider_metadata=None)]
+
+    def _assert_web_search_streaming_uses_final_payload(response, messages):
+        parts = [part for message in messages for part in message.parts]
+        server_parts = [
+            part
+            for part in parts
+            if isinstance(part, (llm.parts.ToolCallPart, llm.parts.ToolResultPart))
+        ]
+        assert [type(part).__name__ for part in server_parts] == [
+            "ToolCallPart",
+            "ToolResultPart",
+        ]
+        tool_call, tool_result = server_parts
+        final_item = next(
+            item
+            for item in response.response_json["output"]
+            if item["type"] == "web_search_call"
+        )
+        assert len(final_item["action"]["sources"]) == 2
+        assert len(final_item["results"]) == 2
+        assert tool_call.arguments == final_item["action"]
+>       assert json.loads(tool_result.output) == final_item["results"]
+E       AssertionError: assert [{'caption': ...mb.jpg', ...}] == [{'caption': ...mb.jpg', ...}]
+E         
+E         At index 0 diff: {'caption': 'First image', 'image_url': 'https://example.com/first.jpg', 'source_website_url': 'https://example.com/first', 'thumbnail_url': 'https://example.com/first-thumb.jpg', 'type': 'image_result', 'image_height': None, 'image_width': None, 'thumbnail_height': None, 'thumbnail_width': None} != {'caption': 'First image', 'image_url': 'https://example.com/first.jpg', 'source_website_url': 'https://example.com/first', 'thumbnail_url': 'https://example.com/first-thumb.jpg', 'type': 'image_result'}
+E         Use -v to get more diff
+
+tests/test_openai_responses.py:1568: AssertionError
+=============================== warnings summary ===============================
+tests/test_llm.py: 5 warnings
+tests/test_openai_key_leaks.py: 6 warnings
+  /src/llm/default_plugins/openai_models.py:3318: DeprecationWarning: deprecated
+    completion = client.completions.create(
+
+tests/test_llm.py::test_openai_completion_logprobs_stream
+  /src/llm/default_plugins/openai_models.py:3299: DeprecationWarning: deprecated
+    completion = client.completions.create(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_openai_responses.py::test_responses_web_search_request_and_result_capture
+FAILED tests/test_openai_responses.py::test_web_search_streaming_refreshes_from_final_payload
+FAILED tests/test_openai_responses.py::test_async_web_search_streaming_refreshes_from_final_payload
+3 failed, 1614 passed, 12 warnings in 196.04s (0:03:16)

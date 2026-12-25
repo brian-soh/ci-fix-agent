@@ -1,0 +1,32 @@
+{
+ "status": "declined",
+ "model": "claude-haiku-5-5",
+ "review_model": "claude-opus-5-6",
+ "prompt_version": "v1",
+ "reproduction": {
+  "usage": {
+   "calls": 10,
+   "input_tokens": 22,
+   "output_tokens": 5191,
+   "cache_creation_input_tokens": 23964,
+   "cache_read_input_tokens": 151344,
+   "cost_usd": 0.00710664,
+   "served_models": [
+    "claude-haiku-5-5"
+   ],
+   "fallback_used": false
+  },
+  "tool_calls": 18,
+  "error": null,
+  "status": "declined",
+  "diff": "",
+  "tests": [],
+  "output": "",
+  "explanation": "",
+  "reason": "behaves_as_documented: On this commit (c652e7e), isort.code() leaves the reported inputs unchanged. Probing the report's first example, `from pkg.mod import (\\n    y,\\n); import os\\n`, returned the input byte-for-byte, so ast.parse succeeds. Checking the other reported rows (`; from os import beta`, `; print(1)`, the three-name import, the `import zlib` prefix, and the trailing `# note` variant) also showed unchanged output. The cause is in isort/parse.py around line 265: when `;` appears in import_string but not in the first statement, the raw lines are emitted via `out_lines.extend(in_lines[statement_index:index])`. The report's corrupted output does not occur here, so the bug is not reproducible on this commit. My probe test was reverted, and the file is back to its original content.",
+  "attempts": []
+ },
+ "fix": null,
+ "change": null,
+ "cost_usd": 0.00710664
+}

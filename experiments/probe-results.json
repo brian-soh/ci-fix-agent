@@ -1,0 +1,7132 @@
+{
+"ansible__ansible-lint-42267811000|c0d90ec462fd": {
+"same": 86,
+"of": 90,
+"differs": {
+"group_vars/all.yml yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"host_vars/h.yml yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"group_vars/all.json yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+3
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"group_vars/spacing.yml yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[spacing]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+]
+}
+},
+"ansible__ansible-lint-42267811000|f6d4ae644974": {
+"same": 70,
+"of": 90,
+"differs": {
+"group_vars/all.yml yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"host_vars/h.yml yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"vars/main.yml yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"playbooks/x.yml yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"foo.yml None": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"foo.yml yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"roles/r/defaults/main.yml yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"vars.json yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+3
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"group_vars/all.json yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+3
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"molecule/default/molecule.yml None": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"molecule/default/molecule.yml yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+".github/workflows/ci.yml None": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+2
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+".github/workflows/ci.yml yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+2
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"galaxy.yml yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"docker-compose.yml None": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"docker-compose.yml yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"spacing.yml None": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[spacing]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"spacing.yml yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[spacing]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"group_vars/spacing.yml yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[spacing]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"meta/main.yml yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+]
+}
+},
+"ansible__ansible-lint-42267811000|b744ca4fdf9b": {
+"same": 90,
+"of": 90,
+"differs": {}
+},
+"ansible__ansible-lint-42267811000|cfbf94ee6029": {
+"same": 90,
+"of": 90,
+"differs": {}
+},
+"ansible__ansible-lint-42267811000|635bc7df7826": {
+"same": 84,
+"of": 90,
+"differs": {
+"group_vars/all.yml yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"host_vars/h.yml yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"vars/main.yml yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"roles/r/defaults/main.yml yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"group_vars/all.json yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+3
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"group_vars/spacing.yml yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[spacing]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+]
+}
+},
+"pypa__virtualenv-38984299931|eeb53b493918": {
+"same": 25,
+"of": 29,
+"differs": {
+"plain simple": [
+[
+"#!/bin/sh\n'''exec' D/bin/python \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/bin/python\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!D/bin/python\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"long simple": [
+[
+"#!/bin/sh\n'''exec' D/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/python \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/python\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!D/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/python\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"unicode simple": [
+[
+"#!/bin/sh\n'''exec' 'D/\u00e9/bin/python' \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/\u00e9/bin/python\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!D/\u00e9/bin/python\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"nbsp simple": [
+[
+"#!/bin/sh\n'''exec' 'D/a\u00a0b/python' \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/a\u00a0b/python\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!D/a\u00a0b/python\nimport sys\n",
+true,
+"0o100755"
+]
+]
+}
+},
+"pypa__virtualenv-38984299931|7a8bc00826e4": {
+"same": 24,
+"of": 29,
+"differs": {
+"plain simple": [
+[
+"#!/bin/sh\n'''exec' D/bin/python \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/bin/python\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!D/bin/python\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"long simple": [
+[
+"#!/bin/sh\n'''exec' D/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/python \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/python\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!D/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/python\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"unicode simple": [
+[
+"#!/bin/sh\n'''exec' 'D/\u00e9/bin/python' \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/\u00e9/bin/python\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!D/\u00e9/bin/python\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"nbsp simple": [
+[
+"#!/bin/sh\n'''exec' 'D/a\u00a0b/python' \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/a\u00a0b/python\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!D/a\u00a0b/python\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"no newline": [
+[
+"#!D/my env/bin/python",
+true,
+"0o100755"
+],
+"IndexError: list index out of range",
+[
+"#!D/my env/bin/python",
+true,
+"0o100755"
+]
+]
+}
+},
+"pypa__virtualenv-38984299931|2df5eb97e13d": {
+"same": 25,
+"of": 29,
+"differs": {
+"plain simple": [
+[
+"#!/bin/sh\n'''exec' D/bin/python \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/bin/python\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!D/bin/python\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"long simple": [
+[
+"#!/bin/sh\n'''exec' D/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/python \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/python\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!D/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/python\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"unicode simple": [
+[
+"#!/bin/sh\n'''exec' 'D/\u00e9/bin/python' \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/\u00e9/bin/python\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!D/\u00e9/bin/python\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"nbsp simple": [
+[
+"#!/bin/sh\n'''exec' 'D/a\u00a0b/python' \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/a\u00a0b/python\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!D/a\u00a0b/python\nimport sys\n",
+true,
+"0o100755"
+]
+]
+}
+},
+"pypa__virtualenv-38984299931|4959f6604651": {
+"same": 23,
+"of": 29,
+"differs": {
+"plain simple": [
+[
+"#!/bin/sh\n'''exec' D/bin/python \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/bin/python\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!D/bin/python\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"space quoted": [
+[
+"#!\"D/my env/bin/python\"\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!/bin/sh\n'''exec' 'D/my env/bin/python' \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!\"D/my env/bin/python\"\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"tab quoted": [
+[
+"#!\"D/my\tenv/bin/python\"\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!/bin/sh\n'''exec' 'D/my\tenv/bin/python' \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!\"D/my\tenv/bin/python\"\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"long simple": [
+[
+"#!/bin/sh\n'''exec' D/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/python \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/python\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!D/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/python\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"unicode simple": [
+[
+"#!/bin/sh\n'''exec' 'D/\u00e9/bin/python' \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/\u00e9/bin/python\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!D/\u00e9/bin/python\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"nbsp quoted": [
+[
+"#!\"D/a\u00a0b/python\"\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!/bin/sh\n'''exec' 'D/a\u00a0b/python' \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!\"D/a\u00a0b/python\"\nimport sys\n",
+true,
+"0o100755"
+]
+]
+}
+},
+"pypa__virtualenv-38984299931|392c91bfca5c": {
+"same": 13,
+"of": 29,
+"differs": {
+"plain simple": [
+[
+"#!/bin/sh\n'''exec' D/bin/python \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/bin/python\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!D/bin/python\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"plain args": [
+[
+"#!D/bin/python -E\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!/bin/sh\n'''exec' D/bin/python \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/bin/python -E\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"space quoted": [
+[
+"#!\"D/my env/bin/python\"\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!/bin/sh\n'''exec' 'D/my env/bin/python' \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!\"D/my env/bin/python\"\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"space args": [
+[
+"#!D/my env/bin/python -E\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!/bin/sh\n'''exec' 'D/my env/bin/python' \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/my env/bin/python -E\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"tab quoted": [
+[
+"#!\"D/my\tenv/bin/python\"\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!/bin/sh\n'''exec' 'D/my\tenv/bin/python' \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!\"D/my\tenv/bin/python\"\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"tab args": [
+[
+"#!D/my\tenv/bin/python -E\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!/bin/sh\n'''exec' 'D/my\tenv/bin/python' \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/my\tenv/bin/python -E\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"long simple": [
+[
+"#!/bin/sh\n'''exec' D/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/python \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/python\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!D/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/python\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"long args": [
+[
+"#!D/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/python -E\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!/bin/sh\n'''exec' D/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/python \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/python -E\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"unicode simple": [
+[
+"#!/bin/sh\n'''exec' 'D/\u00e9/bin/python' \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/\u00e9/bin/python\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!D/\u00e9/bin/python\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"unicode args": [
+[
+"#!D/\u00e9/bin/python -E\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!/bin/sh\n'''exec' 'D/\u00e9/bin/python' \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/\u00e9/bin/python -E\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"nbsp simple": [
+[
+"#!/bin/sh\n'''exec' 'D/a\u00a0b/python' \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/a\u00a0b/python\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!D/a\u00a0b/python\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"nbsp args": [
+[
+"#!D/a\u00a0b/python -E\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!/bin/sh\n'''exec' 'D/a\u00a0b/python' \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/a\u00a0b/python -E\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"other python": [
+[
+"#!/usr/bin/env python\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!/bin/sh\n'''exec' 'D/my env/bin/python' \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!/usr/bin/env python\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"other with space": [
+[
+"#!/usr/bin/env python3 -x\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!/bin/sh\n'''exec' 'D/my env/bin/python' \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!/usr/bin/env python3 -x\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"crlf": [
+[
+"#!D/my env/bin/python\r\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!/bin/sh\n'''exec' 'D/my env/bin/python' \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/my env/bin/python\r\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"no newline": [
+[
+"#!D/my env/bin/python",
+true,
+"0o100755"
+],
+[
+"#!/bin/sh\n'''exec' 'D/my env/bin/python' \"$0\" \"$@\"\n' '''\n",
+false,
+"0o100755"
+],
+[
+"#!D/my env/bin/python",
+true,
+"0o100755"
+]
+]
+}
+},
+"urllib3__urllib3-45642933391|9575672e0dba": {
+"same": 26,
+"of": 34,
+"differs": {
+"parse file:///etc/hosts": [
+"('file:/etc/hosts', ('file', None, None, None, '/etc/hosts', None, None))",
+"('file:///etc/hosts', ('file', None, None, None, '/etc/hosts', None, None))",
+"('file:///etc/hosts', ('file', None, None, None, '/etc/hosts', None, None))"
+],
+"parse http:///path": [
+"('http:/path', ('http', None, None, None, '/path', None, None))",
+"('http:///path', ('http', None, None, None, '/path', None, None))",
+"('http:///path', ('http', None, None, None, '/path', None, None))"
+],
+"parse mailto:": [
+"('mailto:', ('mailto', None, None, None, None, None, None))",
+"('mailto://', ('mailto', None, None, None, None, None, None))",
+"('mailto://', ('mailto', None, None, None, None, None, None))"
+],
+"parse http:": [
+"('http:', ('http', None, None, None, None, None, None))",
+"('http://', ('http', None, None, None, None, None, None))",
+"('http://', ('http', None, None, None, None, None, None))"
+],
+"parse unix:/run/x.sock": [
+"('unix:/run/x.sock', ('unix', None, None, None, '/run/x.sock', None, None))",
+"('unix:///run/x.sock', ('unix', None, None, None, '/run/x.sock', None, None))",
+"('unix:///run/x.sock', ('unix', None, None, None, '/run/x.sock', None, None))"
+],
+"parse http://": [
+"('http:', ('http', None, None, None, None, None, None))",
+"('http://', ('http', None, None, None, None, None, None))",
+"('http://', ('http', None, None, None, None, None, None))"
+],
+"Url {'scheme': 'http', 'path': '/x'}": [
+"http:/x",
+"http:///x",
+"http:///x"
+],
+"Url {'scheme': 'http'}": [
+"http:",
+"http://",
+"http://"
+]
+}
+},
+"urllib3__urllib3-45642933391|22f9c3518ca5": {
+"same": 26,
+"of": 34,
+"differs": {
+"parse file:///etc/hosts": [
+"('file:/etc/hosts', ('file', None, None, None, '/etc/hosts', None, None))",
+"('file:///etc/hosts', ('file', None, None, None, '/etc/hosts', None, None))",
+"('file:///etc/hosts', ('file', None, None, None, '/etc/hosts', None, None))"
+],
+"parse http:///path": [
+"('http:/path', ('http', None, None, None, '/path', None, None))",
+"('http:///path', ('http', None, None, None, '/path', None, None))",
+"('http:///path', ('http', None, None, None, '/path', None, None))"
+],
+"parse mailto:": [
+"('mailto:', ('mailto', None, None, None, None, None, None))",
+"('mailto://', ('mailto', None, None, None, None, None, None))",
+"('mailto://', ('mailto', None, None, None, None, None, None))"
+],
+"parse http:": [
+"('http:', ('http', None, None, None, None, None, None))",
+"('http://', ('http', None, None, None, None, None, None))",
+"('http://', ('http', None, None, None, None, None, None))"
+],
+"parse unix:/run/x.sock": [
+"('unix:/run/x.sock', ('unix', None, None, None, '/run/x.sock', None, None))",
+"('unix:///run/x.sock', ('unix', None, None, None, '/run/x.sock', None, None))",
+"('unix:///run/x.sock', ('unix', None, None, None, '/run/x.sock', None, None))"
+],
+"parse http://": [
+"('http:', ('http', None, None, None, None, None, None))",
+"('http://', ('http', None, None, None, None, None, None))",
+"('http://', ('http', None, None, None, None, None, None))"
+],
+"Url {'scheme': 'http', 'path': '/x'}": [
+"http:/x",
+"http:///x",
+"http:///x"
+],
+"Url {'scheme': 'http'}": [
+"http:",
+"http://",
+"http://"
+]
+}
+},
+"urllib3__urllib3-45642933391|7dfb4898caa9": {
+"same": 32,
+"of": 34,
+"differs": {
+"Url {'scheme': 'http', 'auth': 'u', 'path': '/'}": [
+"http://u@/",
+"http:u@/",
+"http://u@/"
+],
+"Url {'scheme': 'http', 'port': 80, 'path': '/a'}": [
+"http://:80/a",
+"http::80/a",
+"http://:80/a"
+]
+}
+},
+"urllib3__urllib3-45642933391|1c1454d373ef": {
+"same": 33,
+"of": 34,
+"differs": {
+"Url {'scheme': 'http', 'port': 80, 'path': '/a'}": [
+"http://:80/a",
+"http::80/a",
+"http://:80/a"
+]
+}
+},
+"urllib3__urllib3-45642933391|f53598b89c1b": {
+"same": 26,
+"of": 34,
+"differs": {
+"parse file:///etc/hosts": [
+"('file:/etc/hosts', ('file', None, None, None, '/etc/hosts', None, None))",
+"('file:///etc/hosts', ('file', None, None, None, '/etc/hosts', None, None))",
+"('file:///etc/hosts', ('file', None, None, None, '/etc/hosts', None, None))"
+],
+"parse http:///path": [
+"('http:/path', ('http', None, None, None, '/path', None, None))",
+"('http:///path', ('http', None, None, None, '/path', None, None))",
+"('http:///path', ('http', None, None, None, '/path', None, None))"
+],
+"parse mailto:": [
+"('mailto:', ('mailto', None, None, None, None, None, None))",
+"('mailto://', ('mailto', None, None, None, None, None, None))",
+"('mailto://', ('mailto', None, None, None, None, None, None))"
+],
+"parse http:": [
+"('http:', ('http', None, None, None, None, None, None))",
+"('http://', ('http', None, None, None, None, None, None))",
+"('http://', ('http', None, None, None, None, None, None))"
+],
+"parse unix:/run/x.sock": [
+"('unix:/run/x.sock', ('unix', None, None, None, '/run/x.sock', None, None))",
+"('unix:///run/x.sock', ('unix', None, None, None, '/run/x.sock', None, None))",
+"('unix:///run/x.sock', ('unix', None, None, None, '/run/x.sock', None, None))"
+],
+"parse http://": [
+"('http:', ('http', None, None, None, None, None, None))",
+"('http://', ('http', None, None, None, None, None, None))",
+"('http://', ('http', None, None, None, None, None, None))"
+],
+"Url {'scheme': 'http', 'path': '/x'}": [
+"http:/x",
+"http:///x",
+"http:///x"
+],
+"Url {'scheme': 'http'}": [
+"http:",
+"http://",
+"http://"
+]
+}
+},
+"wntrblm__nox-45708516061|f2638c77e7fd": {
+"same": 23,
+"of": 23,
+"differs": {}
+},
+"wntrblm__nox-45708516061|98604aefb81a": {
+"same": 23,
+"of": 23,
+"differs": {}
+},
+"wntrblm__nox-45708516061|3f97b96fa06c": {
+"same": 23,
+"of": 23,
+"differs": {}
+},
+"wntrblm__nox-45708516061|d227ea8521a4": {
+"same": 23,
+"of": 23,
+"differs": {}
+},
+"pallets__click-46977496399|f56f5e9ff5ec": {
+"same": 99,
+"of": 100,
+"differs": {
+"under hello --nam": [
+[
+2,
+"Usage: cli hello [OPTIONS]\nTry 'cli hello --help' for help.\n\nError: No such option '--nam'. Did you mean '--name'?\n"
+],
+[
+2,
+"Usage: cli hello [OPTIONS]\nTry 'cli hello --help' for help.\n\nError: No such option '--nam'.\n"
+],
+[
+2,
+"Usage: cli hello [OPTIONS]\nTry 'cli hello --help' for help.\n\nError: No such option '--nam'. Did you mean '--name'?\n"
+]
+]
+}
+},
+"pallets__click-46977496399|7bf14bf45c8a": {
+"same": 86,
+"of": 100,
+"differs": {
+"lower HELO": [
+[
+2,
+"Usage: cli [OPTIONS] COMMAND [ARGS]...\nTry 'cli --help' for help.\n\nError: No such command 'HELO'. Did you mean 'hello'?\n"
+],
+[
+2,
+"Usage: cli [OPTIONS] COMMAND [ARGS]...\nTry 'cli --help' for help.\n\nError: No such command 'helo'. Did you mean 'hello'?\n"
+],
+[
+2,
+"Usage: cli [OPTIONS] COMMAND [ARGS]...\nTry 'cli --help' for help.\n\nError: No such command 'HELO'.\n"
+]
+],
+"lower hello --NAM x": [
+[
+2,
+"Usage: cli hello [OPTIONS]\nTry 'cli hello --help' for help.\n\nError: No such option '--NAM'. Did you mean '--name'?\n"
+],
+[
+2,
+"Usage: cli hello [OPTIONS]\nTry 'cli hello --help' for help.\n\nError: No such option '--nam'. Did you mean '--name'?\n"
+],
+[
+2,
+"Usage: cli hello [OPTIONS]\nTry 'cli hello --help' for help.\n\nError: No such option '--NAM'.\n"
+]
+],
+"lower hello --FOO_BAZ": [
+[
+2,
+"Usage: cli hello [OPTIONS]\nTry 'cli hello --help' for help.\n\nError: No such option '--FOO_BAZ'. Did you mean '--foo-bar'?\n"
+],
+[
+2,
+"Usage: cli hello [OPTIONS]\nTry 'cli hello --help' for help.\n\nError: No such option '--foo_baz'. Did you mean '--foo-bar'?\n"
+],
+[
+2,
+"Usage: cli hello [OPTIONS]\nTry 'cli hello --help' for help.\n\nError: No such option '--FOO_BAZ'.\n"
+]
+],
+"lower Sync_Al": [
+[
+2,
+"Usage: cli [OPTIONS] COMMAND [ARGS]...\nTry 'cli --help' for help.\n\nError: No such command 'Sync_Al'. Did you mean 'sync-all'?\n"
+],
+[
+2,
+"Usage: cli [OPTIONS] COMMAND [ARGS]...\nTry 'cli --help' for help.\n\nError: No such command 'sync_al'. Did you mean 'sync-all'?\n"
+],
+[
+2,
+"Usage: cli [OPTIONS] COMMAND [ARGS]...\nTry 'cli --help' for help.\n\nError: No such command 'Sync_Al'.\n"
+]
+],
+"lower --DEBUG-MOD 1 hello": [
+[
+2,
+"Usage: cli [OPTIONS] COMMAND [ARGS]...\nTry 'cli --help' for help.\n\nError: No such option '--DEBUG-MOD'. Did you mean '--debug-mode'?\n"
+],
+[
+2,
+"Usage: cli [OPTIONS] COMMAND [ARGS]...\nTry 'cli --help' for help.\n\nError: No such option '--debug-mod'. Did you mean '--debug-mode'?\n"
+],
+[
+2,
+"Usage: cli [OPTIONS] COMMAND [ARGS]...\nTry 'cli --help' for help.\n\nError: No such option '--DEBUG-MOD'.\n"
+]
+],
+"lower hello --ZZZ": [
+[
+2,
+"Usage: cli hello [OPTIONS]\nTry 'cli hello --help' for help.\n\nError: No such option '--ZZZ'.\n"
+],
+[
+2,
+"Usage: cli hello [OPTIONS]\nTry 'cli hello --help' for help.\n\nError: No such option '--zzz'.\n"
+],
+[
+2,
+"Usage: cli hello [OPTIONS]\nTry 'cli hello --help' for help.\n\nError: No such option '--ZZZ'.\n"
+]
+],
+"dash hello --FOO_BAZ": [
+[
+2,
+"Usage: cli hello [OPTIONS]\nTry 'cli hello --help' for help.\n\nError: No such option '--FOO_BAZ'.\n"
+],
+[
+2,
+"Usage: cli hello [OPTIONS]\nTry 'cli hello --help' for help.\n\nError: No such option '--FOO-BAZ'.\n"
+],
+[
+2,
+"Usage: cli hello [OPTIONS]\nTry 'cli hello --help' for help.\n\nError: No such option '--FOO_BAZ'.\n"
+]
+],
+"dash hello --foo_baz=1": [
+[
+2,
+"Usage: cli hello [OPTIONS]\nTry 'cli hello --help' for help.\n\nError: No such option '--foo_baz'. Did you mean '--foo-bar'?\n"
+],
+[
+2,
+"Usage: cli hello [OPTIONS]\nTry 'cli hello --help' for help.\n\nError: No such option '--foo-baz'. Did you mean '--foo-bar'?\n"
+],
+[
+2,
+"Usage: cli hello [OPTIONS]\nTry 'cli hello --help' for help.\n\nError: No such option '--foo_baz'. Did you mean '--foo-bar'?\n"
+]
+],
+"dash Sync_Al": [
+[
+2,
+"Usage: cli [OPTIONS] COMMAND [ARGS]...\nTry 'cli --help' for help.\n\nError: No such command 'Sync_Al'. Did you mean 'sync-all'?\n"
+],
+[
+2,
+"Usage: cli [OPTIONS] COMMAND [ARGS]...\nTry 'cli --help' for help.\n\nError: No such command 'Sync-Al'. Did you mean 'sync-all'?\n"
+],
+[
+2,
+"Usage: cli [OPTIONS] COMMAND [ARGS]...\nTry 'cli --help' for help.\n\nError: No such command 'Sync_Al'.\n"
+]
+],
+"dash sync_al": [
+[
+2,
+"Usage: cli [OPTIONS] COMMAND [ARGS]...\nTry 'cli --help' for help.\n\nError: No such command 'sync_al'. Did you mean 'sync-all'?\n"
+],
+[
+2,
+"Usage: cli [OPTIONS] COMMAND [ARGS]...\nTry 'cli --help' for help.\n\nError: No such command 'sync-al'. Did you mean 'sync-all'?\n"
+],
+[
+2,
+"Usage: cli [OPTIONS] COMMAND [ARGS]...\nTry 'cli --help' for help.\n\nError: No such command 'sync_al'. Did you mean 'sync-all'?\n"
+]
+],
+"dash --debug_mod 1": [
+[
+2,
+"Usage: cli [OPTIONS] COMMAND [ARGS]...\nTry 'cli --help' for help.\n\nError: No such option '--debug_mod'. Did you mean '--debug-mode'?\n"
+],
+[
+2,
+"Usage: cli [OPTIONS] COMMAND [ARGS]...\nTry 'cli --help' for help.\n\nError: No such option '--debug-mod'. Did you mean '--debug-mode'?\n"
+],
+[
+2,
+"Usage: cli [OPTIONS] COMMAND [ARGS]...\nTry 'cli --help' for help.\n\nError: No such option '--debug_mod'. Did you mean '--debug-mode'?\n"
+]
+],
+"under --DEBUG-MOD 1 hello": [
+[
+2,
+"Usage: cli [OPTIONS] COMMAND [ARGS]...\nTry 'cli --help' for help.\n\nError: No such option '--DEBUG-MOD'.\n"
+],
+[
+2,
+"Usage: cli [OPTIONS] COMMAND [ARGS]...\nTry 'cli --help' for help.\n\nError: No such option '--DEBUG_MOD'.\n"
+],
+[
+2,
+"Usage: cli [OPTIONS] COMMAND [ARGS]...\nTry 'cli --help' for help.\n\nError: No such option '--DEBUG-MOD'.\n"
+]
+],
+"exc option lower": [
+[
+"No such option '--NAM'.",
+[
+"--name"
+]
+],
+[
+"No such option '--nam'.",
+[
+"--name"
+]
+],
+[
+"No such option '--NAM'.",
+[]
+]
+],
+"exc command lower": [
+[
+"No such command 'HELO'.",
+[
+"hello"
+]
+],
+[
+"No such command 'helo'.",
+[
+"hello"
+]
+],
+[
+"No such command 'HELO'.",
+[]
+]
+]
+}
+},
+"pallets__click-46977496399|69ea62b2d88e": {
+"same": 100,
+"of": 100,
+"differs": {}
+},
+"pallets__click-46977496399|c1589fc406ee": {
+"same": 99,
+"of": 100,
+"differs": {
+"under hello --nam": [
+[
+2,
+"Usage: cli hello [OPTIONS]\nTry 'cli hello --help' for help.\n\nError: No such option '--nam'. Did you mean '--name'?\n"
+],
+[
+2,
+"Usage: cli hello [OPTIONS]\nTry 'cli hello --help' for help.\n\nError: No such option '--nam'.\n"
+],
+[
+2,
+"Usage: cli hello [OPTIONS]\nTry 'cli hello --help' for help.\n\nError: No such option '--nam'. Did you mean '--name'?\n"
+]
+]
+}
+},
+"pallets__click-46977496399|90da33eda374": {
+"same": 100,
+"of": 100,
+"differs": {}
+},
+"psf__black-39874673605|65b4b492a8cc": {
+"same": 176,
+"of": 180,
+"differs": {
+"preview: type ignore left": [
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)  # type: ignore\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)\n)\n",
+"assert aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(\n    first_argument\n) == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(  # type: ignore\n    second_argument\n)\n",
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)  # type: ignore\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)\n)\n"
+],
+"preview: type ignore right": [
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)  # type: ignore\n)\n",
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)\n)  # type: ignore\n",
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)  # type: ignore\n)\n"
+],
+"unstable: type ignore left": [
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)  # type: ignore\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)\n)\n",
+"assert aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(\n    first_argument\n) == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(  # type: ignore\n    second_argument\n)\n",
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)  # type: ignore\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)\n)\n"
+],
+"unstable: type ignore right": [
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)  # type: ignore\n)\n",
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)\n)  # type: ignore\n",
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)  # type: ignore\n)\n"
+]
+}
+},
+"psf__black-39874673605|90d546db35c4": {
+"same": 176,
+"of": 180,
+"differs": {
+"preview: type ignore left": [
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)  # type: ignore\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)\n)\n",
+"assert aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(\n    first_argument\n) == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(  # type: ignore\n    second_argument\n)\n",
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)  # type: ignore\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)\n)\n"
+],
+"preview: type ignore right": [
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)  # type: ignore\n)\n",
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)\n)  # type: ignore\n",
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)  # type: ignore\n)\n"
+],
+"unstable: type ignore left": [
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)  # type: ignore\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)\n)\n",
+"assert aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(\n    first_argument\n) == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(  # type: ignore\n    second_argument\n)\n",
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)  # type: ignore\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)\n)\n"
+],
+"unstable: type ignore right": [
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)  # type: ignore\n)\n",
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)\n)  # type: ignore\n",
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)  # type: ignore\n)\n"
+]
+}
+},
+"psf__black-39874673605|dbcde21ae696": {
+"same": 180,
+"of": 180,
+"differs": {}
+},
+"psf__black-39874673605|9080ff4e470b": {
+"same": 176,
+"of": 180,
+"differs": {
+"preview: type ignore left": [
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)  # type: ignore\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)\n)\n",
+"assert aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(\n    first_argument\n) == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(  # type: ignore\n    second_argument\n)\n",
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)  # type: ignore\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)\n)\n"
+],
+"preview: type ignore right": [
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)  # type: ignore\n)\n",
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)\n)  # type: ignore\n",
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)  # type: ignore\n)\n"
+],
+"unstable: type ignore left": [
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)  # type: ignore\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)\n)\n",
+"assert aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(\n    first_argument\n) == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(  # type: ignore\n    second_argument\n)\n",
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)  # type: ignore\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)\n)\n"
+],
+"unstable: type ignore right": [
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)  # type: ignore\n)\n",
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)\n)  # type: ignore\n",
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)  # type: ignore\n)\n"
+]
+}
+},
+"psf__black-39874673605|391507b0cb87": {
+"same": 176,
+"of": 180,
+"differs": {
+"preview: type ignore left": [
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)  # type: ignore\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)\n)\n",
+"assert aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(\n    first_argument\n) == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(  # type: ignore\n    second_argument\n)\n",
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)  # type: ignore\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)\n)\n"
+],
+"preview: type ignore right": [
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)  # type: ignore\n)\n",
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)\n)  # type: ignore\n",
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)  # type: ignore\n)\n"
+],
+"unstable: type ignore left": [
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)  # type: ignore\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)\n)\n",
+"assert aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(\n    first_argument\n) == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(  # type: ignore\n    second_argument\n)\n",
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)  # type: ignore\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)\n)\n"
+],
+"unstable: type ignore right": [
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)  # type: ignore\n)\n",
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)\n)  # type: ignore\n",
+"assert (\n    aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa(first_argument)\n    == bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb(second_argument)  # type: ignore\n)\n"
+]
+}
+},
+"psf__black-41262510569|b98acd630dbe": {
+"same": 51,
+"of": 84,
+"differs": {
+"stable: plain skip import, stmt": [
+"import a  # fmt: skip\nx = 1\n",
+"import a  # fmt: skip\n\nx = 1\n",
+"import a  # fmt: skip\n\nx = 1\n"
+],
+"stable: plain skip from, stmt": [
+"from a import (b)  # fmt: skip\nx = 1\n",
+"from a import (b)  # fmt: skip\n\nx = 1\n",
+"from a import (b)  # fmt: skip\n\nx = 1\n"
+],
+"stable: multi skip, stmt": [
+"from a import (\n    b,\n)  # fmt: skip\nx = 1\n",
+"from a import (\n    b,\n)  # fmt: skip\n\nx = 1\n",
+"from a import (\n    b,\n)  # fmt: skip\n\nx = 1\n"
+],
+"stable: one line ; import skip": [
+"import a; import b  # fmt: skip\ny = 2\n",
+"import a; import b  # fmt: skip\n\ny = 2\n",
+"import a; import b  # fmt: skip\n\ny = 2\n"
+],
+"stable: multi ; import": [
+"from a import (\n    b,\n); import c  # fmt: skip\ny = 2\n",
+"from a import (\n    b,\n); import c  # fmt: skip\n\ny = 2\n",
+"from a import (\n    b,\n); import c  # fmt: skip\n\ny = 2\n"
+],
+"stable: in function skip": [
+"def f():\n    import a  # fmt: skip\n    x = 1\n",
+"def f():\n    import a  # fmt: skip\n\n    x = 1\n",
+"def f():\n    import a  # fmt: skip\n\n    x = 1\n"
+],
+"stable: in function multi": [
+"def f():\n    from a import (\n        b,\n    )  # fmt: skip\n    x = 1\n",
+"def f():\n    from a import (\n        b,\n    )  # fmt: skip\n\n    x = 1\n",
+"def f():\n    from a import (\n        b,\n    )  # fmt: skip\n\n    x = 1\n"
+],
+"stable: in if multi": [
+"if x:\n    from a import (\n        b,\n    )  # fmt: skip\n    y = 1\n",
+"if x:\n    from a import (\n        b,\n    )  # fmt: skip\n\n    y = 1\n",
+"if x:\n    from a import (\n        b,\n    )  # fmt: skip\n\n    y = 1\n"
+],
+"stable: skip string ;": [
+"from a import (\n    b,\n); x = ';import '  # fmt: skip\ny = 2\n",
+"from a import (\n    b,\n); x = ';import '  # fmt: skip\n\ny = 2\n",
+"from a import (\n    b,\n); x = ';import '  # fmt: skip\n\ny = 2\n"
+],
+"stable: skip hash": [
+"from a import (\n    b,  # c; d\n)  # fmt: skip\ny = 2\n",
+"from a import (\n    b,  # c; d\n)  # fmt: skip\n\ny = 2\n",
+"from a import (\n    b,  # c; d\n)  # fmt: skip\n\ny = 2\n"
+],
+"stable: future": [
+"from __future__ import annotations  # fmt: skip\nx = 1\n",
+"from __future__ import annotations  # fmt: skip\n\nx = 1\n",
+"from __future__ import annotations  # fmt: skip\n\nx = 1\n"
+],
+"preview: plain skip import, stmt": [
+"import a  # fmt: skip\nx = 1\n",
+"import a  # fmt: skip\n\nx = 1\n",
+"import a  # fmt: skip\n\nx = 1\n"
+],
+"preview: plain skip from, stmt": [
+"from a import (b)  # fmt: skip\nx = 1\n",
+"from a import (b)  # fmt: skip\n\nx = 1\n",
+"from a import (b)  # fmt: skip\n\nx = 1\n"
+],
+"preview: multi skip, stmt": [
+"from a import (\n    b,\n)  # fmt: skip\nx = 1\n",
+"from a import (\n    b,\n)  # fmt: skip\n\nx = 1\n",
+"from a import (\n    b,\n)  # fmt: skip\n\nx = 1\n"
+],
+"preview: one line ; import skip": [
+"import a; import b  # fmt: skip\ny = 2\n",
+"import a; import b  # fmt: skip\n\ny = 2\n",
+"import a; import b  # fmt: skip\n\ny = 2\n"
+],
+"preview: multi ; import": [
+"from a import (\n    b,\n); import c  # fmt: skip\ny = 2\n",
+"from a import (\n    b,\n); import c  # fmt: skip\n\ny = 2\n",
+"from a import (\n    b,\n); import c  # fmt: skip\n\ny = 2\n"
+],
+"preview: in function skip": [
+"def f():\n    import a  # fmt: skip\n    x = 1\n",
+"def f():\n    import a  # fmt: skip\n\n    x = 1\n",
+"def f():\n    import a  # fmt: skip\n\n    x = 1\n"
+],
+"preview: in function multi": [
+"def f():\n    from a import (\n        b,\n    )  # fmt: skip\n    x = 1\n",
+"def f():\n    from a import (\n        b,\n    )  # fmt: skip\n\n    x = 1\n",
+"def f():\n    from a import (\n        b,\n    )  # fmt: skip\n\n    x = 1\n"
+],
+"preview: in if multi": [
+"if x:\n    from a import (\n        b,\n    )  # fmt: skip\n    y = 1\n",
+"if x:\n    from a import (\n        b,\n    )  # fmt: skip\n\n    y = 1\n",
+"if x:\n    from a import (\n        b,\n    )  # fmt: skip\n\n    y = 1\n"
+],
+"preview: skip string ;": [
+"from a import (\n    b,\n); x = ';import '  # fmt: skip\ny = 2\n",
+"from a import (\n    b,\n); x = ';import '  # fmt: skip\n\ny = 2\n",
+"from a import (\n    b,\n); x = ';import '  # fmt: skip\n\ny = 2\n"
+],
+"preview: skip hash": [
+"from a import (\n    b,  # c; d\n)  # fmt: skip\ny = 2\n",
+"from a import (\n    b,  # c; d\n)  # fmt: skip\n\ny = 2\n",
+"from a import (\n    b,  # c; d\n)  # fmt: skip\n\ny = 2\n"
+],
+"preview: future": [
+"from __future__ import annotations  # fmt: skip\nx = 1\n",
+"from __future__ import annotations  # fmt: skip\n\nx = 1\n",
+"from __future__ import annotations  # fmt: skip\n\nx = 1\n"
+],
+"pyi: plain skip import, stmt": [
+"import a  # fmt: skip\nx = 1\n",
+"import a  # fmt: skip\n\nx = 1\n",
+"import a  # fmt: skip\n\nx = 1\n"
+],
+"pyi: plain skip from, stmt": [
+"from a import (b)  # fmt: skip\nx = 1\n",
+"from a import (b)  # fmt: skip\n\nx = 1\n",
+"from a import (b)  # fmt: skip\n\nx = 1\n"
+],
+"pyi: multi skip, stmt": [
+"from a import (\n    b,\n)  # fmt: skip\nx = 1\n",
+"from a import (\n    b,\n)  # fmt: skip\n\nx = 1\n",
+"from a import (\n    b,\n)  # fmt: skip\n\nx = 1\n"
+],
+"pyi: one line ; import skip": [
+"import a; import b  # fmt: skip\ny = 2\n",
+"import a; import b  # fmt: skip\n\ny = 2\n",
+"import a; import b  # fmt: skip\n\ny = 2\n"
+],
+"pyi: multi ; import": [
+"from a import (\n    b,\n); import c  # fmt: skip\ny = 2\n",
+"from a import (\n    b,\n); import c  # fmt: skip\n\ny = 2\n",
+"from a import (\n    b,\n); import c  # fmt: skip\n\ny = 2\n"
+],
+"pyi: in function skip": [
+"def f():\n    import a  # fmt: skip\n    x = 1\n",
+"def f():\n    import a  # fmt: skip\n\n    x = 1\n",
+"def f():\n    import a  # fmt: skip\n\n    x = 1\n"
+],
+"pyi: in function multi": [
+"def f():\n    from a import (\n        b,\n    )  # fmt: skip\n    x = 1\n",
+"def f():\n    from a import (\n        b,\n    )  # fmt: skip\n\n    x = 1\n",
+"def f():\n    from a import (\n        b,\n    )  # fmt: skip\n\n    x = 1\n"
+],
+"pyi: in if multi": [
+"if x:\n    from a import (\n        b,\n    )  # fmt: skip\n    y = 1\n",
+"if x:\n    from a import (\n        b,\n    )  # fmt: skip\n\n    y = 1\n",
+"if x:\n    from a import (\n        b,\n    )  # fmt: skip\n\n    y = 1\n"
+],
+"pyi: skip string ;": [
+"from a import (\n    b,\n); x = ';import '  # fmt: skip\ny = 2\n",
+"from a import (\n    b,\n); x = ';import '  # fmt: skip\n\ny = 2\n",
+"from a import (\n    b,\n); x = ';import '  # fmt: skip\n\ny = 2\n"
+],
+"pyi: skip hash": [
+"from a import (\n    b,  # c; d\n)  # fmt: skip\ny = 2\n",
+"from a import (\n    b,  # c; d\n)  # fmt: skip\n\ny = 2\n",
+"from a import (\n    b,  # c; d\n)  # fmt: skip\n\ny = 2\n"
+],
+"pyi: future": [
+"from __future__ import annotations  # fmt: skip\nx = 1\n",
+"from __future__ import annotations  # fmt: skip\n\nx = 1\n",
+"from __future__ import annotations  # fmt: skip\n\nx = 1\n"
+]
+}
+},
+"psf__black-41262510569|c8df50b40b78": {
+"same": 54,
+"of": 84,
+"differs": {
+"stable: plain skip import, stmt": [
+"import a  # fmt: skip\nx = 1\n",
+"import a  # fmt: skip\n\nx = 1\n",
+"import a  # fmt: skip\n\nx = 1\n"
+],
+"stable: plain skip from, stmt": [
+"from a import (b)  # fmt: skip\nx = 1\n",
+"from a import (b)  # fmt: skip\n\nx = 1\n",
+"from a import (b)  # fmt: skip\n\nx = 1\n"
+],
+"stable: multi skip, stmt": [
+"from a import (\n    b,\n)  # fmt: skip\nx = 1\n",
+"from a import (\n    b,\n)  # fmt: skip\n\nx = 1\n",
+"from a import (\n    b,\n)  # fmt: skip\n\nx = 1\n"
+],
+"stable: one line ; import skip": [
+"import a; import b  # fmt: skip\ny = 2\n",
+"import a; import b  # fmt: skip\n\ny = 2\n",
+"import a; import b  # fmt: skip\n\ny = 2\n"
+],
+"stable: multi ; import": [
+"from a import (\n    b,\n); import c  # fmt: skip\ny = 2\n",
+"from a import (\n    b,\n); import c  # fmt: skip\n\ny = 2\n",
+"from a import (\n    b,\n); import c  # fmt: skip\n\ny = 2\n"
+],
+"stable: in function skip": [
+"def f():\n    import a  # fmt: skip\n    x = 1\n",
+"def f():\n    import a  # fmt: skip\n\n    x = 1\n",
+"def f():\n    import a  # fmt: skip\n\n    x = 1\n"
+],
+"stable: in function multi": [
+"def f():\n    from a import (\n        b,\n    )  # fmt: skip\n    x = 1\n",
+"def f():\n    from a import (\n        b,\n    )  # fmt: skip\n\n    x = 1\n",
+"def f():\n    from a import (\n        b,\n    )  # fmt: skip\n\n    x = 1\n"
+],
+"stable: in if multi": [
+"if x:\n    from a import (\n        b,\n    )  # fmt: skip\n    y = 1\n",
+"if x:\n    from a import (\n        b,\n    )  # fmt: skip\n\n    y = 1\n",
+"if x:\n    from a import (\n        b,\n    )  # fmt: skip\n\n    y = 1\n"
+],
+"stable: skip hash": [
+"from a import (\n    b,  # c; d\n)  # fmt: skip\ny = 2\n",
+"from a import (\n    b,  # c; d\n)  # fmt: skip\n\ny = 2\n",
+"from a import (\n    b,  # c; d\n)  # fmt: skip\n\ny = 2\n"
+],
+"stable: future": [
+"from __future__ import annotations  # fmt: skip\nx = 1\n",
+"from __future__ import annotations  # fmt: skip\n\nx = 1\n",
+"from __future__ import annotations  # fmt: skip\n\nx = 1\n"
+],
+"preview: plain skip import, stmt": [
+"import a  # fmt: skip\nx = 1\n",
+"import a  # fmt: skip\n\nx = 1\n",
+"import a  # fmt: skip\n\nx = 1\n"
+],
+"preview: plain skip from, stmt": [
+"from a import (b)  # fmt: skip\nx = 1\n",
+"from a import (b)  # fmt: skip\n\nx = 1\n",
+"from a import (b)  # fmt: skip\n\nx = 1\n"
+],
+"preview: multi skip, stmt": [
+"from a import (\n    b,\n)  # fmt: skip\nx = 1\n",
+"from a import (\n    b,\n)  # fmt: skip\n\nx = 1\n",
+"from a import (\n    b,\n)  # fmt: skip\n\nx = 1\n"
+],
+"preview: one line ; import skip": [
+"import a; import b  # fmt: skip\ny = 2\n",
+"import a; import b  # fmt: skip\n\ny = 2\n",
+"import a; import b  # fmt: skip\n\ny = 2\n"
+],
+"preview: multi ; import": [
+"from a import (\n    b,\n); import c  # fmt: skip\ny = 2\n",
+"from a import (\n    b,\n); import c  # fmt: skip\n\ny = 2\n",
+"from a import (\n    b,\n); import c  # fmt: skip\n\ny = 2\n"
+],
+"preview: in function skip": [
+"def f():\n    import a  # fmt: skip\n    x = 1\n",
+"def f():\n    import a  # fmt: skip\n\n    x = 1\n",
+"def f():\n    import a  # fmt: skip\n\n    x = 1\n"
+],
+"preview: in function multi": [
+"def f():\n    from a import (\n        b,\n    )  # fmt: skip\n    x = 1\n",
+"def f():\n    from a import (\n        b,\n    )  # fmt: skip\n\n    x = 1\n",
+"def f():\n    from a import (\n        b,\n    )  # fmt: skip\n\n    x = 1\n"
+],
+"preview: in if multi": [
+"if x:\n    from a import (\n        b,\n    )  # fmt: skip\n    y = 1\n",
+"if x:\n    from a import (\n        b,\n    )  # fmt: skip\n\n    y = 1\n",
+"if x:\n    from a import (\n        b,\n    )  # fmt: skip\n\n    y = 1\n"
+],
+"preview: skip hash": [
+"from a import (\n    b,  # c; d\n)  # fmt: skip\ny = 2\n",
+"from a import (\n    b,  # c; d\n)  # fmt: skip\n\ny = 2\n",
+"from a import (\n    b,  # c; d\n)  # fmt: skip\n\ny = 2\n"
+],
+"preview: future": [
+"from __future__ import annotations  # fmt: skip\nx = 1\n",
+"from __future__ import annotations  # fmt: skip\n\nx = 1\n",
+"from __future__ import annotations  # fmt: skip\n\nx = 1\n"
+],
+"pyi: plain skip import, stmt": [
+"import a  # fmt: skip\nx = 1\n",
+"import a  # fmt: skip\n\nx = 1\n",
+"import a  # fmt: skip\n\nx = 1\n"
+],
+"pyi: plain skip from, stmt": [
+"from a import (b)  # fmt: skip\nx = 1\n",
+"from a import (b)  # fmt: skip\n\nx = 1\n",
+"from a import (b)  # fmt: skip\n\nx = 1\n"
+],
+"pyi: multi skip, stmt": [
+"from a import (\n    b,\n)  # fmt: skip\nx = 1\n",
+"from a import (\n    b,\n)  # fmt: skip\n\nx = 1\n",
+"from a import (\n    b,\n)  # fmt: skip\n\nx = 1\n"
+],
+"pyi: one line ; import skip": [
+"import a; import b  # fmt: skip\ny = 2\n",
+"import a; import b  # fmt: skip\n\ny = 2\n",
+"import a; import b  # fmt: skip\n\ny = 2\n"
+],
+"pyi: multi ; import": [
+"from a import (\n    b,\n); import c  # fmt: skip\ny = 2\n",
+"from a import (\n    b,\n); import c  # fmt: skip\n\ny = 2\n",
+"from a import (\n    b,\n); import c  # fmt: skip\n\ny = 2\n"
+],
+"pyi: in function skip": [
+"def f():\n    import a  # fmt: skip\n    x = 1\n",
+"def f():\n    import a  # fmt: skip\n\n    x = 1\n",
+"def f():\n    import a  # fmt: skip\n\n    x = 1\n"
+],
+"pyi: in function multi": [
+"def f():\n    from a import (\n        b,\n    )  # fmt: skip\n    x = 1\n",
+"def f():\n    from a import (\n        b,\n    )  # fmt: skip\n\n    x = 1\n",
+"def f():\n    from a import (\n        b,\n    )  # fmt: skip\n\n    x = 1\n"
+],
+"pyi: in if multi": [
+"if x:\n    from a import (\n        b,\n    )  # fmt: skip\n    y = 1\n",
+"if x:\n    from a import (\n        b,\n    )  # fmt: skip\n\n    y = 1\n",
+"if x:\n    from a import (\n        b,\n    )  # fmt: skip\n\n    y = 1\n"
+],
+"pyi: skip hash": [
+"from a import (\n    b,  # c; d\n)  # fmt: skip\ny = 2\n",
+"from a import (\n    b,  # c; d\n)  # fmt: skip\n\ny = 2\n",
+"from a import (\n    b,  # c; d\n)  # fmt: skip\n\ny = 2\n"
+],
+"pyi: future": [
+"from __future__ import annotations  # fmt: skip\nx = 1\n",
+"from __future__ import annotations  # fmt: skip\n\nx = 1\n",
+"from __future__ import annotations  # fmt: skip\n\nx = 1\n"
+]
+}
+},
+"psf__black-41262510569|b9904deb1dbe": {
+"same": 51,
+"of": 84,
+"differs": {
+"stable: plain skip import, stmt": [
+"import a  # fmt: skip\nx = 1\n",
+"import a  # fmt: skip\n\nx = 1\n",
+"import a  # fmt: skip\n\nx = 1\n"
+],
+"stable: plain skip from, stmt": [
+"from a import (b)  # fmt: skip\nx = 1\n",
+"from a import (b)  # fmt: skip\n\nx = 1\n",
+"from a import (b)  # fmt: skip\n\nx = 1\n"
+],
+"stable: multi skip, stmt": [
+"from a import (\n    b,\n)  # fmt: skip\nx = 1\n",
+"from a import (\n    b,\n)  # fmt: skip\n\nx = 1\n",
+"from a import (\n    b,\n)  # fmt: skip\n\nx = 1\n"
+],
+"stable: one line ; import skip": [
+"import a; import b  # fmt: skip\ny = 2\n",
+"import a; import b  # fmt: skip\n\ny = 2\n",
+"import a; import b  # fmt: skip\n\ny = 2\n"
+],
+"stable: multi ; import": [
+"from a import (\n    b,\n); import c  # fmt: skip\ny = 2\n",
+"from a import (\n    b,\n); import c  # fmt: skip\n\ny = 2\n",
+"from a import (\n    b,\n); import c  # fmt: skip\n\ny = 2\n"
+],
+"stable: in function skip": [
+"def f():\n    import a  # fmt: skip\n    x = 1\n",
+"def f():\n    import a  # fmt: skip\n\n    x = 1\n",
+"def f():\n    import a  # fmt: skip\n\n    x = 1\n"
+],
+"stable: in function multi": [
+"def f():\n    from a import (\n        b,\n    )  # fmt: skip\n    x = 1\n",
+"def f():\n    from a import (\n        b,\n    )  # fmt: skip\n\n    x = 1\n",
+"def f():\n    from a import (\n        b,\n    )  # fmt: skip\n\n    x = 1\n"
+],
+"stable: in if multi": [
+"if x:\n    from a import (\n        b,\n    )  # fmt: skip\n    y = 1\n",
+"if x:\n    from a import (\n        b,\n    )  # fmt: skip\n\n    y = 1\n",
+"if x:\n    from a import (\n        b,\n    )  # fmt: skip\n\n    y = 1\n"
+],
+"stable: skip string ;": [
+"from a import (\n    b,\n); x = ';import '  # fmt: skip\ny = 2\n",
+"from a import (\n    b,\n); x = ';import '  # fmt: skip\n\ny = 2\n",
+"from a import (\n    b,\n); x = ';import '  # fmt: skip\n\ny = 2\n"
+],
+"stable: skip hash": [
+"from a import (\n    b,  # c; d\n)  # fmt: skip\ny = 2\n",
+"from a import (\n    b,  # c; d\n)  # fmt: skip\n\ny = 2\n",
+"from a import (\n    b,  # c; d\n)  # fmt: skip\n\ny = 2\n"
+],
+"stable: future": [
+"from __future__ import annotations  # fmt: skip\nx = 1\n",
+"from __future__ import annotations  # fmt: skip\n\nx = 1\n",
+"from __future__ import annotations  # fmt: skip\n\nx = 1\n"
+],
+"preview: plain skip import, stmt": [
+"import a  # fmt: skip\nx = 1\n",
+"import a  # fmt: skip\n\nx = 1\n",
+"import a  # fmt: skip\n\nx = 1\n"
+],
+"preview: plain skip from, stmt": [
+"from a import (b)  # fmt: skip\nx = 1\n",
+"from a import (b)  # fmt: skip\n\nx = 1\n",
+"from a import (b)  # fmt: skip\n\nx = 1\n"
+],
+"preview: multi skip, stmt": [
+"from a import (\n    b,\n)  # fmt: skip\nx = 1\n",
+"from a import (\n    b,\n)  # fmt: skip\n\nx = 1\n",
+"from a import (\n    b,\n)  # fmt: skip\n\nx = 1\n"
+],
+"preview: one line ; import skip": [
+"import a; import b  # fmt: skip\ny = 2\n",
+"import a; import b  # fmt: skip\n\ny = 2\n",
+"import a; import b  # fmt: skip\n\ny = 2\n"
+],
+"preview: multi ; import": [
+"from a import (\n    b,\n); import c  # fmt: skip\ny = 2\n",
+"from a import (\n    b,\n); import c  # fmt: skip\n\ny = 2\n",
+"from a import (\n    b,\n); import c  # fmt: skip\n\ny = 2\n"
+],
+"preview: in function skip": [
+"def f():\n    import a  # fmt: skip\n    x = 1\n",
+"def f():\n    import a  # fmt: skip\n\n    x = 1\n",
+"def f():\n    import a  # fmt: skip\n\n    x = 1\n"
+],
+"preview: in function multi": [
+"def f():\n    from a import (\n        b,\n    )  # fmt: skip\n    x = 1\n",
+"def f():\n    from a import (\n        b,\n    )  # fmt: skip\n\n    x = 1\n",
+"def f():\n    from a import (\n        b,\n    )  # fmt: skip\n\n    x = 1\n"
+],
+"preview: in if multi": [
+"if x:\n    from a import (\n        b,\n    )  # fmt: skip\n    y = 1\n",
+"if x:\n    from a import (\n        b,\n    )  # fmt: skip\n\n    y = 1\n",
+"if x:\n    from a import (\n        b,\n    )  # fmt: skip\n\n    y = 1\n"
+],
+"preview: skip string ;": [
+"from a import (\n    b,\n); x = ';import '  # fmt: skip\ny = 2\n",
+"from a import (\n    b,\n); x = ';import '  # fmt: skip\n\ny = 2\n",
+"from a import (\n    b,\n); x = ';import '  # fmt: skip\n\ny = 2\n"
+],
+"preview: skip hash": [
+"from a import (\n    b,  # c; d\n)  # fmt: skip\ny = 2\n",
+"from a import (\n    b,  # c; d\n)  # fmt: skip\n\ny = 2\n",
+"from a import (\n    b,  # c; d\n)  # fmt: skip\n\ny = 2\n"
+],
+"preview: future": [
+"from __future__ import annotations  # fmt: skip\nx = 1\n",
+"from __future__ import annotations  # fmt: skip\n\nx = 1\n",
+"from __future__ import annotations  # fmt: skip\n\nx = 1\n"
+],
+"pyi: plain skip import, stmt": [
+"import a  # fmt: skip\nx = 1\n",
+"import a  # fmt: skip\n\nx = 1\n",
+"import a  # fmt: skip\n\nx = 1\n"
+],
+"pyi: plain skip from, stmt": [
+"from a import (b)  # fmt: skip\nx = 1\n",
+"from a import (b)  # fmt: skip\n\nx = 1\n",
+"from a import (b)  # fmt: skip\n\nx = 1\n"
+],
+"pyi: multi skip, stmt": [
+"from a import (\n    b,\n)  # fmt: skip\nx = 1\n",
+"from a import (\n    b,\n)  # fmt: skip\n\nx = 1\n",
+"from a import (\n    b,\n)  # fmt: skip\n\nx = 1\n"
+],
+"pyi: one line ; import skip": [
+"import a; import b  # fmt: skip\ny = 2\n",
+"import a; import b  # fmt: skip\n\ny = 2\n",
+"import a; import b  # fmt: skip\n\ny = 2\n"
+],
+"pyi: multi ; import": [
+"from a import (\n    b,\n); import c  # fmt: skip\ny = 2\n",
+"from a import (\n    b,\n); import c  # fmt: skip\n\ny = 2\n",
+"from a import (\n    b,\n); import c  # fmt: skip\n\ny = 2\n"
+],
+"pyi: in function skip": [
+"def f():\n    import a  # fmt: skip\n    x = 1\n",
+"def f():\n    import a  # fmt: skip\n\n    x = 1\n",
+"def f():\n    import a  # fmt: skip\n\n    x = 1\n"
+],
+"pyi: in function multi": [
+"def f():\n    from a import (\n        b,\n    )  # fmt: skip\n    x = 1\n",
+"def f():\n    from a import (\n        b,\n    )  # fmt: skip\n\n    x = 1\n",
+"def f():\n    from a import (\n        b,\n    )  # fmt: skip\n\n    x = 1\n"
+],
+"pyi: in if multi": [
+"if x:\n    from a import (\n        b,\n    )  # fmt: skip\n    y = 1\n",
+"if x:\n    from a import (\n        b,\n    )  # fmt: skip\n\n    y = 1\n",
+"if x:\n    from a import (\n        b,\n    )  # fmt: skip\n\n    y = 1\n"
+],
+"pyi: skip string ;": [
+"from a import (\n    b,\n); x = ';import '  # fmt: skip\ny = 2\n",
+"from a import (\n    b,\n); x = ';import '  # fmt: skip\n\ny = 2\n",
+"from a import (\n    b,\n); x = ';import '  # fmt: skip\n\ny = 2\n"
+],
+"pyi: skip hash": [
+"from a import (\n    b,  # c; d\n)  # fmt: skip\ny = 2\n",
+"from a import (\n    b,  # c; d\n)  # fmt: skip\n\ny = 2\n",
+"from a import (\n    b,  # c; d\n)  # fmt: skip\n\ny = 2\n"
+],
+"pyi: future": [
+"from __future__ import annotations  # fmt: skip\nx = 1\n",
+"from __future__ import annotations  # fmt: skip\n\nx = 1\n",
+"from __future__ import annotations  # fmt: skip\n\nx = 1\n"
+]
+}
+},
+"psf__black-41262510569|c661af5eb0fb": {
+"same": 54,
+"of": 84,
+"differs": {
+"stable: plain skip import, stmt": [
+"import a  # fmt: skip\nx = 1\n",
+"import a  # fmt: skip\n\nx = 1\n",
+"import a  # fmt: skip\n\nx = 1\n"
+],
+"stable: plain skip from, stmt": [
+"from a import (b)  # fmt: skip\nx = 1\n",
+"from a import (b)  # fmt: skip\n\nx = 1\n",
+"from a import (b)  # fmt: skip\n\nx = 1\n"
+],
+"stable: multi skip, stmt": [
+"from a import (\n    b,\n)  # fmt: skip\nx = 1\n",
+"from a import (\n    b,\n)  # fmt: skip\n\nx = 1\n",
+"from a import (\n    b,\n)  # fmt: skip\n\nx = 1\n"
+],
+"stable: one line ; import skip": [
+"import a; import b  # fmt: skip\ny = 2\n",
+"import a; import b  # fmt: skip\n\ny = 2\n",
+"import a; import b  # fmt: skip\n\ny = 2\n"
+],
+"stable: multi ; import": [
+"from a import (\n    b,\n); import c  # fmt: skip\ny = 2\n",
+"from a import (\n    b,\n); import c  # fmt: skip\n\ny = 2\n",
+"from a import (\n    b,\n); import c  # fmt: skip\n\ny = 2\n"
+],
+"stable: in function skip": [
+"def f():\n    import a  # fmt: skip\n    x = 1\n",
+"def f():\n    import a  # fmt: skip\n\n    x = 1\n",
+"def f():\n    import a  # fmt: skip\n\n    x = 1\n"
+],
+"stable: in function multi": [
+"def f():\n    from a import (\n        b,\n    )  # fmt: skip\n    x = 1\n",
+"def f():\n    from a import (\n        b,\n    )  # fmt: skip\n\n    x = 1\n",
+"def f():\n    from a import (\n        b,\n    )  # fmt: skip\n\n    x = 1\n"
+],
+"stable: in if multi": [
+"if x:\n    from a import (\n        b,\n    )  # fmt: skip\n    y = 1\n",
+"if x:\n    from a import (\n        b,\n    )  # fmt: skip\n\n    y = 1\n",
+"if x:\n    from a import (\n        b,\n    )  # fmt: skip\n\n    y = 1\n"
+],
+"stable: skip hash": [
+"from a import (\n    b,  # c; d\n)  # fmt: skip\ny = 2\n",
+"from a import (\n    b,  # c; d\n)  # fmt: skip\n\ny = 2\n",
+"from a import (\n    b,  # c; d\n)  # fmt: skip\n\ny = 2\n"
+],
+"stable: future": [
+"from __future__ import annotations  # fmt: skip\nx = 1\n",
+"from __future__ import annotations  # fmt: skip\n\nx = 1\n",
+"from __future__ import annotations  # fmt: skip\n\nx = 1\n"
+],
+"preview: plain skip import, stmt": [
+"import a  # fmt: skip\nx = 1\n",
+"import a  # fmt: skip\n\nx = 1\n",
+"import a  # fmt: skip\n\nx = 1\n"
+],
+"preview: plain skip from, stmt": [
+"from a import (b)  # fmt: skip\nx = 1\n",
+"from a import (b)  # fmt: skip\n\nx = 1\n",
+"from a import (b)  # fmt: skip\n\nx = 1\n"
+],
+"preview: multi skip, stmt": [
+"from a import (\n    b,\n)  # fmt: skip\nx = 1\n",
+"from a import (\n    b,\n)  # fmt: skip\n\nx = 1\n",
+"from a import (\n    b,\n)  # fmt: skip\n\nx = 1\n"
+],
+"preview: one line ; import skip": [
+"import a; import b  # fmt: skip\ny = 2\n",
+"import a; import b  # fmt: skip\n\ny = 2\n",
+"import a; import b  # fmt: skip\n\ny = 2\n"
+],
+"preview: multi ; import": [
+"from a import (\n    b,\n); import c  # fmt: skip\ny = 2\n",
+"from a import (\n    b,\n); import c  # fmt: skip\n\ny = 2\n",
+"from a import (\n    b,\n); import c  # fmt: skip\n\ny = 2\n"
+],
+"preview: in function skip": [
+"def f():\n    import a  # fmt: skip\n    x = 1\n",
+"def f():\n    import a  # fmt: skip\n\n    x = 1\n",
+"def f():\n    import a  # fmt: skip\n\n    x = 1\n"
+],
+"preview: in function multi": [
+"def f():\n    from a import (\n        b,\n    )  # fmt: skip\n    x = 1\n",
+"def f():\n    from a import (\n        b,\n    )  # fmt: skip\n\n    x = 1\n",
+"def f():\n    from a import (\n        b,\n    )  # fmt: skip\n\n    x = 1\n"
+],
+"preview: in if multi": [
+"if x:\n    from a import (\n        b,\n    )  # fmt: skip\n    y = 1\n",
+"if x:\n    from a import (\n        b,\n    )  # fmt: skip\n\n    y = 1\n",
+"if x:\n    from a import (\n        b,\n    )  # fmt: skip\n\n    y = 1\n"
+],
+"preview: skip hash": [
+"from a import (\n    b,  # c; d\n)  # fmt: skip\ny = 2\n",
+"from a import (\n    b,  # c; d\n)  # fmt: skip\n\ny = 2\n",
+"from a import (\n    b,  # c; d\n)  # fmt: skip\n\ny = 2\n"
+],
+"preview: future": [
+"from __future__ import annotations  # fmt: skip\nx = 1\n",
+"from __future__ import annotations  # fmt: skip\n\nx = 1\n",
+"from __future__ import annotations  # fmt: skip\n\nx = 1\n"
+],
+"pyi: plain skip import, stmt": [
+"import a  # fmt: skip\nx = 1\n",
+"import a  # fmt: skip\n\nx = 1\n",
+"import a  # fmt: skip\n\nx = 1\n"
+],
+"pyi: plain skip from, stmt": [
+"from a import (b)  # fmt: skip\nx = 1\n",
+"from a import (b)  # fmt: skip\n\nx = 1\n",
+"from a import (b)  # fmt: skip\n\nx = 1\n"
+],
+"pyi: multi skip, stmt": [
+"from a import (\n    b,\n)  # fmt: skip\nx = 1\n",
+"from a import (\n    b,\n)  # fmt: skip\n\nx = 1\n",
+"from a import (\n    b,\n)  # fmt: skip\n\nx = 1\n"
+],
+"pyi: one line ; import skip": [
+"import a; import b  # fmt: skip\ny = 2\n",
+"import a; import b  # fmt: skip\n\ny = 2\n",
+"import a; import b  # fmt: skip\n\ny = 2\n"
+],
+"pyi: multi ; import": [
+"from a import (\n    b,\n); import c  # fmt: skip\ny = 2\n",
+"from a import (\n    b,\n); import c  # fmt: skip\n\ny = 2\n",
+"from a import (\n    b,\n); import c  # fmt: skip\n\ny = 2\n"
+],
+"pyi: in function skip": [
+"def f():\n    import a  # fmt: skip\n    x = 1\n",
+"def f():\n    import a  # fmt: skip\n\n    x = 1\n",
+"def f():\n    import a  # fmt: skip\n\n    x = 1\n"
+],
+"pyi: in function multi": [
+"def f():\n    from a import (\n        b,\n    )  # fmt: skip\n    x = 1\n",
+"def f():\n    from a import (\n        b,\n    )  # fmt: skip\n\n    x = 1\n",
+"def f():\n    from a import (\n        b,\n    )  # fmt: skip\n\n    x = 1\n"
+],
+"pyi: in if multi": [
+"if x:\n    from a import (\n        b,\n    )  # fmt: skip\n    y = 1\n",
+"if x:\n    from a import (\n        b,\n    )  # fmt: skip\n\n    y = 1\n",
+"if x:\n    from a import (\n        b,\n    )  # fmt: skip\n\n    y = 1\n"
+],
+"pyi: skip hash": [
+"from a import (\n    b,  # c; d\n)  # fmt: skip\ny = 2\n",
+"from a import (\n    b,  # c; d\n)  # fmt: skip\n\ny = 2\n",
+"from a import (\n    b,  # c; d\n)  # fmt: skip\n\ny = 2\n"
+],
+"pyi: future": [
+"from __future__ import annotations  # fmt: skip\nx = 1\n",
+"from __future__ import annotations  # fmt: skip\n\nx = 1\n",
+"from __future__ import annotations  # fmt: skip\n\nx = 1\n"
+]
+}
+},
+"psf__black-41262510569|96f69514d2fb": {
+"same": 84,
+"of": 84,
+"differs": {}
+},
+"ansible__ansible-lint-42267811000|99070615f327": {
+"same": 70,
+"of": 90,
+"differs": {
+"group_vars/all.yml yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"host_vars/h.yml yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"vars/main.yml yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"playbooks/x.yml yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"foo.yml None": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"foo.yml yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"roles/r/defaults/main.yml yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"vars.json yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+3
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"group_vars/all.json yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+3
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"molecule/default/molecule.yml None": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"molecule/default/molecule.yml yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+".github/workflows/ci.yml None": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+2
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+".github/workflows/ci.yml yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+2
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"galaxy.yml yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"docker-compose.yml None": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"docker-compose.yml yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"spacing.yml None": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[spacing]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"spacing.yml yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[spacing]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"group_vars/spacing.yml yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[spacing]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+],
+"meta/main.yml yaml": [
+[
+"yaml",
+[]
+],
+[
+"yaml",
+[
+[
+"jinja[duplicate-filter]",
+1
+]
+]
+],
+[
+"yaml",
+[]
+]
+]
+}
+},
+"pypa__virtualenv-38984299931|d668b56b2ae5": {
+"same": 13,
+"of": 29,
+"differs": {
+"plain simple": [
+[
+"#!/bin/sh\n'''exec' D/bin/python \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/bin/python\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!D/bin/python\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"plain args": [
+[
+"#!D/bin/python -E\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!/bin/sh\n'''exec' D/bin/python \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/bin/python -E\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"space quoted": [
+[
+"#!\"D/my env/bin/python\"\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!/bin/sh\n'''exec' 'D/my env/bin/python' \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!\"D/my env/bin/python\"\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"space args": [
+[
+"#!D/my env/bin/python -E\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!/bin/sh\n'''exec' 'D/my env/bin/python' \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/my env/bin/python -E\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"tab quoted": [
+[
+"#!\"D/my\tenv/bin/python\"\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!/bin/sh\n'''exec' 'D/my\tenv/bin/python' \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!\"D/my\tenv/bin/python\"\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"tab args": [
+[
+"#!D/my\tenv/bin/python -E\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!/bin/sh\n'''exec' 'D/my\tenv/bin/python' \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/my\tenv/bin/python -E\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"long simple": [
+[
+"#!/bin/sh\n'''exec' D/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/python \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/python\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!D/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/python\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"long args": [
+[
+"#!D/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/python -E\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!/bin/sh\n'''exec' D/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/python \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/python -E\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"unicode simple": [
+[
+"#!/bin/sh\n'''exec' 'D/\u00e9/bin/python' \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/\u00e9/bin/python\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!D/\u00e9/bin/python\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"unicode args": [
+[
+"#!D/\u00e9/bin/python -E\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!/bin/sh\n'''exec' 'D/\u00e9/bin/python' \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/\u00e9/bin/python -E\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"nbsp simple": [
+[
+"#!/bin/sh\n'''exec' 'D/a\u00a0b/python' \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/a\u00a0b/python\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!D/a\u00a0b/python\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"nbsp args": [
+[
+"#!D/a\u00a0b/python -E\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!/bin/sh\n'''exec' 'D/a\u00a0b/python' \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/a\u00a0b/python -E\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"other python": [
+[
+"#!/usr/bin/env python\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!/bin/sh\n'''exec' 'D/my env/bin/python' \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!/usr/bin/env python\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"other with space": [
+[
+"#!/usr/bin/env python3 -x\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!/bin/sh\n'''exec' 'D/my env/bin/python' \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!/usr/bin/env python3 -x\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"crlf": [
+[
+"#!D/my env/bin/python\r\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!/bin/sh\n'''exec' 'D/my env/bin/python' \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/my env/bin/python\r\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"no newline": [
+[
+"#!D/my env/bin/python",
+true,
+"0o100755"
+],
+"IndexError: list index out of range",
+[
+"#!D/my env/bin/python",
+true,
+"0o100755"
+]
+]
+}
+},
+"pypa__virtualenv-38984299931|3d5d4e4163b0": {
+"same": 22,
+"of": 29,
+"differs": {
+"plain simple": [
+[
+"#!/bin/sh\n'''exec' D/bin/python \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/bin/python\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!D/bin/python\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"space simple": [
+[
+"#!/bin/sh\n'''exec' 'D/my env/bin/python' \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/my env/bin/python\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!D/my env/bin/python\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"tab quoted": [
+[
+"#!\"D/my\tenv/bin/python\"\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!/bin/sh\n'''exec' 'D/my\tenv/bin/python' \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!\"D/my\tenv/bin/python\"\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"tab args": [
+[
+"#!D/my\tenv/bin/python -E\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!/bin/sh\n'''exec' 'D/my\tenv/bin/python' \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/my\tenv/bin/python -E\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"long simple": [
+[
+"#!/bin/sh\n'''exec' D/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/python \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/python\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!D/xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx/python\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"unicode simple": [
+[
+"#!/bin/sh\n'''exec' 'D/\u00e9/bin/python' \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/\u00e9/bin/python\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!D/\u00e9/bin/python\nimport sys\n",
+true,
+"0o100755"
+]
+],
+"nbsp simple": [
+[
+"#!/bin/sh\n'''exec' 'D/a\u00a0b/python' \"$0\" \"$@\"\n' '''\nimport sys\n",
+false,
+"0o100755"
+],
+[
+"#!D/a\u00a0b/python\nimport sys\n",
+true,
+"0o100755"
+],
+[
+"#!D/a\u00a0b/python\nimport sys\n",
+true,
+"0o100755"
+]
+]
+}
+},
+"pytest-dev__pytest-48980595281|89060c5940bc": {
+"same": 33,
+"of": 33,
+"differs": {}
+},
+"pytest-dev__pytest-48980595281|4425eb9f477a": {
+"same": 33,
+"of": 33,
+"differs": {}
+},
+"pytest-dev__pytest-48980595281|5d877c9ce9b2": {
+"same": 33,
+"of": 33,
+"differs": {}
+},
+"pytest-dev__pytest-48980595281|ab6f9d9d3459": {
+"same": 18,
+"of": 33,
+"differs": {
+"one setup error ": [
+[
+"ERRORS",
+"ERROR at setup of test_x",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+]
+],
+"one setup error -v": [
+[
+"ERRORS",
+"ERROR at setup of test_x",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+]
+],
+"one setup error --tb=line": [
+[
+"ERRORS",
+"ERROR at setup of test_x",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+]
+],
+"same name in classes ": [
+[
+"ERRORS",
+"ERROR at setup of test_x",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+]
+],
+"same name in classes -v": [
+[
+"ERRORS",
+"ERROR at setup of test_x",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+]
+],
+"same name in classes --tb=line": [
+[
+"ERRORS",
+"ERROR at setup of test_x",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+]
+],
+"setup and teardown ": [
+[
+"ERRORS",
+"ERROR at setup of test_x",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+]
+],
+"setup and teardown -v": [
+[
+"ERRORS",
+"ERROR at setup of test_x",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+]
+],
+"setup and teardown --tb=line": [
+[
+"ERRORS",
+"ERROR at setup of test_x",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+]
+],
+"same test both phases ": [
+[
+"ERRORS",
+"ERROR at setup of test_x",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+]
+],
+"same test both phases -v": [
+[
+"ERRORS",
+"ERROR at setup of test_x",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+]
+],
+"same test both phases --tb=line": [
+[
+"ERRORS",
+"ERROR at setup of test_x",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+]
+],
+"param ": [
+[
+"ERRORS",
+"ERROR at setup of test_x",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+]
+],
+"param -v": [
+[
+"ERRORS",
+"ERROR at setup of test_x",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+]
+],
+"param --tb=line": [
+[
+"ERRORS",
+"ERROR at setup of test_x",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+]
+]
+}
+},
+"pytest-dev__pytest-48980595281|88d5fd8816b9": {
+"same": 18,
+"of": 33,
+"differs": {
+"one setup error ": [
+[
+"ERRORS",
+"ERROR at setup of test_x",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+]
+],
+"one setup error -v": [
+[
+"ERRORS",
+"ERROR at setup of test_x",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+]
+],
+"one setup error --tb=line": [
+[
+"ERRORS",
+"ERROR at setup of test_x",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+]
+],
+"same name in classes ": [
+[
+"ERRORS",
+"ERROR at setup of test_x",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+]
+],
+"same name in classes -v": [
+[
+"ERRORS",
+"ERROR at setup of test_x",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+]
+],
+"same name in classes --tb=line": [
+[
+"ERRORS",
+"ERROR at setup of test_x",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+]
+],
+"setup and teardown ": [
+[
+"ERRORS",
+"ERROR at setup of test_x",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+]
+],
+"setup and teardown -v": [
+[
+"ERRORS",
+"ERROR at setup of test_x",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+]
+],
+"setup and teardown --tb=line": [
+[
+"ERRORS",
+"ERROR at setup of test_x",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+]
+],
+"same test both phases ": [
+[
+"ERRORS",
+"ERROR at setup of test_x",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+]
+],
+"same test both phases -v": [
+[
+"ERRORS",
+"ERROR at setup of test_x",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+]
+],
+"same test both phases --tb=line": [
+[
+"ERRORS",
+"ERROR at setup of test_x",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+]
+],
+"param ": [
+[
+"ERRORS",
+"ERROR at setup of test_x",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+]
+],
+"param -v": [
+[
+"ERRORS",
+"ERROR at setup of test_x",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+]
+],
+"param --tb=line": [
+[
+"ERRORS",
+"ERROR at setup of test_x",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+],
+[
+"ERRORS",
+"ERROR at setup of test_x D/test_a.py::test_x)",
+"short test summary info",
+"ERROR D/test_a.py::test_x - ValueError"
+]
+]
+}
+},
+"wntrblm__nox-45708516061|654ed4a4d975": {
+"same": 23,
+"of": 23,
+"differs": {}
+},
+"pallets__click-46977496399|0e89f3c5614c": {
+"same": 99,
+"of": 100,
+"differs": {
+"under hello --nam": [
+[
+2,
+"Usage: cli hello [OPTIONS]\nTry 'cli hello --help' for help.\n\nError: No such option '--nam'. Did you mean '--name'?\n"
+],
+[
+2,
+"Usage: cli hello [OPTIONS]\nTry 'cli hello --help' for help.\n\nError: No such option '--nam'.\n"
+],
+[
+2,
+"Usage: cli hello [OPTIONS]\nTry 'cli hello --help' for help.\n\nError: No such option '--nam'. Did you mean '--name'?\n"
+]
+]
+}
+},
+"PyCQA__isort-pr2674|9252bbdf5cae": {
+"same": 169,
+"of": 180,
+"differs": {
+"'    import sys;'''": [
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # comment'": [
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"float '    import sys;'' # comment'": [
+{
+"code": "x = 1\nif x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":3 indented import sys;",
+":4 indented import os"
+],
+"still parses": true
+},
+{
+"code": "x = 1\nif x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":3 indented import sys",
+":4 indented import os"
+],
+"still parses": true
+},
+{
+"code": "x = 1\nif x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":3 indented import sys",
+":4 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;''# comment'": [
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # a; b'": [
+{
+"code": "if x:\n    import os\n    import sys  # a; b\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # a; b\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # a; b\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # import foo'": [
+{
+"code": "if x:\n    import os\n    import sys  # import foo\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # import foo\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # import foo\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # noqa'": [
+{
+"code": "if x:\n    import os\n    import sys  # noqa\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;''  '": [
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # x # y'": [
+{
+"code": "if x:\n    import os\n    import sys  # x # y\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # x # y\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # x # y\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # noqa: E401'": [
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"noqa '    import sys;'' # noqa: E401'": [
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+]
+}
+},
+"PyCQA__isort-pr2674|259a0a484c27": {
+"same": 169,
+"of": 180,
+"differs": {
+"'    import sys;'''": [
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # comment'": [
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"float '    import sys;'' # comment'": [
+{
+"code": "x = 1\nif x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":3 indented import sys;",
+":4 indented import os"
+],
+"still parses": true
+},
+{
+"code": "x = 1\nif x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":3 indented import sys",
+":4 indented import os"
+],
+"still parses": true
+},
+{
+"code": "x = 1\nif x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":3 indented import sys",
+":4 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;''# comment'": [
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # a; b'": [
+{
+"code": "if x:\n    import os\n    import sys  # a; b\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # a; b\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # a; b\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # import foo'": [
+{
+"code": "if x:\n    import os\n    import sys  # import foo\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # import foo\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # import foo\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # noqa'": [
+{
+"code": "if x:\n    import os\n    import sys  # noqa\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;''  '": [
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # x # y'": [
+{
+"code": "if x:\n    import os\n    import sys  # x # y\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # x # y\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # x # y\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # noqa: E401'": [
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"noqa '    import sys;'' # noqa: E401'": [
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+]
+}
+},
+"PyCQA__isort-pr2734|d0bde338def0": {
+"same": 146,
+"of": 149,
+"differs": {
+"list ['tensorflow', 'torch'] {'force_sort_within_sections': True, 'length_sort': True}": [
+"import abc\nimport zlib\n\nimport tensorflow\nfrom tensorflow import keras\nimport torch\nfrom torch import nn\nimport b9\nimport b10\nimport numpy\nfrom torch.utils import data\n\nfrom . import local\n",
+"import abc\nimport zlib\n\nimport tensorflow\nimport torch\nfrom tensorflow import keras\nfrom torch import nn\nimport b9\nimport b10\nimport numpy\nfrom torch.utils import data\n\nfrom . import local\n",
+"import abc\nimport zlib\n\nimport torch\nimport tensorflow\nfrom torch import nn\nfrom tensorflow import keras\nimport b9\nimport b10\nimport numpy\nfrom torch.utils import data\n\nfrom . import local\n"
+],
+"list ['torch.utils', 'torch'] {'force_sort_within_sections': True, 'length_sort': True}": [
+"import abc\nimport zlib\n\nfrom torch.utils import data\nimport torch\nfrom torch import nn\nimport b9\nimport b10\nimport numpy\nimport tensorflow\nfrom tensorflow import keras\n\nfrom . import local\n",
+"import abc\nimport zlib\n\nimport torch\nfrom torch.utils import data\nfrom torch import nn\nimport b9\nimport b10\nimport numpy\nimport tensorflow\nfrom tensorflow import keras\n\nfrom . import local\n",
+"import abc\nimport zlib\n\nimport torch\nfrom torch import nn\nfrom torch.utils import data\nimport b9\nimport b10\nimport numpy\nimport tensorflow\nfrom tensorflow import keras\n\nfrom . import local\n"
+],
+"list ['numpy', 'b9', 'b10'] {'force_sort_within_sections': True, 'length_sort': True}": [
+"import abc\nimport zlib\n\nimport numpy\nimport b9\nimport b10\nimport tensorflow\nfrom tensorflow import keras\nimport torch\nfrom torch import nn\nfrom torch.utils import data\n\nfrom . import local\n",
+"import abc\nimport zlib\n\nimport numpy\nimport b9\nimport b10\nimport torch\nimport tensorflow\nfrom tensorflow import keras\nfrom torch import nn\nfrom torch.utils import data\n\nfrom . import local\n",
+"import abc\nimport zlib\n\nimport b9\nimport b10\nimport numpy\nimport torch\nimport tensorflow\nfrom torch import nn\nfrom tensorflow import keras\nfrom torch.utils import data\n\nfrom . import local\n"
+]
+}
+},
+"networkx__networkx-pr8979|968be16560fe": {
+"same": 185,
+"of": 185,
+"differs": {}
+},
+"PyCQA__isort-pr2734|6bbc7114b8c1": {
+"same": 146,
+"of": 149,
+"differs": {
+"list ['tensorflow', 'torch'] {'force_sort_within_sections': True, 'length_sort': True}": [
+"import abc\nimport zlib\n\nimport tensorflow\nfrom tensorflow import keras\nimport torch\nfrom torch import nn\nimport b9\nimport b10\nimport numpy\nfrom torch.utils import data\n\nfrom . import local\n",
+"import abc\nimport zlib\n\nimport tensorflow\nimport torch\nfrom tensorflow import keras\nfrom torch import nn\nimport b9\nimport b10\nimport numpy\nfrom torch.utils import data\n\nfrom . import local\n",
+"import abc\nimport zlib\n\nimport torch\nimport tensorflow\nfrom torch import nn\nfrom tensorflow import keras\nimport b9\nimport b10\nimport numpy\nfrom torch.utils import data\n\nfrom . import local\n"
+],
+"list ['torch.utils', 'torch'] {'force_sort_within_sections': True, 'length_sort': True}": [
+"import abc\nimport zlib\n\nfrom torch.utils import data\nimport torch\nfrom torch import nn\nimport b9\nimport b10\nimport numpy\nimport tensorflow\nfrom tensorflow import keras\n\nfrom . import local\n",
+"import abc\nimport zlib\n\nimport torch\nfrom torch.utils import data\nfrom torch import nn\nimport b9\nimport b10\nimport numpy\nimport tensorflow\nfrom tensorflow import keras\n\nfrom . import local\n",
+"import abc\nimport zlib\n\nimport torch\nfrom torch import nn\nfrom torch.utils import data\nimport b9\nimport b10\nimport numpy\nimport tensorflow\nfrom tensorflow import keras\n\nfrom . import local\n"
+],
+"list ['numpy', 'b9', 'b10'] {'force_sort_within_sections': True, 'length_sort': True}": [
+"import abc\nimport zlib\n\nimport numpy\nimport b9\nimport b10\nimport tensorflow\nfrom tensorflow import keras\nimport torch\nfrom torch import nn\nfrom torch.utils import data\n\nfrom . import local\n",
+"import abc\nimport zlib\n\nimport numpy\nimport b9\nimport b10\nimport torch\nimport tensorflow\nfrom tensorflow import keras\nfrom torch import nn\nfrom torch.utils import data\n\nfrom . import local\n",
+"import abc\nimport zlib\n\nimport b9\nimport b10\nimport numpy\nimport torch\nimport tensorflow\nfrom torch import nn\nfrom tensorflow import keras\nfrom torch.utils import data\n\nfrom . import local\n"
+]
+}
+},
+"PyCQA__isort-pr2674|ca5dd4e05ff8": {
+"same": 169,
+"of": 180,
+"differs": {
+"'    import sys;'''": [
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # comment'": [
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"float '    import sys;'' # comment'": [
+{
+"code": "x = 1\nif x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":3 indented import sys;",
+":4 indented import os"
+],
+"still parses": true
+},
+{
+"code": "x = 1\nif x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":3 indented import sys",
+":4 indented import os"
+],
+"still parses": true
+},
+{
+"code": "x = 1\nif x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":3 indented import sys",
+":4 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;''# comment'": [
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # a; b'": [
+{
+"code": "if x:\n    import os\n    import sys  # a; b\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # a; b\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # a; b\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # import foo'": [
+{
+"code": "if x:\n    import os\n    import sys  # import foo\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # import foo\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # import foo\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # noqa'": [
+{
+"code": "if x:\n    import os\n    import sys  # noqa\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;''  '": [
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # x # y'": [
+{
+"code": "if x:\n    import os\n    import sys  # x # y\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # x # y\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # x # y\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # noqa: E401'": [
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"noqa '    import sys;'' # noqa: E401'": [
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+]
+}
+},
+"PyCQA__isort-pr2674|0775a0b1e39f": {
+"same": 169,
+"of": 180,
+"differs": {
+"'    import sys;'''": [
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # comment'": [
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"float '    import sys;'' # comment'": [
+{
+"code": "x = 1\nif x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":3 indented import sys;",
+":4 indented import os"
+],
+"still parses": true
+},
+{
+"code": "x = 1\nif x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":3 indented import sys",
+":4 indented import os"
+],
+"still parses": true
+},
+{
+"code": "x = 1\nif x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":3 indented import sys",
+":4 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;''# comment'": [
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # a; b'": [
+{
+"code": "if x:\n    import os\n    import sys  # a; b\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # a; b\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # a; b\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # import foo'": [
+{
+"code": "if x:\n    import os\n    import sys  # import foo\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # import foo\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # import foo\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # noqa'": [
+{
+"code": "if x:\n    import os\n    import sys  # noqa\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;''  '": [
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # x # y'": [
+{
+"code": "if x:\n    import os\n    import sys  # x # y\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # x # y\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # x # y\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # noqa: E401'": [
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"noqa '    import sys;'' # noqa: E401'": [
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+]
+}
+},
+"dateutil__dateutil-pr1617|b2c843efc2b0": {
+"same": 357,
+"of": 357,
+"differs": {}
+},
+"pypa__packaging-pr1531|a55d739afed4": {
+"same": 104,
+"of": 104,
+"differs": {}
+},
+"pypa__packaging-pr1531|f53277217f6b": {
+"same": 104,
+"of": 104,
+"differs": {}
+},
+"tobymao__sqlglot-pr9569|6a6bb8a2dc59": {
+"same": 374,
+"of": 378,
+"differs": {
+"star raises": [
+"UnsupportedError: Can't push down alias column names for star queries. Run the query through the optimizer or use 'qualify' to expand the ",
+"UnsupportedError: Named columns are not supported in table alias.",
+"UnsupportedError: Named columns are not supported in table alias."
+],
+"star raises bq": [
+"UnsupportedError: Can't push down alias column names for star queries. Run the query through the optimizer or use 'qualify' to expand the ",
+"UnsupportedError: Named columns are not supported in table alias.",
+"UnsupportedError: Named columns are not supported in table alias."
+],
+"star qualified raises": [
+"UnsupportedError: Can't push down alias column names for star queries. Run the query through the optimizer or use 'qualify' to expand the ",
+"UnsupportedError: Named columns are not supported in table alias.",
+"UnsupportedError: Named columns are not supported in table alias."
+],
+"star qualified raises bq": [
+"UnsupportedError: Can't push down alias column names for star queries. Run the query through the optimizer or use 'qualify' to expand the ",
+"UnsupportedError: Named columns are not supported in table alias.",
+"UnsupportedError: Named columns are not supported in table alias."
+]
+}
+},
+"tobymao__sqlglot-pr9569|cbc44fe7b2ca": {
+"same": 374,
+"of": 378,
+"differs": {
+"star raises": [
+"UnsupportedError: Can't push down alias column names for star queries. Run the query through the optimizer or use 'qualify' to expand the ",
+"UnsupportedError: Named columns are not supported in table alias.",
+"UnsupportedError: Named columns are not supported in table alias."
+],
+"star raises bq": [
+"UnsupportedError: Can't push down alias column names for star queries. Run the query through the optimizer or use 'qualify' to expand the ",
+"UnsupportedError: Named columns are not supported in table alias.",
+"UnsupportedError: Named columns are not supported in table alias."
+],
+"star qualified raises": [
+"UnsupportedError: Can't push down alias column names for star queries. Run the query through the optimizer or use 'qualify' to expand the ",
+"UnsupportedError: Named columns are not supported in table alias.",
+"UnsupportedError: Named columns are not supported in table alias."
+],
+"star qualified raises bq": [
+"UnsupportedError: Can't push down alias column names for star queries. Run the query through the optimizer or use 'qualify' to expand the ",
+"UnsupportedError: Named columns are not supported in table alias.",
+"UnsupportedError: Named columns are not supported in table alias."
+]
+}
+},
+"tobymao__sqlglot-pr9569|138f1ba4e26b": {
+"same": 374,
+"of": 378,
+"differs": {
+"star raises": [
+"UnsupportedError: Can't push down alias column names for star queries. Run the query through the optimizer or use 'qualify' to expand the ",
+"UnsupportedError: Named columns are not supported in table alias.",
+"UnsupportedError: Named columns are not supported in table alias."
+],
+"star raises bq": [
+"UnsupportedError: Can't push down alias column names for star queries. Run the query through the optimizer or use 'qualify' to expand the ",
+"UnsupportedError: Named columns are not supported in table alias.",
+"UnsupportedError: Named columns are not supported in table alias."
+],
+"star qualified raises": [
+"UnsupportedError: Can't push down alias column names for star queries. Run the query through the optimizer or use 'qualify' to expand the ",
+"UnsupportedError: Named columns are not supported in table alias.",
+"UnsupportedError: Named columns are not supported in table alias."
+],
+"star qualified raises bq": [
+"UnsupportedError: Can't push down alias column names for star queries. Run the query through the optimizer or use 'qualify' to expand the ",
+"UnsupportedError: Named columns are not supported in table alias.",
+"UnsupportedError: Named columns are not supported in table alias."
+]
+}
+},
+"networkx__networkx-pr8993|d1edfa12b9f2": {
+"same": 225,
+"of": 233,
+"differs": {
+"double issue MultiGraph 3 mostly works": [
+false,
+true,
+false
+],
+"double loops and cycle MultiGraph 3 endings": [
+[
+"NetworkXAlgorithmError",
+"ok"
+],
+[
+"ok"
+],
+[
+"NetworkXAlgorithmError",
+"ok"
+]
+],
+"double only loops Graph 1 endings": [
+[
+"NetworkXAlgorithmError"
+],
+[
+"HANG"
+],
+[
+"ok"
+]
+],
+"double only loops Graph 3 endings": [
+[
+"NetworkXAlgorithmError"
+],
+[
+"HANG"
+],
+[
+"ok"
+]
+],
+"double only loops MultiGraph 1 endings": [
+[
+"ok"
+],
+[
+"HANG"
+],
+[
+"ok"
+]
+],
+"double only loops MultiGraph 1 mostly works": [
+true,
+false,
+true
+],
+"double only loops MultiGraph 3 endings": [
+[
+"ok"
+],
+[
+"HANG"
+],
+[
+"ok"
+]
+],
+"double only loops MultiGraph 3 mostly works": [
+true,
+false,
+true
+]
+}
+},
+"tobymao__sqlglot-pr9597|cc308a7d3cb6": {
+"same": 286,
+"of": 286,
+"differs": {}
+},
+"PyCQA__isort-pr2674|c7144d34180d": {
+"same": 169,
+"of": 180,
+"differs": {
+"'    import sys;'''": [
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # comment'": [
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"float '    import sys;'' # comment'": [
+{
+"code": "x = 1\nif x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":3 indented import sys;",
+":4 indented import os"
+],
+"still parses": true
+},
+{
+"code": "x = 1\nif x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":3 indented import sys",
+":4 indented import os"
+],
+"still parses": true
+},
+{
+"code": "x = 1\nif x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":3 indented import sys",
+":4 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;''# comment'": [
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # a; b'": [
+{
+"code": "if x:\n    import os\n    import sys  # a; b\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # a; b\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # a; b\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # import foo'": [
+{
+"code": "if x:\n    import os\n    import sys  # import foo\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # import foo\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # import foo\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # noqa'": [
+{
+"code": "if x:\n    import os\n    import sys  # noqa\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;''  '": [
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # x # y'": [
+{
+"code": "if x:\n    import os\n    import sys  # x # y\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # x # y\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # x # y\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # noqa: E401'": [
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"noqa '    import sys;'' # noqa: E401'": [
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+]
+}
+},
+"PyCQA__isort-pr2674|bc8584f74333": {
+"same": 169,
+"of": 180,
+"differs": {
+"'    import sys;'''": [
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # comment'": [
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"float '    import sys;'' # comment'": [
+{
+"code": "x = 1\nif x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":3 indented import sys;",
+":4 indented import os"
+],
+"still parses": true
+},
+{
+"code": "x = 1\nif x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":3 indented import sys",
+":4 indented import os"
+],
+"still parses": true
+},
+{
+"code": "x = 1\nif x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":3 indented import sys",
+":4 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;''# comment'": [
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # a; b'": [
+{
+"code": "if x:\n    import os\n    import sys  # a; b\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # a; b\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # a; b\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # import foo'": [
+{
+"code": "if x:\n    import os\n    import sys  # import foo\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # import foo\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # import foo\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # noqa'": [
+{
+"code": "if x:\n    import os\n    import sys  # noqa\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;''  '": [
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # x # y'": [
+{
+"code": "if x:\n    import os\n    import sys  # x # y\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # x # y\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # x # y\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # noqa: E401'": [
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"noqa '    import sys;'' # noqa: E401'": [
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+]
+}
+},
+"PyCQA__isort-pr2674|9507d351ae4d": {
+"same": 169,
+"of": 180,
+"differs": {
+"'    import sys;'''": [
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # comment'": [
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"float '    import sys;'' # comment'": [
+{
+"code": "x = 1\nif x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":3 indented import sys;",
+":4 indented import os"
+],
+"still parses": true
+},
+{
+"code": "x = 1\nif x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":4 indented import os"
+],
+"still parses": true
+},
+{
+"code": "x = 1\nif x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":3 indented import sys",
+":4 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;''# comment'": [
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # a; b'": [
+{
+"code": "if x:\n    import os\n    import sys  # a; b\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # a; b\n",
+"check": false,
+"imports": [
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # a; b\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # import foo'": [
+{
+"code": "if x:\n    import os\n    import sys  # import foo\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # import foo\n",
+"check": false,
+"imports": [
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # import foo\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # noqa'": [
+{
+"code": "if x:\n    import os\n    import sys  # noqa\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa\n",
+"check": false,
+"imports": [
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;''  '": [
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # x # y'": [
+{
+"code": "if x:\n    import os\n    import sys  # x # y\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # x # y\n",
+"check": false,
+"imports": [
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # x # y\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # noqa: E401'": [
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"noqa '    import sys;'' # noqa: E401'": [
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+]
+}
+},
+"PyCQA__isort-pr2674|75492ca00711": {
+"same": 165,
+"of": 180,
+"differs": {
+"noqa 'import sys; import abc;'' # noqa'": [
+{
+"code": "import sys; import abc; # noqa\nimport os\n\nimport a\n",
+"check": false,
+"imports": [
+":2 import os",
+":3 import a"
+],
+"still parses": true
+},
+{
+"code": "import sys; import abc; # noqa\nimport os\n\nimport a\n",
+"check": false,
+"imports": [
+":1 import sys",
+":2 import os",
+":3 import a"
+],
+"still parses": true
+},
+{
+"code": "import sys; import abc; # noqa\nimport os\n\nimport a\n",
+"check": false,
+"imports": [
+":1 import sys",
+":1 import abc",
+":2 import os",
+":3 import a"
+],
+"still parses": true
+}
+],
+"noqa 'import sys; import abc'' # noqa'": [
+{
+"code": "import sys; import abc # noqa\nimport os\n\nimport a\n",
+"check": false,
+"imports": [
+":2 import os",
+":3 import a"
+],
+"still parses": true
+},
+{
+"code": "import sys; import abc # noqa\nimport os\n\nimport a\n",
+"check": false,
+"imports": [
+":1 import sys",
+":2 import os",
+":3 import a"
+],
+"still parses": true
+},
+{
+"code": "import sys; import abc # noqa\nimport os\n\nimport a\n",
+"check": false,
+"imports": [
+":1 import sys",
+":2 import os",
+":3 import a"
+],
+"still parses": true
+}
+],
+"'    import sys;'''": [
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # comment'": [
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"float '    import sys;'' # comment'": [
+{
+"code": "x = 1\nif x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":3 indented import sys;",
+":4 indented import os"
+],
+"still parses": true
+},
+{
+"code": "x = 1\nif x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":3 indented import sys",
+":4 indented import os"
+],
+"still parses": true
+},
+{
+"code": "x = 1\nif x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":3 indented import sys",
+":4 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;''# comment'": [
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # a; b'": [
+{
+"code": "if x:\n    import os\n    import sys  # a; b\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # a; b\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # a; b\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # import foo'": [
+{
+"code": "if x:\n    import os\n    import sys  # import foo\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # import foo\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # import foo\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # noqa'": [
+{
+"code": "if x:\n    import os\n    import sys  # noqa\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;''  '": [
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # x # y'": [
+{
+"code": "if x:\n    import os\n    import sys  # x # y\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # x # y\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # x # y\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # noqa: E401'": [
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"noqa '    import sys;'' # noqa: E401'": [
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"noqa 'import sys;;'' # noqa'": [
+{
+"code": "import sys;; # noqa\nimport os\n\nimport a\n",
+"check": false,
+"imports": [
+":2 import os",
+":3 import a"
+]
+},
+{
+"code": "import sys;; # noqa\nimport os\n\nimport a\n",
+"check": false,
+"imports": [
+":1 import sys",
+":2 import os",
+":3 import a"
+]
+},
+{
+"code": "import sys;; # noqa\nimport os\n\nimport a\n",
+"check": false,
+"imports": [
+":1 import sys",
+":2 import os",
+":3 import a"
+]
+}
+],
+"noqa 'import sys; from b import ('' # noqa'": [
+{
+"code": "import sys; from b import ( # noqa\n    b, a)\nimport os\n\nimport a\n",
+"check": false,
+"imports": [
+":3 import os",
+":4 import a"
+],
+"still parses": true
+},
+{
+"code": "import sys; from b import ( # noqa\n    b, a)\nimport os\n\nimport a\n",
+"check": false,
+"imports": [
+":1 import sys",
+":3 import os",
+":4 import a"
+],
+"still parses": true
+},
+{
+"code": "import sys; from b import ( # noqa\n    b, a)\nimport os\n\nimport a\n",
+"check": false,
+"imports": [
+":1 import sys",
+":3 import os",
+":4 import a"
+],
+"still parses": true
+}
+]
+}
+},
+"PyCQA__isort-pr2674|0bf148861764": {
+"same": 169,
+"of": 180,
+"differs": {
+"'    import sys;'''": [
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # comment'": [
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"float '    import sys;'' # comment'": [
+{
+"code": "x = 1\nif x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":3 indented import sys;",
+":4 indented import os"
+],
+"still parses": true
+},
+{
+"code": "x = 1\nif x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":3 indented import sys",
+":4 indented import os"
+],
+"still parses": true
+},
+{
+"code": "x = 1\nif x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":3 indented import sys",
+":4 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;''# comment'": [
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # a; b'": [
+{
+"code": "if x:\n    import os\n    import sys  # a; b\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # a; b\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # a; b\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # import foo'": [
+{
+"code": "if x:\n    import os\n    import sys  # import foo\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # import foo\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # import foo\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # noqa'": [
+{
+"code": "if x:\n    import os\n    import sys  # noqa\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;''  '": [
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # x # y'": [
+{
+"code": "if x:\n    import os\n    import sys  # x # y\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # x # y\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # x # y\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # noqa: E401'": [
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"noqa '    import sys;'' # noqa: E401'": [
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+]
+}
+}
+}

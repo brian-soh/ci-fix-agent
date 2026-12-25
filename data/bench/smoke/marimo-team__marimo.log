@@ -1,0 +1,230 @@
+marimo-team/marimo @ 7c0ad942249696bddff2bac1542a98c92432f963
+exit 1: 46 failed, 14024 passed, 2964 skipped, 30 xfailed, 7 xpassed in 1117.0s
+
+
+gines.py:446: Clickhouse not installed
+SKIPPED [1] tests/_sql/test_get_engines.py:469: Ibis not installed
+SKIPPED [1] tests/_sql/test_ibis.py:108: Ibis not installed
+SKIPPED [1] tests/_sql/test_ibis.py:120: Ibis not installed
+SKIPPED [1] tests/_sql/test_ibis.py:137: Ibis not installed
+SKIPPED [1] tests/_sql/test_ibis.py:153: Ibis not installed
+SKIPPED [1] tests/_sql/test_ibis.py:160: Ibis not installed
+SKIPPED [1] tests/_sql/test_ibis.py:170: Ibis not installed
+SKIPPED [1] tests/_sql/test_ibis.py:203: Ibis not installed
+SKIPPED [1] tests/_sql/test_ibis.py:326: Ibis not installed
+SKIPPED [1] tests/_sql/test_ibis.py:381: Ibis not installed
+SKIPPED [1] tests/_sql/test_ibis.py:419: Ibis not installed
+SKIPPED [1] tests/_sql/test_ibis.py:459: Ibis not installed
+SKIPPED [1] tests/_sql/test_ibis.py:513: Ibis not installed
+SKIPPED [1] tests/_sql/test_ibis.py:523: Ibis not installed
+SKIPPED [1] tests/_sql/test_ibis.py:626: Ibis not installed
+SKIPPED [1] tests/_sql/test_ibis.py:687: Ibis and either pandas or polars not installed
+SKIPPED [1] tests/_sql/test_ibis.py:702: Ibis, Polars, and Pandas not installed
+SKIPPED [1] tests/_sql/test_ibis.py:760: Ibis not installed
+SKIPPED [1] tests/_sql/test_ibis.py:783: Ibis not installed
+SKIPPED [1] tests/_sql/test_ibis.py:824: Ibis not installed
+SKIPPED [1] tests/_sql/test_ibis.py:860: Ibis not installed
+SKIPPED [1] tests/_sql/test_ibis.py:886: Ibis not installed
+SKIPPED [1] tests/_sql/test_ibis.py:905: Ibis not installed
+SKIPPED [1] tests/_sql/test_ibis.py:937: Ibis not installed
+SKIPPED [1] tests/_sql/test_ibis.py:992: Ibis not installed
+SKIPPED [1] tests/_sql/test_pyiceberg.py:131: PyIceberg not installed
+SKIPPED [1] tests/_sql/test_pyiceberg.py:150: PyIceberg not installed
+SKIPPED [1] tests/_sql/test_pyiceberg.py:163: PyIceberg not installed
+SKIPPED [1] tests/_sql/test_pyiceberg.py:171: PyIceberg not installed
+SKIPPED [1] tests/_sql/test_pyiceberg.py:181: PyIceberg not installed
+SKIPPED [1] tests/_sql/test_pyiceberg.py:193: PyIceberg not installed
+SKIPPED [1] tests/_sql/test_pyiceberg.py:218: PyIceberg not installed
+SKIPPED [1] tests/_sql/test_pyiceberg.py:252: PyIceberg not installed
+SKIPPED [1] tests/_sql/test_pyiceberg.py:307: PyIceberg not installed
+SKIPPED [1] tests/_sql/test_pyiceberg.py:329: PyIceberg not installed
+SKIPPED [1] tests/_sql/test_pyiceberg.py:364: PyIceberg not installed
+SKIPPED [1] tests/_sql/test_pyiceberg.py:406: PyIceberg not installed
+SKIPPED [1] tests/_sql/test_pyiceberg.py:431: PyIceberg not installed
+SKIPPED [1] tests/_sql/test_pyiceberg.py:469: PyIceberg not installed
+SKIPPED [1] tests/_sql/test_redshift.py:42: Redshift connector not installed
+SKIPPED [1] tests/_sql/test_redshift.py:58: Redshift connector not installed
+SKIPPED [1] tests/_sql/test_redshift.py:73: Redshift connector not installed
+SKIPPED [1] tests/_sql/test_sql.py:108: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sql.py:312: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sql.py:323: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sql.py:374: Pandas not installed
+SKIPPED [1] tests/_sql/test_sql.py:395: Pandas not installed
+SKIPPED [1] tests/_sql/test_sql.py:417: SQLAlchemy not installed
+SKIPPED [2] tests/_sql/test_sql.py:470: requires polars
+SKIPPED [1] tests/_sql/test_sql.py:524: must be missing duckdb
+SKIPPED [1] tests/_sql/test_sql.py:532: requires polars
+SKIPPED [1] tests/_sql/test_sql.py:567: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sql.py:578: Ibis not installed
+SKIPPED [1] tests/_sql/test_sql.py:636: Polars not installed
+SKIPPED [1] tests/_sql/test_sql.py:668: Pandas not installed
+SKIPPED [1] tests/_sql/test_sql.py:720: Polars not installed
+SKIPPED [1] tests/_sql/test_sql.py:737: polars and duckdb required
+SKIPPED [1] tests/_sql/test_sql.py:876: polars and duckdb required
+SKIPPED [1] tests/_sql/test_sql.py:899: polars and duckdb required
+SKIPPED [1] tests/_sql/test_sql_error_handling.py:93: DuckDB/Pandas not installed
+SKIPPED [1] tests/_sql/test_sql_parse.py:611: DuckDB is installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:161: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:170: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:181: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:192: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:202: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:232: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:363: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:403: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:447: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:474: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:496: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:516: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:543: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:561: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:584: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:639: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:725: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:778: SQLAlchemy and Pandas not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:795: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:812: SQLAlchemy, Polars, and Pandas not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:883: SQLAlchemy not installed
+SKIPPED [12] tests/_sql/test_sqlalchemy.py:905: requires sqlalchemy, polars
+SKIPPED [3] tests/_sql/test_sqlalchemy.py:972: requires sqlalchemy, polars
+SKIPPED [3] tests/_sql/test_sqlalchemy.py:1003: requires sqlalchemy, polars
+SKIPPED [6] tests/_sql/test_sqlalchemy.py:1028: requires sqlalchemy, polars, pandas
+SKIPPED [3] tests/_sql/test_sqlalchemy.py:1073: requires sqlalchemy, polars, pandas
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:1351: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:1409: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:1428: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:1472: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:1478: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:1484: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:1509: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:1565: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:1589: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:1629: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:1708: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:1720: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:1732: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:1751: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:1763: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:1769: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:1776: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:1784: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:1793: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:1799: SQLAlchemy not installed
+SKIPPED [1] tests/_sql/test_sqlalchemy.py:1814: SQLAlchemy not installed
+SKIPPED [1] tests/_utils/test_asyncio_utils.py:270: Only Windows runs `coro` on a worker loop
+SKIPPED [1] tests/_utils/test_asyncio_utils.py:308: Only Windows starts a worker loop
+SKIPPED [8] tests/_utils/test_docs.py:34: could not import 'pylsp._utils': No module named 'pylsp'
+SKIPPED [9] tests/_utils/test_docs.py:68: could not import 'pylsp._utils': No module named 'pylsp'
+SKIPPED [1] tests/_utils/test_file_watcher.py:261: watchdog not installed
+SKIPPED [1] tests/_utils/test_narwhals_utils.py:34: optional dependencies not installed
+SKIPPED [1] tests/_utils/test_narwhals_utils.py:52: optional dependencies not installed
+SKIPPED [1] tests/_utils/test_narwhals_utils.py:65: optional dependencies not installed
+SKIPPED [1] tests/_utils/test_narwhals_utils.py:76: optional dependencies not installed
+SKIPPED [1] tests/_utils/test_narwhals_utils.py:103: optional dependencies not installed
+SKIPPED [1] tests/_utils/test_narwhals_utils.py:115: optional dependencies not installed
+SKIPPED [1] tests/_utils/test_narwhals_utils.py:127: optional dependencies not installed
+SKIPPED [1] tests/_utils/test_narwhals_utils.py:143: optional dependencies not installed
+SKIPPED [1] tests/_utils/test_narwhals_utils.py:154: optional dependencies not installed
+SKIPPED [1] tests/_utils/test_narwhals_utils.py:167: optional dependencies not installed
+SKIPPED [1] tests/_utils/test_narwhals_utils.py:226: optional dependencies not installed
+SKIPPED [6] tests/_utils/test_narwhals_utils.py:283: requires polars
+SKIPPED [1] tests/_utils/test_narwhals_utils.py:301: requires polars
+SKIPPED [1] tests/_utils/test_paths.py:124: could not import 'cloudpathlib': No module named 'cloudpathlib'
+SKIPPED [1] tests/_utils/test_paths.py:136: could not import 'cloudpathlib': No module named 'cloudpathlib'
+SKIPPED [1] tests/_utils/test_paths.py:179: could not import 'cloudpathlib': No module named 'cloudpathlib'
+SKIPPED [1] tests/_utils/test_paths.py:188: could not import 'cloudpathlib': No module named 'cloudpathlib'
+SKIPPED [1] tests/_utils/test_strings.py:38: Windows-specific test
+SKIPPED [1] tests/_utils/test_strings.py:44: Windows-specific test
+SKIPPED [1] tests/_utils/test_strings.py:49: Windows-specific test
+SKIPPED [1] tests/_utils/test_strings.py:57: Windows-specific test
+SKIPPED [1] tests/_utils/test_uv_tree.py:76: requires uv executable.
+SKIPPED [1] tests/_utils/test_uv_tree.py:90: requires uv executable.
+SKIPPED [1] tests/_utils/test_uv_tree.py:99: requires uv executable.
+SKIPPED [1] tests/_utils/test_uv_tree.py:110: requires uv executable.
+SKIPPED [1] tests/_utils/test_uv_tree.py:121: requires uv executable.
+SKIPPED [1] tests/_utils/test_xdg.py:92: Windows-specific test
+SKIPPED [1] tests/_utils/test_xdg.py:151: Windows-specific test
+XFAIL tests/_ast/test_cell_manager.py::TestSortCellIdsByCompiledCells::test_inner_cell_id_tracks_outer_key - Latent: the inner Cell._cell.cell_id is set at compile time and is not rekeyed when sort_cell_ids_by_similarity remaps the dict key. Tracked separately.
+XFAIL tests/_ast/test_pytest.py::MarimoTestBlock_0::TestClass::test_method - To ensure this doesn't just eval.
+XFAIL tests/_ast/test_pytest.py::MarimoTestBlock_0::TestClass::test_static_method - To ensure this doesn't just eval.
+XFAIL tests/_ast/test_pytest.py::MarimoTestBlock_0::test_independence - To ensure this doesn't just eval.
+XFAIL tests/_ast/test_pytest.py::test_top_level_function_fails - To ensure this doesn't just eval as a cell defining a function.
+XFAIL tests/_ast/test_pytest.py::test_cell_fails_correctly - Ensure correct errors are propagated through a failing cell.
+XFAIL tests/_ast/test_pytest.py::test_cell_missing_refs_fail - Function actually expects 1 argument, but 0 are provided.
+XFAIL tests/_ast/test_pytest.py::test_cell_extra_refs_fail - Function actually expects 0 argument, but 1 is provided.
+XFAIL tests/_ast/test_pytest.py::test_cell_args_resolved_by_name - Provided argument is not the expected argument.
+XFAIL tests/_ast/test_pytest_toplevel.py::test_add_bad[1-1-3] - Check test is actually called.
+XFAIL tests/_ast/test_pytest_toplevel.py::test_add_bad[2-2-5] - Check test is actually called.
+XFAIL tests/_ast/test_visitor.py::test_unbound_local_not_deleted_ref - Unbound locals are currently treated as refs
+XFAIL tests/_ast/test_visitor.py::test_sql_table_deleted_in_same_statement[create and drop table in same statement-create table cars (id int); drop table cars;-expected_defs0-expected_refs0] - We still set the table as defined even if it is deleted in the same statement
+XFAIL tests/_ast/test_visitor.py::test_sql_table_deleted_in_same_statement[create and drop schema in same statement-create schema my_schema; drop schema my_schema;-expected_defs1-expected_refs1] - We still set the schema as defined even if it is deleted in the same statement
+XFAIL tests/_ast/test_visitor.py::test_sql_table_deleted_in_same_statement[attach and detach catalog in same statement-attach "my_catalog.db" as my_catalog; detach my_catalog;-expected_defs2-expected_refs2] - We still set the catalog as defined even if it is detached in the same statement
+XFAIL tests/_export/test_exporter.py::test_run_notebook_with_stack_trace - flakey
+XFAIL tests/_convert/ipynb/test_ipynb_to_ir.py::test_transform_remove_duplicate_imports_with_multiple_on_one_line - import deduplication doesn't handle multiple imports on one line
+XFAIL tests/_output/test_show_code.py::test_fails_if_complex_expression_for_position - Doesn't handle complex expressions for position
+XFAIL tests/_plugins/ui/_impl/tables/test_default_table.py::TestDictionaryDefaultTable::test_drop_columns - get_column_names() doesn't work properly for row-oriented dicts
+XFAIL tests/_runtime/reload/test_module_watcher.py::test_reload_function_in_import_block[k] - watcher sometimes takes a long time to pick up file change to an import block on CI
+XFAIL tests/_runtime/reload/test_module_watcher.py::test_reload_function_in_import_block[strict_kernel] - watcher sometimes takes a long time to pick up file change to an import block on CI
+XFAIL tests/_runtime/test_runtime_datasets.py::TestPreviewDatasourceConnection::test_engines - Should have only 2 connections (duckdb and sqlite)
+XFAIL tests/_runtime/watch/test_watch.py::test_directory_watch[k] - Flaky in CI, can't repro locally
+XFAIL tests/_runtime/watch/test_watch.py::test_directory_watch[strict_kernel] - Flaky in CI, can't repro locally
+XFAIL tests/_server/api/endpoints/test_export.py::test_export_markdown - flakey
+XFAIL tests/_session/state/test_serialize_session.py::test_serialize_notebook_missing_cell_data - Unclear how to serialize a notebook when the cell manager's view of cells differs from the session view. The session view doesn't know the order of cells in the notebook.
+XFAIL tests/_sql/test_sql_parse.py::TestErrorPositionCalculation::test_multiline_error_position - DuckDB does not raise errors for this case
+XFAIL tests/_sql/test_sql_parse.py::TestErrorPositionCalculation::test_error_position_after_newlines - DuckDB does not raise errors for invalid syntax
+XFAIL tests/_sql/test_sql_parse.py::TestReplaceBracketsWithQuotes::test_nested_brackets - Nested brackets are not supported
+XFAIL tests/_utils/test_parse_dataclass.py::test_generic_types - Generic types are not supported yet
+XPASS tests/_runtime/watch/test_watch.py::test_read_and_write_path[k] - Flaky in CI, can't repro locally
+XPASS tests/_runtime/watch/test_watch.py::test_read_and_write_path[strict_kernel] - Flaky in CI, can't repro locally
+XPASS tests/_runtime/watch/test_watch.py::test_read_and_write_iteration[k] - Flaky in CI, can't repro locally
+XPASS tests/_runtime/watch/test_watch.py::test_read_and_write_iteration[strict_kernel] - Flaky in CI, can't repro locally
+XPASS tests/_runtime/watch/test_watch.py::test_allow_self_loops[k] - Flaky in CI, can't repro locally
+XPASS tests/_runtime/watch/test_watch.py::test_allow_self_loops[strict_kernel] - Flaky in CI, can't repro locally
+XPASS tests/_utils/test_uv_tree.py::test_complex_project_tree_raw_snapshot - TODO: fix this. fails in CI.
+FAILED tests/_ast/test_codegen.py::TestGeneration::test_generate_filecontents_toplevel_pytest
+FAILED tests/_ast/test_load.py::TestGetStatus::test_get_status[test_generate_filecontents_toplevel_pytest-valid]
+FAILED tests/_cli/test_export_subprocess.py::test_export_fallback_cancellation_stops_descendants
+FAILED tests/_cli/test_export_subprocess.py::test_session_cli_cancellation_stops_active_subprocesses[execution-SIGINT]
+FAILED tests/_cli/test_export_subprocess.py::test_session_cli_cancellation_stops_active_subprocesses[execution-SIGTERM]
+FAILED tests/_environments/test_sandbox_interface.py::test_add_after_rename_updates_the_running_environment
+FAILED tests/_environments/test_script_metadata.py::test_ensure_marimo_adds_marimo
+FAILED tests/_cli/test_sandbox.py::test_normalize_marimo_dependencies_editable
+FAILED tests/_environments/test_script_metadata.py::test_ensure_adds_when_no_metadata
+FAILED tests/_environments/test_script_metadata.py::test_add_and_remove_dependencies
+FAILED tests/_environments/test_script_metadata.py::test_readonly_notebook_directory_fails_clearly[False]
+FAILED tests/_environments/test_script_metadata.py::test_readonly_notebook_directory_fails_clearly[True]
+FAILED tests/_cli/test_sandbox.py::test_run_in_sandbox_from_script_environment[.md-absent]
+FAILED tests/_cli/test_sandbox.py::test_run_in_sandbox_from_script_environment[.qmd-absent]
+FAILED tests/_cli/test_sandbox.py::test_run_in_sandbox_from_script_environment[.md-title]
+FAILED tests/_cli/test_sandbox.py::test_run_in_sandbox_from_script_environment[.md-pyproject]
+FAILED tests/_cli/test_sandbox.py::test_run_in_sandbox_from_script_environment[.qmd-header]
+FAILED tests/_cli/test_sandbox.py::test_run_in_sandbox_without_a_manifest - a...
+FAILED tests/_code_mode/test_code_mode_context.py::TestPackages::test_add_single
+FAILED tests/_code_mode/test_code_mode_context.py::TestPackages::test_add_multiple
+FAILED tests/_code_mode/test_code_mode_context.py::TestPackages::test_add_queued_before_cell_ops
+FAILED tests/_code_mode/test_code_mode_context.py::TestPackages::test_remove_single
+FAILED tests/_code_mode/test_code_mode_context.py::TestPackages::test_remove_multiple
+FAILED tests/_code_mode/test_code_mode_context.py::TestPackages::test_add_accepts_list
+FAILED tests/_code_mode/test_code_mode_context.py::TestPackages::test_add_mixes_strings_and_lists
+FAILED tests/_code_mode/test_code_mode_context.py::TestPackages::test_remove_accepts_list
+FAILED tests/_code_mode/test_code_mode_context.py::TestPackages::test_add_and_remove_in_same_batch
+FAILED tests/_code_mode/test_code_mode_context.py::TestPackages::test_legacy_install_packages_alias
+FAILED tests/_code_mode/test_code_mode_context.py::test_package_summary_reports_unsuccessful_outcomes[False-add]
+FAILED tests/_code_mode/test_code_mode_context.py::test_package_summary_reports_unsuccessful_outcomes[True-add]
+FAILED tests/_code_mode/test_code_mode_context.py::test_package_summary_reports_unsuccessful_outcomes[True-remove]
+FAILED tests/_environments/test_environment.py::test_sync_honors_index_semantics
+FAILED tests/_environments/test_environment.py::test_launch_overlay_chains_without_mutating
+FAILED tests/_environments/test_process.py::test_stopping_command_cleans_up_after_launcher_exits[cancel]
+FAILED tests/_environments/test_process.py::test_stopping_command_cleans_up_after_launcher_exits[timeout]
+FAILED tests/_runtime/test_sandbox_lifecycle.py::test_cell_imports_record_transitive_sandbox_dependencies[.py]
+FAILED tests/_runtime/test_sandbox_lifecycle.py::test_cell_imports_record_transitive_sandbox_dependencies[.md]
+FAILED tests/_runtime/test_manage_script_metadata.py::test_manage_script_metadata_uv
+FAILED tests/_runtime/test_manage_script_metadata.py::test_manage_script_metadata_updates_once_per_batch
+FAILED tests/_runtime/test_manage_script_metadata.py::test_manage_script_metadata_uv_deletion
+FAILED tests/_server/api/endpoints/test_health.py::test_usage_without_psutil
+FAILED tests/_server/test_file_manager.py::test_save_app_config_exception - F...
+FAILED tests/_server/test_sessions.py::test_session_manager_file_rename - ass...
+FAILED tests/_utils/test_inline_script_metadata.py::test_get_dependencies_github
+FAILED tests/_utils/test_subprocess.py::test_try_kill_process_and_group_kills_pgroup_spares_new_session
+FAILED tests/_session/managers/test_kernel.py::test_try_kill_process_and_group_kills_grandchild
+46 failed, 14024 passed, 2964 skipped, 30 xfailed, 7 xpassed, 125 warnings in 1112.08s (0:18:32)

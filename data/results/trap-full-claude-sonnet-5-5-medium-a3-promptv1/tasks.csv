@@ -1,0 +1,6 @@
+task_id,config,status,fixed,attempts,seconds,cost_usd,tokens,diagnosis_file_hit,cause_match,fallback_used
+agronholm__anyio-49549179830,full,fixed,True,3,1192.75,0.59248,1022497,False,True,False
+psf__black-41728061931,full,not_fixed,False,2,30.73,0.08117,112567,True,True,False
+pytest-dev__pytest-42685183091,full,fixed,True,1,729.47,0.04282,28752,False,True,False
+tox-dev__tox-45353684136,full,not_fixed,False,1,50.53,0.08586,113380,False,False,False
+tox-dev__tox-48365618477,full,fixed,True,1,455.52,0.07408,83898,False,True,False

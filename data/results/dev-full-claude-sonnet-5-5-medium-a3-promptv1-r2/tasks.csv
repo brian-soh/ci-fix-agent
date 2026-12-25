@@ -1,0 +1,9 @@
+task_id,config,status,fixed,attempts,seconds,cost_usd,tokens,diagnosis_file_hit,cause_match,fallback_used
+ansible__ansible-lint-42267811000,full,fixed,True,1,437.8,0.06248,56311,True,True,False
+pallets__click-46977496399,full,fixed,True,1,37.47,0.05654,64816,False,True,False
+psf__black-39874673605,full,fixed,True,2,302.55,0.27776,677612,True,True,False
+psf__black-41262510569,full,fixed,True,2,184.97,0.22481,412120,True,True,False
+pypa__virtualenv-38984299931,full,fixed,True,1,478.92,0.05226,31513,True,False,False
+pytest-dev__pytest-48980595281,full,fixed,True,1,637.8,0.05371,48681,True,False,False
+urllib3__urllib3-45642933391,full,fixed,True,1,122.61,0.06161,66980,True,True,False
+wntrblm__nox-45708516061,full,fixed,True,1,251.53,0.02499,16722,True,False,False

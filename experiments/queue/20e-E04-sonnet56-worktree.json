@@ -1,0 +1,1 @@
+[{"kind": "arm", "arm": {"exp": "E04", "arm": "sonnet56-worktree", "arch": "loop", "model": "claude-sonnet-5-6", "features": ["scoped", "worktree"]}, "tasks": ["harder"], "reps": [1], "threads": 3}]

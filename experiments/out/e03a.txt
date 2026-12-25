@@ -1,0 +1,8 @@
+E03/haiku-v1: 8 runs to do of 8
+LOW MEMORY: 1.0 GB free, waiting before starting a container
+LOW MEMORY: 1.3 GB free, waiting before starting a container
+20:13 lab-E03-haiku-v1-r1 psf__black-39874673605: not_fixed attempts=3 $0.040 model 165s tests 5s
+20:15 lab-E03-haiku-v1-r1 pallets__click-46977496399: fixed attempts=2 $0.008 model 46s tests 3s
+20:15 lab-E03-haiku-v1-r1 ansible__ansible-lint-42267811000: fixed attempts=1 $0.006 model 23s tests 20s
+LOW MEMORY: 1.1 GB free, waiting before starting a container
+LOW MEMORY: 1.2 GB free, waiting before starting a container

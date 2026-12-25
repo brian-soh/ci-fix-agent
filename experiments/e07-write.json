@@ -1,0 +1,1 @@
+{"exp": "E07", "what": "write", "models": ["claude-haiku-5-5", "claude-sonnet-5-5", "claude-sonnet-5-6", "claude-opus-5-6"], "tasks": ["PyCQA__isort-pr2734", "PyCQA__isort-pr2865", "PyCQA__isort-pr2674", "urllib3__urllib3-45642933391", "psf__black-39874673605", "pallets__click-46977496399"]}

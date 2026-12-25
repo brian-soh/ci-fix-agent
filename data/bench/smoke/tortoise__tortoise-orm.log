@@ -1,0 +1,69 @@
+tortoise/tortoise-orm @ 51724950683ed90cbb6a10d4f2626dc127bcd387
+exit 2: 4 collection_error in 8.4s
+
+
+
+==================================== ERRORS ====================================
+____________ ERROR collecting tests/contrib/postgres/test_search.py ____________
+ImportError while importing test module '/src/tests/contrib/postgres/test_search.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/local/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/contrib/postgres/test_search.py:8: in <module>
+    from tortoise.backends.psycopg.client import PsycopgClient
+tortoise/backends/psycopg/__init__.py:1: in <module>
+    from .client import PsycopgClient
+tortoise/backends/psycopg/client.py:9: in <module>
+    import psycopg
+E   ModuleNotFoundError: No module named 'psycopg'
+____________________ ERROR collecting tests/test_default.py ____________________
+ImportError while importing test module '/src/tests/test_default.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/local/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_default.py:9: in <module>
+    from tortoise.backends.asyncpg import AsyncpgDBClient
+tortoise/backends/asyncpg/__init__.py:1: in <module>
+    from .client import AsyncpgDBClient
+tortoise/backends/asyncpg/client.py:7: in <module>
+    import asyncpg
+E   ModuleNotFoundError: No module named 'asyncpg'
+___________________ ERROR collecting tests/test_queryset.py ____________________
+ImportError while importing test module '/src/tests/test_queryset.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/local/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_queryset.py:19: in <module>
+    from tortoise.backends.psycopg.client import PsycopgClient
+tortoise/backends/psycopg/__init__.py:1: in <module>
+    from .client import PsycopgClient
+tortoise/backends/psycopg/client.py:9: in <module>
+    import psycopg
+E   ModuleNotFoundError: No module named 'psycopg'
+______________________ ERROR collecting tests/test_sql.py ______________________
+ImportError while importing test module '/src/tests/test_sql.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/local/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_sql.py:7: in <module>
+    from tortoise.backends.psycopg.client import PsycopgClient
+tortoise/backends/psycopg/__init__.py:1: in <module>
+    from .client import PsycopgClient
+tortoise/backends/psycopg/client.py:9: in <module>
+    import psycopg
+E   ModuleNotFoundError: No module named 'psycopg'
+=========================== short test summary info ============================
+ERROR tests/contrib/postgres/test_search.py
+ERROR tests/test_default.py
+ERROR tests/test_queryset.py
+ERROR tests/test_sql.py
+!!!!!!!!!!!!!!!!!!! Interrupted: 4 errors during collection !!!!!!!!!!!!!!!!!!!!
+4 errors in 6.19s

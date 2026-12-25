@@ -1,0 +1,1089 @@
+{
+"total_count": 62,
+"workflow_runs": [
+{
+"id": 50217950952,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "failure",
+"head_sha": "b75dd064d15e558b4eb5b6a125fae55760a521f4",
+"head_branch": "fix/date-field-reject-datetime",
+"workflow_id": 47770261,
+"created_at": "2026-12-18T03:32:44Z",
+"run_started_at": "2026-12-18T03:32:44Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/50217950952",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "soapwong/marshmallow"
+}
+},
+{
+"id": 50030242229,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "failure",
+"head_sha": "7e8f63beeba60226e3f0f4a7aafee035260999f0",
+"head_branch": "fix/url-validator-host-port",
+"workflow_id": 47770261,
+"created_at": "2026-12-17T10:20:30Z",
+"run_started_at": "2026-12-17T10:20:30Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/50030242229",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "rafixbo/marshmallow"
+}
+},
+{
+"id": 49791180673,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "failure",
+"head_sha": "841ef5ddca94a2f67cdb3d2bc998df4cefbbeb24",
+"head_branch": "fix/issue-3068-document-date-datetime-passthrough",
+"workflow_id": 47770261,
+"created_at": "2026-12-16T11:58:16Z",
+"run_started_at": "2026-12-16T11:58:16Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/49791180673",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "M-Colley/marshmallow"
+}
+},
+{
+"id": 49791162976,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "failure",
+"head_sha": "f0c8aadb571caa5fc34e5f2011c3d86f02bae8ae",
+"head_branch": "fix/issue-2180-validate-nested-options",
+"workflow_id": 47770261,
+"created_at": "2026-12-16T11:58:10Z",
+"run_started_at": "2026-12-16T11:58:10Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/49791162976",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "M-Colley/marshmallow"
+}
+},
+{
+"id": 49203921363,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "failure",
+"head_sha": "315302c16b40e89bba09e382bda4bc74758b6e2b",
+"head_branch": "fix/range-reject-nan",
+"workflow_id": 47770261,
+"created_at": "2026-12-14T03:14:23Z",
+"run_started_at": "2026-12-14T03:14:23Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/49203921363",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "Songram-Biswas/marshmallow"
+}
+},
+{
+"id": 49101267245,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "action_required",
+"head_sha": "c17bb2a5bc2abef43e8af5be89a42858ae2a02c5",
+"head_branch": "perf-str-fastpath",
+"workflow_id": 47770261,
+"created_at": "2026-12-13T11:00:06Z",
+"run_started_at": "2026-12-13T11:00:06Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/49101267245",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "g4lb/marshmallow"
+}
+},
+{
+"id": 49086375677,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "failure",
+"head_sha": "c8e6c9713100cbceae217802a9222b152f0eb5ae",
+"head_branch": "fix-marshmallow-2165",
+"workflow_id": 47770261,
+"created_at": "2026-12-13T08:18:56Z",
+"run_started_at": "2026-12-13T08:18:56Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/49086375677",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "amanyagami/marshmallow"
+}
+},
+{
+"id": 49044949532,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "action_required",
+"head_sha": "356437576449c237bfa4171d6542c4cd94264dc0",
+"head_branch": "safer-missing",
+"workflow_id": 47770261,
+"created_at": "2026-12-13T00:18:52Z",
+"run_started_at": "2026-12-13T00:18:52Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/49044949532",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "sirosen/marshmallow"
+}
+},
+{
+"id": 49030955067,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "success",
+"head_sha": "81d9e5be1a9393b1120a7a1fb244090c5a601488",
+"head_branch": "temporal_field_overflow",
+"workflow_id": 47770261,
+"created_at": "2026-12-12T21:52:56Z",
+"run_started_at": "2026-12-12T21:52:56Z",
+"pull_requests": [
+{
+"number": 3141
+}
+],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/49030955067",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "marshmallow-code/marshmallow"
+}
+},
+{
+"id": 48973777760,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "success",
+"head_sha": "32c55c92b3a92113c0c65a955c0aa400e51b320a",
+"head_branch": "lengh_equal_min_max",
+"workflow_id": 47770261,
+"created_at": "2026-12-12T12:23:26Z",
+"run_started_at": "2026-12-12T12:23:26Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/48973777760",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "marshmallow-code/marshmallow"
+}
+},
+{
+"id": 48973214314,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "success",
+"head_sha": "df757be9ff151abf93d4feb2512359bb2c783e37",
+"head_branch": "lengh_equal_min_max",
+"workflow_id": 47770261,
+"created_at": "2026-12-12T12:17:26Z",
+"run_started_at": "2026-12-12T12:17:26Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/48973214314",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "marshmallow-code/marshmallow"
+}
+},
+{
+"id": 48970611229,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "failure",
+"head_sha": "84c1b66829ba7846978d0eb72f2fba8810cea2ff",
+"head_branch": "fix-length-equal-zero",
+"workflow_id": 47770261,
+"created_at": "2026-12-12T11:48:45Z",
+"run_started_at": "2026-12-12T11:48:45Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/48970611229",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "jaden2dev/marshmallow"
+}
+},
+{
+"id": 48965875384,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "failure",
+"head_sha": "95ce145196ee2766ff8ba31aa05a8700219b42d2",
+"head_branch": "fix/nested-recursion-depth-guard",
+"workflow_id": 47770261,
+"created_at": "2026-12-12T10:56:59Z",
+"run_started_at": "2026-12-12T10:56:59Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/48965875384",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "Uditdp0406/marshmallow"
+}
+},
+{
+"id": 48893958251,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "failure",
+"head_sha": "d2de3a04d7f9251875967806bec4da130765d989",
+"head_branch": "fix-648-dict-attr-fallback",
+"workflow_id": 47770261,
+"created_at": "2026-12-11T22:59:39Z",
+"run_started_at": "2026-12-11T22:59:39Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/48893958251",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "DresdenGman/marshmallow"
+}
+},
+{
+"id": 48646114017,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "failure",
+"head_sha": "a0e4c5a6e9072d8c237a87103f6edb1c729b4c8c",
+"head_branch": "fix-2165-nested-only",
+"workflow_id": 47770261,
+"created_at": "2026-12-10T20:58:58Z",
+"run_started_at": "2026-12-10T20:58:58Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/48646114017",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "dheerajreddy111/marshmallow"
+}
+},
+{
+"id": 48516459695,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "failure",
+"head_sha": "0d0c497c14bf4fe9b4d86670af62b1a5e8cda621",
+"head_branch": "fix-648-dict-attr-fallback",
+"workflow_id": 47770261,
+"created_at": "2026-12-10T09:37:32Z",
+"run_started_at": "2026-12-10T09:37:32Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/48516459695",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "DresdenGman/marshmallow"
+}
+},
+{
+"id": 48165284067,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "success",
+"head_sha": "a04e0c3c596449981151829c6fb1cf196a46ad69",
+"head_branch": "renovate/pypi-soupsieve-vulnerability",
+"workflow_id": 47770261,
+"created_at": "2026-12-08T21:26:52Z",
+"run_started_at": "2026-12-08T21:26:52Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/48165284067",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "marshmallow-code/marshmallow"
+}
+},
+{
+"id": 48009625303,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "action_required",
+"head_sha": "bdce471f30e1ee13ccea1f95594d92e7c60f0751",
+"head_branch": "PRO/marshmallow-timedelta-migration-20261207",
+"workflow_id": 47770261,
+"created_at": "2026-12-08T07:19:25Z",
+"run_started_at": "2026-12-08T07:19:25Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/48009625303",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "Himanshuagrawal4/marshmallow"
+}
+},
+{
+"id": 47907520406,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "success",
+"head_sha": "d04bc191fa9754b6b27bd340a93a7a1f9b744260",
+"head_branch": "pre-commit-ci-update-config",
+"workflow_id": 47770261,
+"created_at": "2026-12-07T20:06:46Z",
+"run_started_at": "2026-12-07T20:06:46Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/47907520406",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "marshmallow-code/marshmallow"
+}
+},
+{
+"id": 46811778108,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "failure",
+"head_sha": "ad31d130b6bd9b86ded28c4bc952e5de1c5b332f",
+"head_branch": "fix/length-equal-with-zero-bounds",
+"workflow_id": 47770261,
+"created_at": "2026-12-02T04:42:24Z",
+"run_started_at": "2026-12-02T04:42:24Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/46811778108",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "xgbtxy/marshmallow"
+}
+},
+{
+"id": 46607211050,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "failure",
+"head_sha": "ed4b08126cfcc176a719fdce21abed0e2f922f1d",
+"head_branch": "test/field-make-error-and-tuple-valid-data",
+"workflow_id": 47770261,
+"created_at": "2026-12-01T08:28:11Z",
+"run_started_at": "2026-12-01T08:28:11Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/46607211050",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "janmejai2002/marshmallow"
+}
+},
+{
+"id": 46554979623,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "success",
+"head_sha": "02889a129a67b8488d79688b601036b86db0bcd2",
+"head_branch": "renovate/lock-file-maintenance",
+"workflow_id": 47770261,
+"created_at": "2026-12-01T01:38:45Z",
+"run_started_at": "2026-12-01T01:38:45Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/46554979623",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "marshmallow-code/marshmallow"
+}
+},
+{
+"id": 46554964895,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "success",
+"head_sha": "7e793a4f91cb91959ebbc7623efb695b0925cd1f",
+"head_branch": "renovate/all",
+"workflow_id": 47770261,
+"created_at": "2026-12-01T01:38:39Z",
+"run_started_at": "2026-12-01T01:38:39Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/46554964895",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "marshmallow-code/marshmallow"
+}
+},
+{
+"id": 46478225495,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "failure",
+"head_sha": "99455f1826a6c96e9e399df1b6085715240ae2d2",
+"head_branch": "docs/1758-method-attributes-upgrade",
+"workflow_id": 47770261,
+"created_at": "2026-11-30T17:53:06Z",
+"run_started_at": "2026-11-30T17:53:06Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/46478225495",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "ashishdhillon/marshmallow"
+}
+},
+{
+"id": 46226569498,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "action_required",
+"head_sha": "4c1a334daeef31beeb310de14d45c70bdb54a420",
+"head_branch": "perf-str-fastpath",
+"workflow_id": 47770261,
+"created_at": "2026-11-29T04:50:52Z",
+"run_started_at": "2026-11-29T04:50:52Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/46226569498",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "g4lb/marshmallow"
+}
+},
+{
+"id": 46175047777,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "failure",
+"head_sha": "86f1d5efc214b7ef64fa06ff00a99be8df54eb0f",
+"head_branch": "feat/issue-2032-datetime-timespec",
+"workflow_id": 47770261,
+"created_at": "2026-11-28T18:17:27Z",
+"run_started_at": "2026-11-28T18:17:27Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/46175047777",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "harmehak0173/marshmallow"
+}
+},
+{
+"id": 46019845729,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "success",
+"head_sha": "560c2b5e4d8521f28ec529f18956c2b80d4c128e",
+"head_branch": "renovate/pypi-soupsieve-vulnerability",
+"workflow_id": 47770261,
+"created_at": "2026-11-27T14:52:39Z",
+"run_started_at": "2026-11-27T14:52:39Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/46019845729",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "marshmallow-code/marshmallow"
+}
+},
+{
+"id": 45729666660,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "failure",
+"head_sha": "ec6380ed716f29a5fe1a756d2ba69c8db009ddc8",
+"head_branch": "fix-date-reject-datetime",
+"workflow_id": 47770261,
+"created_at": "2026-11-26T00:34:11Z",
+"run_started_at": "2026-11-26T00:34:11Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/45729666660",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "draarivpatel-ui/marshmallow"
+}
+},
+{
+"id": 45691345689,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "success",
+"head_sha": "6bed0792ea3a4b90ee09db3cd71224261e67d22e",
+"head_branch": "renovate/pypi-soupsieve-vulnerability",
+"workflow_id": 47770261,
+"created_at": "2026-11-25T20:04:10Z",
+"run_started_at": "2026-11-25T20:04:10Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/45691345689",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "marshmallow-code/marshmallow"
+}
+},
+{
+"id": 45691007556,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "failure",
+"head_sha": "942c59f401860e70a21acaa6351c4cca65eb03df",
+"head_branch": "improve-url-fqdn-error",
+"workflow_id": 47770261,
+"created_at": "2026-11-25T20:02:06Z",
+"run_started_at": "2026-11-25T20:02:06Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/45691007556",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "draarivpatel-ui/marshmallow"
+}
+},
+{
+"id": 45567388593,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "action_required",
+"head_sha": "4cfa5b2f38c683d8773e272800e20761a0a55681",
+"head_branch": "safer-missing",
+"workflow_id": 47770261,
+"created_at": "2026-11-25T07:20:39Z",
+"run_started_at": "2026-11-25T07:20:39Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/45567388593",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "sirosen/marshmallow"
+}
+},
+{
+"id": 45520378623,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "failure",
+"head_sha": "4cfa5b2f38c683d8773e272800e20761a0a55681",
+"head_branch": "safer-missing",
+"workflow_id": 47770261,
+"created_at": "2026-11-25T00:44:06Z",
+"run_started_at": "2026-11-25T00:44:06Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/45520378623",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "sirosen/marshmallow"
+}
+},
+{
+"id": 45513571699,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "success",
+"head_sha": "46b2397d69404ef26f1a23ef4b6009623ba5c10c",
+"head_branch": "timedelta_errors",
+"workflow_id": 47770261,
+"created_at": "2026-11-24T23:52:27Z",
+"run_started_at": "2026-11-24T23:52:27Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/45513571699",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "marshmallow-code/marshmallow"
+}
+},
+{
+"id": 44956148760,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "success",
+"head_sha": "3976b04da929bc6f09e5a6d9253cd4e033dec6de",
+"head_branch": "renovate/pypi-soupsieve-vulnerability",
+"workflow_id": 47770261,
+"created_at": "2026-11-21T22:19:31Z",
+"run_started_at": "2026-11-21T22:19:31Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/44956148760",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "marshmallow-code/marshmallow"
+}
+},
+{
+"id": 44384313374,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "success",
+"head_sha": "e1d8ef7e6f458e52fe3ae2b3ab5bcacedb8f4503",
+"head_branch": "3119-pr-moat",
+"workflow_id": 47770261,
+"created_at": "2026-11-18T19:49:12Z",
+"run_started_at": "2026-11-18T19:49:12Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/44384313374",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "marshmallow-code/marshmallow"
+}
+},
+{
+"id": 44139590276,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "success",
+"head_sha": "370a54353282861af0cede493df04e2ef1a9f70d",
+"head_branch": "3119-pr-moat",
+"workflow_id": 47770261,
+"created_at": "2026-11-17T17:40:36Z",
+"run_started_at": "2026-11-17T17:40:36Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/44139590276",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "marshmallow-code/marshmallow"
+}
+},
+{
+"id": 44138522913,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "success",
+"head_sha": "4642555d95ff33b7ba77d50ef1d6b7a6ccbaa5d8",
+"head_branch": "3119-pr-moat",
+"workflow_id": 47770261,
+"created_at": "2026-11-17T17:34:43Z",
+"run_started_at": "2026-11-17T17:34:43Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/44138522913",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "marshmallow-code/marshmallow"
+}
+},
+{
+"id": 44012254453,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "success",
+"head_sha": "c7319f0a1372a90eb34eb71384682d0332059aa9",
+"head_branch": "renovate/pypi-soupsieve-vulnerability",
+"workflow_id": 47770261,
+"created_at": "2026-11-17T03:44:04Z",
+"run_started_at": "2026-11-17T03:44:04Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/44012254453",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "marshmallow-code/marshmallow"
+}
+},
+{
+"id": 43896499864,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "failure",
+"head_sha": "18f3854791464159926050412a6145025096c9f5",
+"head_branch": "fix/containsonly-unhashable-input",
+"workflow_id": 47770261,
+"created_at": "2026-11-16T15:27:19Z",
+"run_started_at": "2026-11-16T15:27:19Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/43896499864",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "abhi478jeetur-rgb/marshmallow"
+}
+},
+{
+"id": 43853747557,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "failure",
+"head_sha": "0654f4bd9b1861d816b6dff23337cb7d7c0fa0c7",
+"head_branch": "fix/contains-only-unhashable-input",
+"workflow_id": 47770261,
+"created_at": "2026-11-16T10:59:40Z",
+"run_started_at": "2026-11-16T10:59:40Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/43853747557",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "prathamchoksi/marshmallow"
+}
+},
+{
+"id": 43433731568,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "failure",
+"head_sha": "5813c8dd05201116442792a6397b3f4545b6a2ee",
+"head_branch": "fix/missing-sentinel-pickle",
+"workflow_id": 47770261,
+"created_at": "2026-11-13T13:27:00Z",
+"run_started_at": "2026-11-13T13:27:00Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/43433731568",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "imsurya26/marshmallow"
+}
+},
+{
+"id": 43433541395,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "failure",
+"head_sha": "ed504df32f9cd1ea3854aa77e2e3b3f9b583fd6e",
+"head_branch": "fix/missing-sentinel-pickle",
+"workflow_id": 47770261,
+"created_at": "2026-11-13T13:25:37Z",
+"run_started_at": "2026-11-13T13:25:37Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/43433541395",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "imsurya26/marshmallow"
+}
+},
+{
+"id": 43409803350,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "success",
+"head_sha": "f292b5a3afbd686d238dbbacf8e14194bfa74340",
+"head_branch": "renovate/pypi-soupsieve-vulnerability",
+"workflow_id": 47770261,
+"created_at": "2026-11-13T10:32:13Z",
+"run_started_at": "2026-11-13T10:32:13Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/43409803350",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "marshmallow-code/marshmallow"
+}
+},
+{
+"id": 43226460155,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "failure",
+"head_sha": "ed9ffea9e221950a55e7b3ba175d315844a7804c",
+"head_branch": "perf-str-fastpath",
+"workflow_id": 47770261,
+"created_at": "2026-11-12T13:21:10Z",
+"run_started_at": "2026-11-12T13:21:10Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/43226460155",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "g4lb/marshmallow"
+}
+},
+{
+"id": 42764398801,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "failure",
+"head_sha": "97325e399b9b7fef38153ebe64466c92c251b3eb",
+"head_branch": "perf/resolve-hooks-no-exc",
+"workflow_id": 47770261,
+"created_at": "2026-11-10T05:48:18Z",
+"run_started_at": "2026-11-10T05:48:18Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/42764398801",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "deadstrobe5/marshmallow"
+}
+},
+{
+"id": 42764392487,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "failure",
+"head_sha": "54a74a87322daa1052b847ca11c83b1b4ac91c5e",
+"head_branch": "perf/deserialize-direct",
+"workflow_id": 47770261,
+"created_at": "2026-11-10T05:48:14Z",
+"run_started_at": "2026-11-10T05:48:14Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/42764392487",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "deadstrobe5/marshmallow"
+}
+},
+{
+"id": 42764348366,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "failure",
+"head_sha": "58c295bcc496437b5015e441de519940b0568b20",
+"head_branch": "perf/resolve-hooks-no-exc",
+"workflow_id": 47770261,
+"created_at": "2026-11-10T05:47:49Z",
+"run_started_at": "2026-11-10T05:47:49Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/42764348366",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "deadstrobe5/marshmallow"
+}
+},
+{
+"id": 42764336525,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "failure",
+"head_sha": "ea9a8d1b10bf9e9298a8c58239a503f5e2be9d07",
+"head_branch": "perf/deserialize-direct",
+"workflow_id": 47770261,
+"created_at": "2026-11-10T05:47:42Z",
+"run_started_at": "2026-11-10T05:47:42Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/42764336525",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "deadstrobe5/marshmallow"
+}
+},
+{
+"id": 42560459911,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "failure",
+"head_sha": "136479f6aeee42ae236049ef79bcec33a2fa9be3",
+"head_branch": "fix/validate-email-domain-hyphens-3072",
+"workflow_id": 47770261,
+"created_at": "2026-11-09T04:11:58Z",
+"run_started_at": "2026-11-09T04:11:58Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/42560459911",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "ANO3457/marshmallow"
+}
+},
+{
+"id": 42474957876,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "failure",
+"head_sha": "276174042df51d333b1cdb21584913a9d3658173",
+"head_branch": "fix/email-domain-hyphen-3072",
+"workflow_id": 47770261,
+"created_at": "2026-11-08T11:15:47Z",
+"run_started_at": "2026-11-08T11:15:47Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/42474957876",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "X6M-Work/marshmallow"
+}
+},
+{
+"id": 42412684807,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "failure",
+"head_sha": "1a110a20dd68de6894012b65f3434673e7402c4c",
+"head_branch": "fix/email-domain-hyphen-3072",
+"workflow_id": 47770261,
+"created_at": "2026-11-07T20:46:52Z",
+"run_started_at": "2026-11-07T20:46:52Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/42412684807",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "X6M-Work/marshmallow"
+}
+},
+{
+"id": 42195013444,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "failure",
+"head_sha": "ef7c95959fea775cf400e747e77576b0abcd0809",
+"head_branch": "fix/datetime-overflow-validation",
+"workflow_id": 47770261,
+"created_at": "2026-11-06T09:26:04Z",
+"run_started_at": "2026-11-06T09:26:04Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/42195013444",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "keshtib07-ghost/marshmallow"
+}
+},
+{
+"id": 42133027193,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "failure",
+"head_sha": "650e6cb2c64d516043e7d7b03a13105c188587b0",
+"head_branch": "fix/function-no-serialize-20261105",
+"workflow_id": 47770261,
+"created_at": "2026-11-05T23:55:29Z",
+"run_started_at": "2026-11-05T23:55:29Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/42133027193",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "Lushiyao5/marshmallow"
+}
+},
+{
+"id": 41844053458,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "failure",
+"head_sha": "7682f44492a76c50e118063688072c72c868829c",
+"head_branch": "test/field-make-error-and-tuple-valid-data",
+"workflow_id": 47770261,
+"created_at": "2026-11-04T14:05:08Z",
+"run_started_at": "2026-11-04T14:05:08Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/41844053458",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "janmejai2002/marshmallow"
+}
+},
+{
+"id": 41777466325,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "failure",
+"head_sha": "a6586bf43e9d1099a41fa9a435d1c2768a1d8804",
+"head_branch": "fix-648-dict-attr-fallback",
+"workflow_id": 47770261,
+"created_at": "2026-11-04T05:09:04Z",
+"run_started_at": "2026-11-04T05:09:04Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/41777466325",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "DresdenGman/marshmallow"
+}
+},
+{
+"id": 41772300411,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "failure",
+"head_sha": "95cb299c61074c4ba54413c7dc4db350be9ce326",
+"head_branch": "fix-nested-option-validation",
+"workflow_id": 47770261,
+"created_at": "2026-11-04T04:17:29Z",
+"run_started_at": "2026-11-04T04:17:29Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/41772300411",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "hnwg/marshmallow"
+}
+},
+{
+"id": 41581033250,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "success",
+"head_sha": "b76aa55e28be61b7270a3d16886331843d41c67d",
+"head_branch": "python-support",
+"workflow_id": 47770261,
+"created_at": "2026-11-03T04:57:06Z",
+"run_started_at": "2026-11-03T04:57:06Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/41581033250",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "marshmallow-code/marshmallow"
+}
+},
+{
+"id": 41532288617,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "success",
+"head_sha": "c2a665e19039f3468a45c4451ef76fb2f22e5532",
+"head_branch": "pre-commit_autoupdate",
+"workflow_id": 47770261,
+"created_at": "2026-11-02T21:52:29Z",
+"run_started_at": "2026-11-02T21:52:29Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/41532288617",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "marshmallow-code/marshmallow"
+}
+},
+{
+"id": 41531423066,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "failure",
+"head_sha": "affb94b12835c33099fa66d9d22e36b521739536",
+"head_branch": "pre-commit_autoupdate",
+"workflow_id": 47770261,
+"created_at": "2026-11-02T21:46:38Z",
+"run_started_at": "2026-11-02T21:46:38Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/41531423066",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "marshmallow-code/marshmallow"
+}
+},
+{
+"id": 41515568506,
+"name": "build",
+"event": "pull_request",
+"status": "completed",
+"conclusion": "success",
+"head_sha": "ec1038cebbfe86c5f62614de824a24517df27bbe",
+"head_branch": "pre-commit-ci-update-config",
+"workflow_id": 47770261,
+"created_at": "2026-11-02T20:02:54Z",
+"run_started_at": "2026-11-02T20:02:54Z",
+"pull_requests": [],
+"html_url": "https://github.com/marshmallow-code/marshmallow/actions/runs/41515568506",
+"run_attempt": 1,
+"head_repository": {
+"full_name": "marshmallow-code/marshmallow"
+}
+}
+]
+}

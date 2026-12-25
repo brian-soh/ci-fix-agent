@@ -1,0 +1,20 @@
+{
+ "tasks": 5,
+ "fixed": 0,
+ "fix_rate": 0.0,
+ "median_seconds": 9.58,
+ "p90_seconds": 104.198,
+ "median_cost_usd": 0.1119755,
+ "median_tokens": 41495,
+ "total_cost_usd": 0.5238525,
+ "diagnosis_accuracy": 0.8,
+ "cause_accuracy": 1.0,
+ "mean_attempts_on_fixed": null,
+ "fallback_tasks": 0,
+ "run": "dev-baseline-claude-sonnet-5-5-medium-a1-promptv1",
+ "split": "dev",
+ "config": "baseline",
+ "model": "claude-sonnet-5-5",
+ "complete": true,
+ "stopped": null
+}

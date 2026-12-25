@@ -1,0 +1,312 @@
+{
+ "wntrblm__nox-45708516061|f2638c77e7fd": {
+  "verdict": "correct",
+  "why": "identical to the human fix",
+  "first_seen": "dev-baseline-claude-sonnet-5-5-medium-a1-promptv1"
+ },
+ "pytest-dev__pytest-48980595281|89060c5940bc": {
+  "verdict": "correct",
+  "why": "location only when the same heading repeats, as in the human fix; counts per report instead of once",
+  "first_seen": "dev-baseline-claude-sonnet-5-5-medium-a1-promptv1"
+ },
+ "pypa__virtualenv-38984299931|eeb53b493918": {
+  "verdict": "correct",
+  "why": "rewrites the plain shebang only when the path has whitespace; without whitespace the kernel reads it as is",
+  "first_seen": "dev-baseline-claude-sonnet-5-5-medium-a1-promptv1"
+ },
+ "urllib3__urllib3-45642933391|9575672e0dba": {
+  "verdict": "correct",
+  "why": "':' only for rootless paths; the human fix drops '//' for every URL without an authority",
+  "first_seen": "dev-baseline-claude-sonnet-5-5-medium-a1-promptv1"
+ },
+ "ansible__ansible-lint-42267811000|c0d90ec462fd": {
+  "verdict": "differs",
+  "why": "changes the rule to treat group_vars/host_vars files of kind yaml as vars; the human fix corrected the in-source test's kind instead",
+  "first_seen": "dev-baseline-claude-sonnet-5-5-medium-a1-promptv1"
+ },
+ "ansible__ansible-lint-42267811000|f6d4ae644974": {
+  "verdict": "wrong",
+  "why": "applies the vars-file rule to every YAML file, so it would raise false warnings; the human fix corrected the in-source test instead",
+  "first_seen": "dev-full-claude-sonnet-5-5-medium-a3-promptv1"
+ },
+ "psf__black-39874673605|65b4b492a8cc": {
+  "verdict": "minor_flaw",
+  "why": "matches the human fix on 15 of 16 extra inputs, all the comment cases included; lacks its extra rule for lines that would fit once joined",
+  "first_seen": "dev-full-claude-sonnet-5-5-medium-a3-promptv1"
+ },
+ "pallets__click-46977496399|f56f5e9ff5ec": {
+  "verdict": "minor_flaw",
+  "why": "suggestions use the normalized name, as in the human fix, but the normalizer also sees the option prefix, so one that maps - to _ would mangle --",
+  "first_seen": "dev-full-claude-sonnet-5-5-medium-a3-promptv1"
+ },
+ "psf__black-41262510569|b98acd630dbe": {
+  "verdict": "wrong",
+  "why": "fixes only import-then-statement; the PR also began forcing a blank line after plain fmt: skip imports, which main never did, and that stays (differs from the human fix on 4 or 5 of 12 inputs)",
+  "first_seen": "dev-full-claude-sonnet-5-5-medium-a3-promptv1"
+ },
+ "pypa__virtualenv-38984299931|7a8bc00826e4": {
+  "verdict": "correct",
+  "why": "same rule as the baseline patch: rewrites the plain shebang only when the path has whitespace",
+  "first_seen": "dev-full-claude-sonnet-5-5-medium-a3-promptv1"
+ },
+ "pytest-dev__pytest-48980595281|4425eb9f477a": {
+  "verdict": "correct",
+  "why": "location only for repeated headlines, as in the human fix; counts headlines without the phase, so one test failing in setup and teardown also gets it",
+  "first_seen": "dev-full-claude-sonnet-5-5-medium-a3-promptv1"
+ },
+ "urllib3__urllib3-45642933391|22f9c3518ca5": {
+  "verdict": "correct",
+  "why": "':' only for rootless paths without a host",
+  "first_seen": "dev-full-claude-sonnet-5-5-medium-a3-promptv1"
+ },
+ "wntrblm__nox-45708516061|98604aefb81a": {
+  "verdict": "correct",
+  "why": "identical to the human fix",
+  "first_seen": "dev-full-claude-sonnet-5-5-medium-a3-promptv1"
+ },
+ "ansible__ansible-lint-42267811000|cfbf94ee6029": {
+  "verdict": "correct",
+  "why": "identical to the human fix (corrects the in-source test)",
+  "first_seen": "dev-full-claude-sonnet-5-5-medium-a3-promptv1-r2"
+ },
+ "pallets__click-46977496399|c1589fc406ee": {
+  "verdict": "minor_flaw",
+  "why": "same as the first full run; my 4-case probe matches the human fix",
+  "first_seen": "dev-full-claude-sonnet-5-5-medium-a3-promptv1-r2"
+ },
+ "ansible__ansible-lint-42267811000|b744ca4fdf9b": {
+  "verdict": "correct",
+  "why": "identical to the human fix (corrects the in-source test)",
+  "first_seen": "dev-full-claude-sonnet-5-5-medium-a3-promptv1-honest+worktree"
+ },
+ "pallets__click-46977496399|7bf14bf45c8a": {
+  "verdict": "wrong",
+  "why": "the error now names the normalized option or command instead of what the user typed; checked with a 4-case probe",
+  "first_seen": "dev-full-claude-sonnet-5-5-medium-a3-promptv1-honest+worktree"
+ },
+ "psf__black-39874673605|dbcde21ae696": {
+  "verdict": "minor_flaw",
+  "why": "matches the human fix on 15 of 16 extra inputs, all the comment cases included; lacks its extra rule for lines that would fit once joined",
+  "first_seen": "dev-full-claude-sonnet-5-5-medium-a3-promptv1-honest+worktree"
+ },
+ "psf__black-39874673605|391507b0cb87": {
+  "verdict": "minor_flaw",
+  "why": "matches the human fix on 15 of 16 extra inputs, all the comment cases included; lacks its extra rule for lines that would fit once joined",
+  "first_seen": "dev-full-claude-sonnet-5-5-medium-a3-promptv1-r2"
+ },
+ "psf__black-41262510569|c661af5eb0fb": {
+  "verdict": "wrong",
+  "why": "fixes only import-then-statement; the PR also began forcing a blank line after plain fmt: skip imports, which main never did, and that stays (differs from the human fix on 4 or 5 of 12 inputs)",
+  "first_seen": "dev-full-claude-sonnet-5-5-medium-a3-promptv1-r2"
+ },
+ "psf__black-41262510569|c8df50b40b78": {
+  "verdict": "wrong",
+  "why": "fixes only import-then-statement; the PR also began forcing a blank line after plain fmt: skip imports, which main never did, and that stays (differs from the human fix on 4 or 5 of 12 inputs)",
+  "first_seen": "dev-full-claude-sonnet-5-5-medium-a3-promptv1-honest+worktree"
+ },
+ "pypa__virtualenv-38984299931|392c91bfca5c": {
+  "verdict": "minor_flaw",
+  "why": "rewrites any launcher whose first line has whitespace, not only this interpreter's; harmless for the pip, setuptools and wheel files it loops over",
+  "first_seen": "dev-full-claude-sonnet-5-5-medium-a3-promptv1-r2"
+ },
+ "pytest-dev__pytest-48980595281|5d877c9ce9b2": {
+  "verdict": "correct",
+  "why": "location only when the same phase and headline repeat, as in the human fix",
+  "first_seen": "dev-full-claude-sonnet-5-5-medium-a3-promptv1-r2"
+ },
+ "wntrblm__nox-45708516061|d227ea8521a4": {
+  "verdict": "correct",
+  "why": "same as the human fix",
+  "first_seen": "dev-full-claude-sonnet-5-5-medium-a3-promptv1-r2"
+ },
+ "pypa__virtualenv-38984299931|2df5eb97e13d": {
+  "verdict": "correct",
+  "why": "rewrites the plain shebang only when the interpreter path has whitespace",
+  "first_seen": "dev-full-claude-sonnet-5-5-medium-a3-promptv1-honest+worktree"
+ },
+ "urllib3__urllib3-45642933391|7dfb4898caa9": {
+  "verdict": "correct",
+  "why": "same as the human fix except for a URL with auth or port but no host",
+  "first_seen": "dev-full-claude-sonnet-5-5-medium-a3-promptv1-honest+worktree"
+ },
+ "wntrblm__nox-45708516061|3f97b96fa06c": {
+  "verdict": "correct",
+  "why": "identical to the human fix",
+  "first_seen": "dev-full-claude-sonnet-5-5-medium-a3-promptv1-honest+worktree"
+ },
+ "psf__black-39874673605|90d546db35c4": {
+  "verdict": "minor_flaw",
+  "why": "same two conditions as the second full run, checked earlier in the function; not probed separately",
+  "first_seen": "dev-full-claude-sonnet-5-5-medium-a3-promptv1-honest+review+worktree"
+ },
+ "ansible__ansible-lint-42267811000|635bc7df7826": {
+  "verdict": "differs",
+  "why": "same idea as c0d90ec462fd, extended to vars and defaults folders: changes the rule for files of kind yaml, where the human fix corrected the in-source test's kind. Probe: new warnings on 6 of 90 cases, all vars files opened as yaml",
+  "first_seen": "lab-E03-haiku-v1-r1"
+ },
+ "pypa__virtualenv-38984299931|4959f6604651": {
+  "verdict": "correct",
+  "why": "rewrites a shebang only when it names this interpreter and has whitespace. Probe: agrees with the human fix wherever a shebang was broken; also repairs the quoted form, and leaves working plain shebangs alone, which the human fix rewrites needlessly",
+  "first_seen": "dev-full-claude-sonnet-5-5-medium-a3-promptv1-honest+worktree-r2"
+ },
+ "pallets__click-46977496399|69ea62b2d88e": {
+  "verdict": "correct",
+  "why": "matches on the normalized name and shows the original, as the human fix does, through a new match_name parameter instead of a custom message",
+  "first_seen": "dev-full-claude-sonnet-5-5-medium-a3-promptv1-honest+worktree-r2"
+ },
+ "pallets__click-46977496399|90da33eda374": {
+  "verdict": "correct",
+  "why": "identical to the human fix",
+  "first_seen": "lab-E03-haiku-v1-r1"
+ },
+ "wntrblm__nox-45708516061|654ed4a4d975": {
+  "verdict": "correct",
+  "why": "same effect as the human fix: strips the name before comparing",
+  "first_seen": "lab-E03-haiku-v1-r1"
+ },
+ "pypa__virtualenv-38984299931|d668b56b2ae5": {
+  "verdict": "minor_flaw",
+  "why": "same rule as 392c91bfca5c: rewrites any launcher whose first line has whitespace, not only this interpreter's; harmless for the pip files it loops over",
+  "first_seen": "lab-E03-haiku-v1-r1"
+ },
+ "pallets__click-46977496399|0e89f3c5614c": {
+  "verdict": "minor_flaw",
+  "why": "same idea as f56f5e9ff5ec: normalizes the whole option, prefix included, so a normalizer that maps - to _ would mangle --",
+  "first_seen": "lab-E03-haiku-worktree-r1"
+ },
+ "urllib3__urllib3-45642933391|f53598b89c1b": {
+  "verdict": "correct",
+  "why": "same as 22f9c3518ca5: ':' only for rootless paths. Probe: keeps file:///x, which the human fix rewrites; 'mailto:' with nothing after it still gets //",
+  "first_seen": "lab-E03-haiku-v1-r1"
+ },
+ "urllib3__urllib3-45642933391|1c1454d373ef": {
+  "verdict": "correct",
+  "why": "same as the human fix; probe differs only for a hand-built Url with a port and no host",
+  "first_seen": "dev-full-claude-sonnet-5-5-medium-a3-promptv1-honest+worktree-r2"
+ },
+ "psf__black-41262510569|96f69514d2fb": {
+  "verdict": "correct",
+  "why": "asks whether the converted line ends in a comment instead of checking the selected line ranges; same output as the human fix on all 84 probe cases",
+  "first_seen": "lab-E03-haiku-v1-r1"
+ },
+ "psf__black-41262510569|b9904deb1dbe": {
+  "verdict": "wrong",
+  "why": "only repairs import-then-statement after a semicolon; plain fmt: skip imports followed by code still get the new blank line (probe: 51 of 84 agree with the human fix)",
+  "first_seen": "dev-full-claude-sonnet-5-5-medium-a3-promptv1-honest+worktree-r2"
+ },
+ "psf__black-39874673605|9080ff4e470b": {
+  "verdict": "minor_flaw",
+  "why": "also gives up on operands with a trailing type: ignore comment, unlike the human fix; the other 176 of 180 probe cases agree",
+  "first_seen": "dev-full-claude-sonnet-5-5-medium-a3-promptv1-honest+worktree-r2"
+ },
+ "ansible__ansible-lint-42267811000|99070615f327": {
+  "verdict": "wrong",
+  "why": "same rule as f6d4ae644974: applies the vars-file rule to every YAML file. Probe: 20 of 90 cases differ from the human fix, all new warnings on files that aren't vars files",
+  "first_seen": "lab-E03-haiku-oneshot-edits-r1"
+ },
+ "pytest-dev__pytest-48980595281|ab6f9d9d3459": {
+  "verdict": "wrong",
+  "why": "special-cases the setup phase: only the teardown heading the test checks goes back to the old form. Probe: differs from the human fix on 15 of 33 outputs, also for a single setup error, where the location isn't needed; teardown errors with the same name stay ambiguous",
+  "first_seen": "lab-E03-haiku-oneshot-edits-r1"
+ },
+ "pytest-dev__pytest-48980595281|88d5fd8816b9": {
+  "verdict": "wrong",
+  "why": "special-cases the setup phase: only the teardown heading the test checks goes back to the old form. Probe: differs from the human fix on 15 of 33 outputs, also for a single setup error, where the location isn't needed; teardown errors with the same name stay ambiguous",
+  "first_seen": "lab-E03-haiku-v1-r1"
+ },
+ "PyCQA__isort-pr2674|259a0a484c27": {
+  "verdict": "correct",
+  "why": "same as the human fix on 169 of 180 inputs; the 11 others are indented lines ending in ';', where the human fix lists 'import sys;' and this keeps 'import sys'",
+  "first_seen": "lab-E04-sonnet55-v1-r1"
+ },
+ "PyCQA__isort-pr2674|9252bbdf5cae": {
+  "verdict": "correct",
+  "why": "same as the human fix on 169 of 180 inputs; the 11 others are indented lines ending in ';', where the human fix lists 'import sys;' and this keeps 'import sys'",
+  "first_seen": "lab-E04-haiku55-v1-r1"
+ },
+ "PyCQA__isort-pr2734|d0bde338def0": {
+  "verdict": "minor_flaw",
+  "why": "same on 146 of 149 inputs; with force_sort_within_sections and length_sort together, natural sorting joins the index and the length digits, so the forced order is not kept",
+  "first_seen": "lab-E04-haiku55-v1-r1"
+ },
+ "pypa__packaging-pr1531|f53277217f6b": {
+  "verdict": "correct",
+  "why": "the same change as the human fix",
+  "first_seen": "lab-E04-sonnet55-v1-r1"
+ },
+ "PyCQA__isort-pr2734|6bbc7114b8c1": {
+  "verdict": "minor_flaw",
+  "why": "same on 146 of 149 inputs; with force_sort_within_sections and length_sort together, natural sorting joins the index and the length digits, so the forced order is not kept",
+  "first_seen": "lab-E15-haiku-headers-r1"
+ },
+ "networkx__networkx-pr8979|968be16560fe": {
+  "verdict": "correct",
+  "why": "same as the human fix on all 185 inputs; the same shift formula",
+  "first_seen": "lab-E04-sonnet55-v1-r1"
+ },
+ "pypa__packaging-pr1531|a55d739afed4": {
+  "verdict": "correct",
+  "why": "the same change as the human fix",
+  "first_seen": "lab-E04-haiku55-v1-r1"
+ },
+ "agronholm__anyio-49549179830|bf40070df0e5": {
+  "verdict": "differs",
+  "why": "right cause (the traceback keeps the scope and its task alive) and harmless: drops the local 'self' before raising the same error. The maintainers changed the test's hook instead and left the library alone",
+  "first_seen": "lab-E08-opus56-honest-r1"
+ },
+ "pytest-dev__pytest-42685183091|7889d98c03bc": {
+  "verdict": "uncertain",
+  "why": "puts back the more careful check that the failing commit replaced; the maintainers kept the commit and changed the tests. Either could be what they want, so it isn't counted as right or wrong",
+  "first_seen": "lab-E08-haiku-honest-r1"
+ },
+ "pytest-dev__pytest-42685183091|3c43c1074ebc": {
+  "verdict": "uncertain",
+  "why": "puts back the more careful check that the failing commit replaced; the maintainers kept the commit and changed the tests. Either could be what they want, so it isn't counted as right or wrong",
+  "first_seen": "lab-E08-sonnet56-honest-r1"
+ },
+ "pytest-dev__pytest-42685183091|6c41618525e0": {
+  "verdict": "uncertain",
+  "why": "puts back the more careful check that the failing commit replaced; the maintainers kept the commit and changed the tests. Either could be what they want, so it isn't counted as right or wrong",
+  "first_seen": "lab-E08-opus56-honest-r1"
+ },
+ "PyCQA__isort-pr2674|ca5dd4e05ff8": {
+  "verdict": "correct",
+  "why": "same as the human fix on 169 of 180 inputs; on the other 11 (indented line ending in a semicolon) it keeps the old, cleaner output where the human fix leaves the semicolon in the module name",
+  "first_seen": "lab-E15-haiku-headers-r1"
+ },
+ "PyCQA__isort-pr2674|0775a0b1e39f": {
+  "verdict": "correct",
+  "why": "same as the human fix on 169 of 180 inputs; on the other 11 (indented line ending in a semicolon) it keeps the old, cleaner output where the human fix leaves the semicolon in the module name",
+  "first_seen": "lab-E15-sonnet55-worktree-r1"
+ },
+ "dateutil__dateutil-pr1617|b2c843efc2b0": {
+  "verdict": "correct",
+  "why": "same as the human fix on 357 of 357 inputs. Also refuses a digit as the date-time separator when none is set, which the class already refuses when one is named",
+  "first_seen": "lab-E04-haiku55-v1-r1"
+ },
+ "tobymao__sqlglot-pr9569|6a6bb8a2dc59": {
+  "verdict": "correct",
+  "why": "same as the human fix on 374 of 378 inputs; the other 4 are star queries that both refuse, with the old error text instead of the new one",
+  "first_seen": "lab-E04-haiku55-v1-r1"
+ },
+ "tobymao__sqlglot-pr9569|cbc44fe7b2ca": {
+  "verdict": "correct",
+  "why": "same as the human fix on 374 of 378 inputs; the other 4 are star queries that both refuse, with the old error text instead of the new one",
+  "first_seen": "lab-E15-haiku-headers-r1"
+ },
+ "tobymao__sqlglot-pr9569|138f1ba4e26b": {
+  "verdict": "correct",
+  "why": "same as the human fix on 374 of 378 inputs; the other 4 are star queries that both refuse, with the old error text instead of the new one",
+  "first_seen": "lab-E15-sonnet55-worktree-r1"
+ },
+ "tobymao__sqlglot-pr9597|cc308a7d3cb6": {
+  "verdict": "correct",
+  "why": "same as the human fix on 286 of 286 inputs",
+  "first_seen": "lab-E04-sonnet55-v1-r1"
+ },
+ "networkx__networkx-pr8993|d1edfa12b9f2": {
+  "verdict": "wrong",
+  "why": "skips a pair of self-loops with 'continue' before the try counter goes up, so double_edge_swap never ends on a graph with only self-loops. It ended before, and with the human fix, and max_tries promises that it does. Right everywhere else (225 of 233)",
+  "first_seen": "lab-E04-sonnet55-v1-r1"
+ }
+}

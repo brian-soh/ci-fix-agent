@@ -1,0 +1,89 @@
+{
+ "task_id": "fixture-pricing",
+ "config": "full",
+ "model": "claude-sonnet-5-5",
+ "prompt_version": "v1",
+ "started_at": "2026-12-19T06:01:40.060369+00:00",
+ "wall_seconds": 7.03,
+ "status": "fixed",
+ "fixed": true,
+ "diagnosis": {
+  "failing_step": "python -m pytest -q",
+  "failing_tests": [
+   "tests/test_discounts.py::test_bulk_threshold_is_inclusive"
+  ],
+  "cause_category": "logic_bug",
+  "suspected_files": [
+   "pricing/discounts.py"
+  ],
+  "explanation": "_is_bulk uses a strict > comparison, but the threshold is documented as inclusive (\"this many or more\"). A quantity of exactly 10 gets no discount."
+ },
+ "attempts": [
+  {
+   "attempt": 1,
+   "diff": "--- a/pricing/discounts.py\n+++ b/pricing/discounts.py\n@@ -12,5 +12,5 @@\n \n \n def _is_bulk(quantity: int) -> bool:\n-    return quantity > BULK_THRESHOLD\n+    return quantity >= BULK_THRESHOLD\n \n \n",
+   "summary": "Make bulk threshold inclusive (>=).",
+   "guard_violations": [],
+   "apply_error": null,
+   "targeted": {
+    "args": [
+     "python",
+     "-m",
+     "pytest",
+     "-q",
+     "tests/test_discounts.py::test_bulk_threshold_is_inclusive"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "duration_s": 0.66,
+    "outcomes": {
+     "tests/test_discounts.py::test_bulk_threshold_is_inclusive": "passed"
+    },
+    "collection_errors": {},
+    "output": ".                                                                        [100%]\n1 passed in 0.01s\n",
+    "infra_error": null
+   },
+   "full": {
+    "args": [
+     "python",
+     "-m",
+     "pytest",
+     "-q"
+    ],
+    "exit_code": 0,
+    "timed_out": false,
+    "duration_s": 0.64,
+    "outcomes": {
+     "tests/test_discounts.py::test_apply_discount_rounds_to_cents": "passed",
+     "tests/test_discounts.py::test_apply_discount_rejects_bad_rate": "passed",
+     "tests/test_discounts.py::test_small_order_has_no_discount": "passed",
+     "tests/test_discounts.py::test_bulk_threshold_is_inclusive": "passed",
+     "tests/test_discounts.py::test_large_order_gets_bulk_rate": "passed"
+    },
+    "collection_errors": {},
+    "output": ".....                                                                    [100%]\n5 passed in 0.01s\n",
+    "infra_error": null
+   },
+   "new_failures": [],
+   "still_failing": [],
+   "passed": true,
+   "reason": "green: exit 0: 5 passed in 0.6s"
+  }
+ ],
+ "usage": {
+  "calls": 2,
+  "input_tokens": 6,
+  "output_tokens": 553,
+  "cache_creation_input_tokens": 0,
+  "cache_read_input_tokens": 6379,
+  "cost_usd": 0.0061799,
+  "served_models": [
+   "claude-sonnet-5-5"
+  ],
+  "fallback_used": false
+ },
+ "tool_calls": 3,
+ "diagnosis_file_hit": true,
+ "cause_match": true,
+ "error": null
+}

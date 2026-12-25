@@ -1,0 +1,8 @@
+holoviz/panel @ 81d316af919b4fce5525e3f51d1d6aa9f92997e8
+exit 4: no tests ran in 4.0s
+
+
+ImportError while loading conftest '/src/panel/tests/conftest.py'.
+panel/tests/conftest.py:25: in <module>
+    import pandas as pd
+E   ModuleNotFoundError: No module named 'pandas'

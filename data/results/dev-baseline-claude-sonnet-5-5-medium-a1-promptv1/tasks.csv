@@ -1,0 +1,6 @@
+task_id,config,status,fixed,attempts,seconds,cost_usd,tokens,diagnosis_file_hit,cause_match,fallback_used
+marimo-team__marimo-37041027272,baseline,not_fixed,False,1,109.55,0.11545,41495,False,True,False
+marimo-team__marimo-37046612966,baseline,not_fixed,False,1,5.59,0.11198,43645,True,True,False
+marimo-team__marimo-37051110586,baseline,not_fixed,False,1,96.17,0.10619,40207,True,True,False
+scrapy__scrapy-35613664619,baseline,not_fixed,False,1,7.92,0.07167,27395,True,True,False
+scrapy__scrapy-36352165834,baseline,not_fixed,False,1,9.58,0.11857,44035,True,True,False

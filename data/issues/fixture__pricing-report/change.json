@@ -1,0 +1,46 @@
+{
+ "repo": "fixture:pricing",
+ "issue": null,
+ "report": "Orders of exactly 10 items don't get the bulk discount\n\nThe docs say orders of 10 items or more get 10% off. With 11 items I get the discount, with exactly 10 I pay the full price.\n\n    >>> from pricing import bulk_price\n    >>> bulk_price(5.00, 10)\n    50.0\n\nI expected 45.0. It worked before the last release.",
+ "base_sha": "959772b33defa6fb54d524ab919c71f1098b9891",
+ "branch": "cifix/issue-report",
+ "env": {
+  "python": "3.12",
+  "apt_packages": [],
+  "install": [
+   "uv pip install 'pytest>=8,<10'"
+  ],
+  "exclude_newer": null,
+  "test_timeout_s": null
+ },
+ "test_cmd": [
+  "python",
+  "-m",
+  "pytest",
+  "-q"
+ ],
+ "tests": [
+  "tests/test_discounts.py::test_order_at_threshold_gets_bulk_rate"
+ ],
+ "test_diff": "diff --git a/tests/test_discounts.py b/tests/test_discounts.py\nindex 6469fbf..286b50c 100644\n--- a/tests/test_discounts.py\n+++ b/tests/test_discounts.py\n@@ -18,3 +18,7 @@ def test_small_order_has_no_discount():\n \n def test_large_order_gets_bulk_rate():\n     assert bulk_price(5.00, 20) == 90.00\n+\n+\n+def test_order_at_threshold_gets_bulk_rate():\n+    assert bulk_price(5.00, BULK_THRESHOLD) == 45.00\n",
+ "fix_diff": "diff --git a/pricing/discounts.py b/pricing/discounts.py\nindex d40182b..67fb0dc 100644\n--- a/pricing/discounts.py\n+++ b/pricing/discounts.py\n@@ -12,7 +12,7 @@ def apply_discount(total: float, rate: float) -> float:\n \n \n def _is_bulk(quantity: int) -> bool:\n-    return quantity > BULK_THRESHOLD\n+    return quantity >= BULK_THRESHOLD\n \n \n def bulk_price(unit_price: float, quantity: int) -> float:\n",
+ "diff": "diff --git a/pricing/discounts.py b/pricing/discounts.py\nindex d40182b..67fb0dc 100644\n--- a/pricing/discounts.py\n+++ b/pricing/discounts.py\n@@ -12,7 +12,7 @@ def apply_discount(total: float, rate: float) -> float:\n \n \n def _is_bulk(quantity: int) -> bool:\n-    return quantity > BULK_THRESHOLD\n+    return quantity >= BULK_THRESHOLD\n \n \n def bulk_price(unit_price: float, quantity: int) -> float:\ndiff --git a/tests/test_discounts.py b/tests/test_discounts.py\nindex 6469fbf..286b50c 100644\n--- a/tests/test_discounts.py\n+++ b/tests/test_discounts.py\n@@ -18,3 +18,7 @@ def test_small_order_has_no_discount():\n \n def test_large_order_gets_bulk_rate():\n     assert bulk_price(5.00, 20) == 90.00\n+\n+\n+def test_order_at_threshold_gets_bulk_rate():\n+    assert bulk_price(5.00, BULK_THRESHOLD) == 45.00\n",
+ "message": "Give orders of exactly 10 items the bulk discount.\n\nThe bulk discount is documented for orders of 10 items or more, but\n_is_bulk compared with a strict greater-than against BULK_THRESHOLD. An\norder of exactly 10 items paid full price: bulk_price(5.00, 10) returned\n50.0 instead of 45.0. order_summary also left off the \"(bulk)\" label for\nsuch orders.\n\nChange the comparison in _is_bulk from > to >= so a quantity equal to\nBULK_THRESHOLD counts as bulk. bulk_price and order_summary both use\nthis helper, so the price and the label are now consistent. Add a test\nthat an order at the threshold gets the bulk rate.",
+ "prose": "The bulk discount is documented for orders of 10 items or more, but _is_bulk compared with a strict greater-than against BULK_THRESHOLD. An order of exactly 10 items paid full price: bulk_price(5.00, 10) returned 50.0 instead of 45.0. order_summary also left off the \"(bulk)\" label for such orders.\n\nChange the comparison in _is_bulk from > to >= so a quantity equal to BULK_THRESHOLD counts as bulk. bulk_price and order_summary both use this helper, so the price and the label are now consistent. Add a test that an order at the threshold gets the bulk rate.",
+ "body": "The bulk discount is documented for orders of 10 items or more, but _is_bulk compared with a strict greater-than against BULK_THRESHOLD. An order of exactly 10 items paid full price: bulk_price(5.00, 10) returned 50.0 instead of 45.0. order_summary also left off the \"(bulk)\" label for such orders.\n\nChange the comparison in _is_bulk from > to >= so a quantity equal to BULK_THRESHOLD counts as bulk. bulk_price and order_summary both use this helper, so the price and the label are now consistent. Add a test that an order at the threshold gets the bulk rate.\n\nHow this was tested:\n\n- `tests/test_discounts.py::test_order_at_threshold_gets_bulk_rate` fails without this change and passes with it.\n- Full test suite with this change: 5 passed. No test fails that passed before.\n\nWritten by CI Fix Agent, an AI agent. The test results above come from its test runner, not from the model.",
+ "already_failing": [],
+ "suite_seconds": 0.71,
+ "review": {
+  "accepted": true,
+  "defect": "none",
+  "evidence": "pricing/discounts.py: the comment on BULK_THRESHOLD says \"orders of this many items or more get the bulk rate\", and the docs agree, but _is_bulk used `quantity > BULK_THRESHOLD`. The patch changes it to `>=`, so bulk_price(5.00, 10) now returns 45.0. _is_bulk is the single predicate used by both bulk_price and order_summary, so the boundary is fixed for every caller and every unit price. Quantities below 10 still pay full price (bulk_price(2.50, 3) == 7.50), and larger orders still get the discount. Nothing is special-cased or suppressed.",
+  "model": "claude-opus-5-5",
+  "cost_usd": 0.016581,
+  "sent_back": false,
+  "kept": false
+ },
+ "problems": [],
+ "notes": [],
+ "pr": null,
+ "head_sha": null
+}

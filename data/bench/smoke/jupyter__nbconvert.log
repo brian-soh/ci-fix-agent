@@ -1,0 +1,80 @@
+jupyter/nbconvert @ 6153a9b20c02dc992f3fcc048ea4c974580b1cb0
+exit 0: 326 passed, 58 skipped in 114.0s
+
+
+[32m.[0m[32m.[0m[33ms[0m[33ms[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[33ms[0m[32m.[0m[32m.[0m[33ms[0m[33ms[0m[32m.[0m[32m.[0m[33ms[0m[33ms[0m[33ms[0m[32m.[0m[33ms[0m[33ms[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m [ 18%]
+[0m[32m.[0m[33ms[0m[32m.[0m[33ms[0m[32m.[0m[33ms[0m[33ms[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[33ms[0m[33ms[0m[32m.[0m[33ms[0m[33ms[0m[32m.[0m[32m.[0m[33ms[0m[33ms[0m[32m.[0m[32m.[0m[32m.[0m[33ms[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m [ 37%]
+[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[33ms[0m[33ms[0m[33ms[0m[33ms[0m[33ms[0m[33ms[0m[33ms[0m[33ms[0m[33ms[0m[33ms[0m[33ms[0m[33ms[0m[33ms[0m[32m.[0m[32m.[0m[33ms[0m[32m.[0m[32m.[0m[33ms[0m[33ms[0m[33ms[0m[32m.[0m[32m.[0m[32m.[0m[33ms[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m [ 56%]
+[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[33ms[0m[33ms[0m[33ms[0m[32m.[0m[32m.[0m[33ms[0m[32m.[0m[33ms[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m [ 75%]
+[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[33ms[0m[33ms[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[33ms[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[33ms[0m[33ms[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[33ms[0m[33ms[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[33ms[0m[33ms[0m[32m.[0m[32m.[0m[32m.[0m[33ms[0m[33ms[0m[32m [ 93%]
+[0m[32m.[0m[32m.[0m[33ms[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[33ms[0m[33ms[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m                                                 [100%][0m
+============================= slowest 10 durations =============================
+9.61s call     tests/test_nbconvertapp.py::TestNbConvertApp::test_allow_errors
+9.52s call     tests/test_nbconvertapp.py::TestNbConvertApp::test_output_base
+5.10s call     tests/test_nbconvertapp.py::TestNbConvertApp::test_execute_multiple_notebooks
+3.79s call     tests/test_nbconvertapp.py::TestNbConvertApp::test_no_prompt
+3.65s call     tests/test_nbconvertapp.py::TestNbConvertApp::test_no_input
+3.53s call     tests/test_nbconvertapp.py::TestNbConvertApp::test_execute_widgets_from_nbconvert
+3.26s call     tests/test_nbconvertapp.py::TestNbConvertApp::test_output_ext
+3.24s call     tests/test_nbconvertapp.py::TestNbConvertApp::test_errors_print_traceback
+3.18s call     tests/test_nbconvertapp.py::TestNbConvertApp::test_fenced_code_blocks_markdown
+2.21s call     tests/test_nbconvertapp.py::TestNbConvertApp::test_widgets_from_nbconvert
+[36m[1m=========================== short test summary info ============================[0m
+[33mSKIPPED[0m [1] tests/exporters/test_asciidoc.py:42: This test runs only if command 'pandoc' is installed
+[33mSKIPPED[0m [1] tests/exporters/test_asciidoc.py:57: This test runs only if command 'pandoc' is installed
+[33mSKIPPED[0m [1] tests/exporters/test_latex.py:43: This test runs only if command 'pandoc' is installed
+[33mSKIPPED[0m [1] tests/exporters/test_latex.py:35: This test runs only if command 'pandoc' is installed
+[33mSKIPPED[0m [1] tests/exporters/test_latex.py:60: This test runs only if command 'pandoc' is installed
+[33mSKIPPED[0m [1] tests/exporters/test_latex.py:164: This test runs only if command 'pandoc' is installed
+[33mSKIPPED[0m [1] tests/exporters/test_latex.py:111: This test runs only if command 'pandoc' is installed
+[33mSKIPPED[0m [1] tests/exporters/test_latex.py:129: This test runs only if command 'pandoc' is installed
+[33mSKIPPED[0m [1] tests/exporters/test_latex.py:181: This test runs only if command 'pandoc' is installed
+[33mSKIPPED[0m [1] tests/exporters/test_latex.py:76: This test runs only if command 'pandoc' is installed
+[33mSKIPPED[0m [1] tests/exporters/test_pdf.py:49: This test runs only if command 'xelatex' is installed
+[33mSKIPPED[0m [1] tests/exporters/test_pdf.py:34: This test runs only if command 'xelatex' is installed
+[33mSKIPPED[0m [1] tests/exporters/test_pdf.py:84: This test runs only if command 'xelatex' is installed
+[33mSKIPPED[0m [1] tests/exporters/test_pdf.py:105: This test runs only if command 'xelatex' is installed
+[33mSKIPPED[0m [1] tests/exporters/test_qtpdf.py:24: PyQtWebEngine not installed
+[33mSKIPPED[0m [2] tests/exporters/base.py:28: PyQtWebEngine not installed
+[33mSKIPPED[0m [1] tests/exporters/test_qtpng.py:22: PyQtWebEngine not installed
+[33mSKIPPED[0m [1] tests/exporters/test_rst.py:39: This test runs only if command 'pandoc' is installed
+[33mSKIPPED[0m [1] tests/exporters/test_rst.py:31: This test runs only if command 'pandoc' is installed
+[33mSKIPPED[0m [1] tests/exporters/test_rst.py:57: This test runs only if command 'pandoc' is installed
+[33mSKIPPED[0m [1] tests/exporters/test_webhtml.py:62: Playwright not installed
+[33mSKIPPED[0m [1] tests/exporters/test_webhtml.py:214: Playwright not installed
+[33mSKIPPED[0m [1] tests/exporters/test_webhtml.py:225: Playwright not installed
+[33mSKIPPED[0m [1] tests/exporters/test_webhtml.py:85: Playwright not installed
+[33mSKIPPED[0m [1] tests/exporters/test_webhtml.py:150: Playwright not installed
+[33mSKIPPED[0m [1] tests/exporters/test_webhtml.py:107: Playwright not installed
+[33mSKIPPED[0m [1] tests/exporters/test_webhtml.py:122: Playwright not installed
+[33mSKIPPED[0m [1] tests/exporters/test_webhtml.py:167: Playwright not installed
+[33mSKIPPED[0m [1] tests/exporters/test_webhtml.py:73: Playwright not installed
+[33mSKIPPED[0m [1] tests/exporters/test_webhtml.py:134: Playwright not installed
+[33mSKIPPED[0m [1] tests/exporters/test_webhtml.py:201: Playwright not installed
+[33mSKIPPED[0m [1] tests/exporters/test_webhtml.py:177: Playwright not installed
+[33mSKIPPED[0m [1] tests/exporters/test_webhtml.py:189: Playwright not installed
+[33mSKIPPED[0m [1] tests/exporters/test_webhtml.py:234: Playwright not installed
+[33mSKIPPED[0m [1] tests/exporters/test_webpdf.py:27: NbConvertApp sets this policy only on Windows
+[33mSKIPPED[0m [1] tests/exporters/test_webpdf.py:64: Playwright not installed
+[33mSKIPPED[0m [1] tests/exporters/test_webpdf.py:75: Playwright not installed
+[33mSKIPPED[0m [1] tests/exporters/test_webpdf.py:99: Playwright not installed
+[33mSKIPPED[0m [1] tests/filters/test_markdown.py:48: This test runs only if command 'pandoc' is installed
+[33mSKIPPED[0m [1] tests/filters/test_markdown.py:58: This test runs only if command 'pandoc' is installed
+[33mSKIPPED[0m [1] tests/filters/test_markdown.py:227: This test runs only if command 'pandoc' is installed
+[33mSKIPPED[0m [1] tests/filters/test_markdown.py:75: This test runs only if command 'pandoc' is installed
+[33mSKIPPED[0m [1] tests/filters/test_pandoc.py:16: This test runs only if command 'pandoc' is installed
+[33mSKIPPED[0m [1] tests/preprocessors/test_svg2pdf.py:75: This test runs only if command 'inkscape' is installed
+[33mSKIPPED[0m [1] tests/preprocessors/test_svg2pdf.py:66: This test runs only if command 'inkscape' is installed
+[33mSKIPPED[0m [1] tests/test_nbconvertapp.py:491: This test runs only if command 'pandoc' is installed
+[33mSKIPPED[0m [1] tests/test_nbconvertapp.py:277: This test runs only if command 'xelatex' is installed
+[33mSKIPPED[0m [1] tests/test_nbconvertapp.py:137: This test runs only if command 'pandoc' is installed
+[33mSKIPPED[0m [1] tests/test_nbconvertapp.py:482: This test runs only if command 'pandoc' is installed
+[33mSKIPPED[0m [1] tests/test_nbconvertapp.py:501: This test runs only if command 'pandoc' is installed
+[33mSKIPPED[0m [1] tests/test_nbconvertapp.py:163: This test runs only if command 'pandoc' is installed
+[33mSKIPPED[0m [1] tests/test_nbconvertapp.py:201: This test runs only if command 'pandoc' is installed
+[33mSKIPPED[0m [1] tests/test_nbconvertapp.py:186: This test runs only if command 'pandoc' is installed
+[33mSKIPPED[0m [1] tests/test_nbconvertapp.py:210: This test runs only if command 'pandoc' is installed
+[33mSKIPPED[0m [1] tests/test_nbconvertapp.py:516: This test runs only if command 'pandoc' is installed
+[33mSKIPPED[0m [1] tests/utils/test_pandoc.py:56: This test runs only if command 'pandoc' is installed
+[33mSKIPPED[0m [1] tests/utils/test_pandoc.py:35: This test runs only if command 'pandoc' is installed
+[32m[32m[1m326 passed[0m, [33m58 skipped[0m[32m in 113.07s (0:01:53)[0m[0m

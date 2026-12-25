@@ -1,0 +1,7 @@
+.......                                                                  [100%]
+============================= slowest 3 durations =============================
+0.68s setup    tests/test_mcp_and_live.py::test_empty_allowlist_refuses_before_any_request
+0.63s setup    tests/test_mcp_and_live.py::test_opens_a_new_branch_and_pr_and_never_force_pushes
+0.59s setup    tests/test_mcp_and_live.py::test_refusals
+7 passed in 3.79s
+exit 0

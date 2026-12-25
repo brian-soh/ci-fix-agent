@@ -1,0 +1,57 @@
+{
+ "task_id": "scrapy__scrapy-35613664619",
+ "config": "baseline",
+ "model": "claude-sonnet-5-5",
+ "prompt_version": "v1",
+ "features": [],
+ "started_at": "2026-12-24T20:48:47.390289+00:00",
+ "wall_seconds": 7.92,
+ "status": "not_fixed",
+ "fixed": false,
+ "diagnosis": {
+  "failing_step": "uvx --with tox-uv tox",
+  "failing_tests": [
+   "tests/test_settings/__init__.py::test_default_settings_all"
+  ],
+  "cause_category": "logic_bug",
+  "suspected_files": [
+   "scrapy/settings/default_settings.py"
+  ],
+  "explanation": "The commit added MEDIA_CACHE_SIZE to default_settings.py but did not add it to the module's __all__ list. test_default_settings_all requires __all__ to equal the sorted list of uppercase names, so MEDIA_CACHE_SIZE must be inserted in __all__ between the preceding name and MEMDEBUG_ENABLED. The patch assumes __all__ lists MAIL_TLS right before MEMDEBUG_ENABLED, as the test failure index suggests."
+ },
+ "declined": null,
+ "attempts": [
+  {
+   "attempt": 1,
+   "diff": "--- a/scrapy/settings/default_settings.py\n+++ b/scrapy/settings/default_settings.py\n@@ -1,5 +1,6 @@\n-    \"MAIL_TLS\",\n-    \"MEMDEBUG_ENABLED\",\n+    \"MAIL_TLS\",\n+    \"MEDIA_CACHE_SIZE\",\n+    \"MEMDEBUG_ENABLED\",\n",
+   "summary": "",
+   "guard_violations": [],
+   "apply_error": "error: patch failed: scrapy/settings/default_settings.py:1\nerror: scrapy/settings/default_settings.py: patch does not apply",
+   "build_error": null,
+   "targeted": null,
+   "full": null,
+   "new_failures": [],
+   "passed_on_rerun": [],
+   "still_failing": [],
+   "passed": false,
+   "reason": "git apply failed: error: patch failed: scrapy/settings/default_settings.py:1\nerror: scrapy/settings/default_settings.py: patch does not apply",
+   "review": null
+  }
+ ],
+ "usage": {
+  "calls": 1,
+  "input_tokens": 4,
+  "output_tokens": 425,
+  "cache_creation_input_tokens": 26966,
+  "cache_read_input_tokens": 0,
+  "cost_usd": 0.071673,
+  "served_models": [
+   "claude-sonnet-5-5"
+  ],
+  "fallback_used": false
+ },
+ "tool_calls": 0,
+ "diagnosis_file_hit": true,
+ "cause_match": true,
+ "error": null
+}

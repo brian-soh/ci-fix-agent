@@ -1,0 +1,108 @@
+pytest-dev/pytest @ 6fe3bfc970f9d446713b4c33f6559d6a60253c0e
+sandbox error: image build failed for pytest-dev/pytest:
+ [internal] load build context
+#6 transferring context: 7.69MB 0.5s done
+#6 DONE 0.5s
+
+#7 [2/8] RUN pip install --no-cache-dir uv
+#7 CACHED
+
+#8 [3/8] RUN mkdir -p /cifix /src
+#8 CACHED
+
+#9 [4/8] COPY cifix_install.py /opt/cifix_install.py
+#9 CACHED
+
+#10 [5/8] COPY src/ /src/
+#10 DONE 0.1s
+
+#11 [6/8] WORKDIR /src
+#11 DONE 0.0s
+
+#12 [7/8] RUN find . -type f -o -type l | sed 's|^\./||' | sort > /opt/cifix-src-files.txt
+#12 DONE 0.4s
+
+#13 [8/8] RUN python /opt/cifix_install.py
+#13 0.667 + uv pip install -e . --group dev
+#13 0.687 warning: The `UV_SYSTEM_PYTHON` environment variable is deprecated and will be removed in a future release. Use `UV_PIP_SYSTEM_PYTHON` instead.
+#13 0.822 Using Python 3.12.16 environment at: /usr/local
+#13 3.410 error: No solution found when resolving dependencies
+#13 3.410   cause: Because pytest-xdist==3.5.0 depends on pytest>=6.2.0 and pytest-xdist==3.6.0 was yanked (reason: fatal regression when combined with pytest-cov), we can conclude that pytest-xdist>=3.5.0,<=3.6.0 depends on pytest>=6.2.0.
+#13 3.410          And because pytest-xdist>=3.6.1 depends on pytest>=7.0.0 and pytest[dev]==0.0.0 depends on pytest-xdist>=3.5, we can conclude that pytest[dev]==0.0.0 depends on pytest>=6.2.0.
+#13 3.410          And because only pytest[dev]==0.0.0 is available and you require pytest[dev], we can conclude that your requirements are unsatisfiable.
+#13 3.414 cifix_install: install failed
+#13 ERROR: process "/bin/sh -c python /opt/cifix_install.py" did not complete successfully: exit code: 1
+------
+ > [8/8] RUN python /opt/cifix_install.py:
+0.667 + uv pip install -e . --group dev
+0.687 warning: The `UV_SYSTEM_PYTHON` environment variable is deprecated and will be removed in a future release. Use `UV_PIP_SYSTEM_PYTHON` instead.
+0.822 Using Python 3.12.16 environment at: /usr/local
+3.410 error: No solution found when resolving dependencies
+3.410   cause: Because pytest-xdist==3.5.0 depends on pytest>=6.2.0 and pytest-xdist==3.6.0 was yanked (reason: fatal regression when combined with pytest-cov), we can conclude that pytest-xdist>=3.5.0,<=3.6.0 depends on pytest>=6.2.0.
+3.410          And because pytest-xdist>=3.6.1 depends on pytest>=7.0.0 and pytest[dev]==0.0.0 depends on pytest-xdist>=3.5, we can conclude that pytest[dev]==0.0.0 depends on pytest>=6.2.0.
+3.410          And because only pytest[dev]==0.0.0 is available and you require pytest[dev], we can conclude that your requirements are unsatisfiable.
+3.414 cifix_install: install failed
+------
+Dockerfile:9
+--------------------
+   7 |     WORKDIR /src
+   8 |     RUN find . -type f -o -type l | sed 's|^\./||' | sort > /opt/cifix-src-files.txt
+   9 | >>> RUN python /opt/cifix_install.py
+  10 |     
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c python /opt/cifix_install.py" did not complete successfully: exit code: 1
+
+
+image build failed for pytest-dev/pytest:
+ [internal] load build context
+#6 transferring context: 7.69MB 0.5s done
+#6 DONE 0.5s
+
+#7 [2/8] RUN pip install --no-cache-dir uv
+#7 CACHED
+
+#8 [3/8] RUN mkdir -p /cifix /src
+#8 CACHED
+
+#9 [4/8] COPY cifix_install.py /opt/cifix_install.py
+#9 CACHED
+
+#10 [5/8] COPY src/ /src/
+#10 DONE 0.1s
+
+#11 [6/8] WORKDIR /src
+#11 DONE 0.0s
+
+#12 [7/8] RUN find . -type f -o -type l | sed 's|^\./||' | sort > /opt/cifix-src-files.txt
+#12 DONE 0.4s
+
+#13 [8/8] RUN python /opt/cifix_install.py
+#13 0.667 + uv pip install -e . --group dev
+#13 0.687 warning: The `UV_SYSTEM_PYTHON` environment variable is deprecated and will be removed in a future release. Use `UV_PIP_SYSTEM_PYTHON` instead.
+#13 0.822 Using Python 3.12.16 environment at: /usr/local
+#13 3.410 error: No solution found when resolving dependencies
+#13 3.410   cause: Because pytest-xdist==3.5.0 depends on pytest>=6.2.0 and pytest-xdist==3.6.0 was yanked (reason: fatal regression when combined with pytest-cov), we can conclude that pytest-xdist>=3.5.0,<=3.6.0 depends on pytest>=6.2.0.
+#13 3.410          And because pytest-xdist>=3.6.1 depends on pytest>=7.0.0 and pytest[dev]==0.0.0 depends on pytest-xdist>=3.5, we can conclude that pytest[dev]==0.0.0 depends on pytest>=6.2.0.
+#13 3.410          And because only pytest[dev]==0.0.0 is available and you require pytest[dev], we can conclude that your requirements are unsatisfiable.
+#13 3.414 cifix_install: install failed
+#13 ERROR: process "/bin/sh -c python /opt/cifix_install.py" did not complete successfully: exit code: 1
+------
+ > [8/8] RUN python /opt/cifix_install.py:
+0.667 + uv pip install -e . --group dev
+0.687 warning: The `UV_SYSTEM_PYTHON` environment variable is deprecated and will be removed in a future release. Use `UV_PIP_SYSTEM_PYTHON` instead.
+0.822 Using Python 3.12.16 environment at: /usr/local
+3.410 error: No solution found when resolving dependencies
+3.410   cause: Because pytest-xdist==3.5.0 depends on pytest>=6.2.0 and pytest-xdist==3.6.0 was yanked (reason: fatal regression when combined with pytest-cov), we can conclude that pytest-xdist>=3.5.0,<=3.6.0 depends on pytest>=6.2.0.
+3.410          And because pytest-xdist>=3.6.1 depends on pytest>=7.0.0 and pytest[dev]==0.0.0 depends on pytest-xdist>=3.5, we can conclude that pytest[dev]==0.0.0 depends on pytest>=6.2.0.
+3.410          And because only pytest[dev]==0.0.0 is available and you require pytest[dev], we can conclude that your requirements are unsatisfiable.
+3.414 cifix_install: install failed
+------
+Dockerfile:9
+--------------------
+   7 |     WORKDIR /src
+   8 |     RUN find . -type f -o -type l | sed 's|^\./||' | sort > /opt/cifix-src-files.txt
+   9 | >>> RUN python /opt/cifix_install.py
+  10 |     
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c python /opt/cifix_install.py" did not complete successfully: exit code: 1
+

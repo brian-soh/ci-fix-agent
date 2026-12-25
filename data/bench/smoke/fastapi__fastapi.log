@@ -1,0 +1,398 @@
+fastapi/fastapi @ be154114d8e42cb8700f6da5e674581ee45acca0
+exit 2: 27 collection_error, 9 skipped in 17.9s
+
+
+stalled. 
+E   You can install "python-multipart" with: 
+E   
+E   pip install python-multipart
+__ ERROR collecting tests/test_request_params/test_file/test_optional_list.py __
+tests/test_request_params/test_file/test_optional_list.py:15: in <module>
+    @app.post("/optional-list-bytes")
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+fastapi/routing.py:3320: in decorator
+    self.add_api_route(
+fastapi/routing.py:3229: in add_api_route
+    route = route_class(
+fastapi/routing.py:1293: in __init__
+    _populate_api_route_state(
+fastapi/routing.py:1157: in _populate_api_route_state
+    ) = _build_dependant_with_parameterless_dependencies(
+fastapi/routing.py:938: in _build_dependant_with_parameterless_dependencies
+    dependant = get_dependant(path=path, call=call, scope="function")
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+fastapi/dependencies/utils.py:415: in get_dependant
+    param_details = analyze_param(
+fastapi/dependencies/utils.py:633: in analyze_param
+    ensure_multipart_is_installed()
+fastapi/dependencies/utils.py:151: in ensure_multipart_is_installed
+    raise RuntimeError(multipart_not_installed_error) from None
+E   RuntimeError: Form data requires "python-multipart" to be installed. 
+E   You can install "python-multipart" with: 
+E   
+E   pip install python-multipart
+____ ERROR collecting tests/test_request_params/test_file/test_required.py _____
+tests/test_request_params/test_file/test_required.py:15: in <module>
+    @app.post("/required-bytes", operation_id="required_bytes")
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+fastapi/routing.py:3320: in decorator
+    self.add_api_route(
+fastapi/routing.py:3229: in add_api_route
+    route = route_class(
+fastapi/routing.py:1293: in __init__
+    _populate_api_route_state(
+fastapi/routing.py:1157: in _populate_api_route_state
+    ) = _build_dependant_with_parameterless_dependencies(
+fastapi/routing.py:938: in _build_dependant_with_parameterless_dependencies
+    dependant = get_dependant(path=path, call=call, scope="function")
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+fastapi/dependencies/utils.py:415: in get_dependant
+    param_details = analyze_param(
+fastapi/dependencies/utils.py:633: in analyze_param
+    ensure_multipart_is_installed()
+fastapi/dependencies/utils.py:151: in ensure_multipart_is_installed
+    raise RuntimeError(multipart_not_installed_error) from None
+E   RuntimeError: Form data requires "python-multipart" to be installed. 
+E   You can install "python-multipart" with: 
+E   
+E   pip install python-multipart
+______ ERROR collecting tests/test_request_params/test_form/test_list.py _______
+tests/test_request_params/test_form/test_list.py:17: in <module>
+    @app.post("/required-list-str", operation_id="required_list_str")
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+fastapi/routing.py:3320: in decorator
+    self.add_api_route(
+fastapi/routing.py:3229: in add_api_route
+    route = route_class(
+fastapi/routing.py:1293: in __init__
+    _populate_api_route_state(
+fastapi/routing.py:1157: in _populate_api_route_state
+    ) = _build_dependant_with_parameterless_dependencies(
+fastapi/routing.py:938: in _build_dependant_with_parameterless_dependencies
+    dependant = get_dependant(path=path, call=call, scope="function")
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+fastapi/dependencies/utils.py:415: in get_dependant
+    param_details = analyze_param(
+fastapi/dependencies/utils.py:633: in analyze_param
+    ensure_multipart_is_installed()
+fastapi/dependencies/utils.py:151: in ensure_multipart_is_installed
+    raise RuntimeError(multipart_not_installed_error) from None
+E   RuntimeError: Form data requires "python-multipart" to be installed. 
+E   You can install "python-multipart" with: 
+E   
+E   pip install python-multipart
+__ ERROR collecting tests/test_request_params/test_form/test_optional_list.py __
+tests/test_request_params/test_form/test_optional_list.py:16: in <module>
+    @app.post("/optional-list-str", operation_id="optional_list_str")
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+fastapi/routing.py:3320: in decorator
+    self.add_api_route(
+fastapi/routing.py:3229: in add_api_route
+    route = route_class(
+fastapi/routing.py:1293: in __init__
+    _populate_api_route_state(
+fastapi/routing.py:1157: in _populate_api_route_state
+    ) = _build_dependant_with_parameterless_dependencies(
+fastapi/routing.py:938: in _build_dependant_with_parameterless_dependencies
+    dependant = get_dependant(path=path, call=call, scope="function")
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+fastapi/dependencies/utils.py:415: in get_dependant
+    param_details = analyze_param(
+fastapi/dependencies/utils.py:633: in analyze_param
+    ensure_multipart_is_installed()
+fastapi/dependencies/utils.py:151: in ensure_multipart_is_installed
+    raise RuntimeError(multipart_not_installed_error) from None
+E   RuntimeError: Form data requires "python-multipart" to be installed. 
+E   You can install "python-multipart" with: 
+E   
+E   pip install python-multipart
+__ ERROR collecting tests/test_request_params/test_form/test_optional_str.py ___
+tests/test_request_params/test_form/test_optional_str.py:16: in <module>
+    @app.post("/optional-str", operation_id="optional_str")
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+fastapi/routing.py:3320: in decorator
+    self.add_api_route(
+fastapi/routing.py:3229: in add_api_route
+    route = route_class(
+fastapi/routing.py:1293: in __init__
+    _populate_api_route_state(
+fastapi/routing.py:1157: in _populate_api_route_state
+    ) = _build_dependant_with_parameterless_dependencies(
+fastapi/routing.py:938: in _build_dependant_with_parameterless_dependencies
+    dependant = get_dependant(path=path, call=call, scope="function")
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+fastapi/dependencies/utils.py:415: in get_dependant
+    param_details = analyze_param(
+fastapi/dependencies/utils.py:633: in analyze_param
+    ensure_multipart_is_installed()
+fastapi/dependencies/utils.py:151: in ensure_multipart_is_installed
+    raise RuntimeError(multipart_not_installed_error) from None
+E   RuntimeError: Form data requires "python-multipart" to be installed. 
+E   You can install "python-multipart" with: 
+E   
+E   pip install python-multipart
+__ ERROR collecting tests/test_request_params/test_form/test_required_str.py ___
+tests/test_request_params/test_form/test_required_str.py:17: in <module>
+    @app.post("/required-str", operation_id="required_str")
+     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+fastapi/routing.py:3320: in decorator
+    self.add_api_route(
+fastapi/routing.py:3229: in add_api_route
+    route = route_class(
+fastapi/routing.py:1293: in __init__
+    _populate_api_route_state(
+fastapi/routing.py:1157: in _populate_api_route_state
+    ) = _build_dependant_with_parameterless_dependencies(
+fastapi/routing.py:938: in _build_dependant_with_parameterless_dependencies
+    dependant = get_dependant(path=path, call=call, scope="function")
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+fastapi/dependencies/utils.py:415: in get_dependant
+    param_details = analyze_param(
+fastapi/dependencies/utils.py:633: in analyze_param
+    ensure_multipart_is_installed()
+fastapi/dependencies/utils.py:151: in ensure_multipart_is_installed
+    raise RuntimeError(multipart_not_installed_error) from None
+E   RuntimeError: Form data requires "python-multipart" to be installed. 
+E   You can install "python-multipart" with: 
+E   
+E   pip install python-multipart
+________________ ERROR collecting tests/test_security_oauth2.py ________________
+tests/test_security_oauth2.py:30: in <module>
+    @app.post("/login")
+     ^^^^^^^^^^^^^^^^^^
+fastapi/routing.py:3320: in decorator
+    self.add_api_route(
+fastapi/routing.py:3229: in add_api_route
+    route = route_class(
+fastapi/routing.py:1293: in __init__
+    _populate_api_route_state(
+fastapi/routing.py:1157: in _populate_api_route_state
+    ) = _build_dependant_with_parameterless_dependencies(
+fastapi/routing.py:938: in _build_dependant_with_parameterless_dependencies
+    dependant = get_dependant(path=path, call=call, scope="function")
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+fastapi/dependencies/utils.py:452: in get_dependant
+    sub_dependant = get_dependant(
+fastapi/dependencies/utils.py:415: in get_dependant
+    param_details = analyze_param(
+fastapi/dependencies/utils.py:633: in analyze_param
+    ensure_multipart_is_installed()
+fastapi/dependencies/utils.py:151: in ensure_multipart_is_installed
+    raise RuntimeError(multipart_not_installed_error) from None
+E   RuntimeError: Form data requires "python-multipart" to be installed. 
+E   You can install "python-multipart" with: 
+E   
+E   pip install python-multipart
+___________ ERROR collecting tests/test_security_oauth2_optional.py ____________
+tests/test_security_oauth2_optional.py:32: in <module>
+    @app.post("/login")
+     ^^^^^^^^^^^^^^^^^^
+fastapi/routing.py:3320: in decorator
+    self.add_api_route(
+fastapi/routing.py:3229: in add_api_route
+    route = route_class(
+fastapi/routing.py:1293: in __init__
+    _populate_api_route_state(
+fastapi/routing.py:1157: in _populate_api_route_state
+    ) = _build_dependant_with_parameterless_dependencies(
+fastapi/routing.py:938: in _build_dependant_with_parameterless_dependencies
+    dependant = get_dependant(path=path, call=call, scope="function")
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+fastapi/dependencies/utils.py:452: in get_dependant
+    sub_dependant = get_dependant(
+fastapi/dependencies/utils.py:415: in get_dependant
+    param_details = analyze_param(
+fastapi/dependencies/utils.py:633: in analyze_param
+    ensure_multipart_is_installed()
+fastapi/dependencies/utils.py:151: in ensure_multipart_is_installed
+    raise RuntimeError(multipart_not_installed_error) from None
+E   RuntimeError: Form data requires "python-multipart" to be installed. 
+E   You can install "python-multipart" with: 
+E   
+E   pip install python-multipart
+_____ ERROR collecting tests/test_security_oauth2_optional_description.py ______
+tests/test_security_oauth2_optional_description.py:33: in <module>
+    @app.post("/login")
+     ^^^^^^^^^^^^^^^^^^
+fastapi/routing.py:3320: in decorator
+    self.add_api_route(
+fastapi/routing.py:3229: in add_api_route
+    route = route_class(
+fastapi/routing.py:1293: in __init__
+    _populate_api_route_state(
+fastapi/routing.py:1157: in _populate_api_route_state
+    ) = _build_dependant_with_parameterless_dependencies(
+fastapi/routing.py:938: in _build_dependant_with_parameterless_dependencies
+    dependant = get_dependant(path=path, call=call, scope="function")
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+fastapi/dependencies/utils.py:452: in get_dependant
+    sub_dependant = get_dependant(
+fastapi/dependencies/utils.py:415: in get_dependant
+    param_details = analyze_param(
+fastapi/dependencies/utils.py:633: in analyze_param
+    ensure_multipart_is_installed()
+fastapi/dependencies/utils.py:151: in ensure_multipart_is_installed
+    raise RuntimeError(multipart_not_installed_error) from None
+E   RuntimeError: Form data requires "python-multipart" to be installed. 
+E   You can install "python-multipart" with: 
+E   
+E   pip install python-multipart
+____________________ ERROR collecting tests/test_tuples.py _____________________
+tests/test_tuples.py:28: in <module>
+    @app.post("/tuple-form/")
+     ^^^^^^^^^^^^^^^^^^^^^^^^
+fastapi/routing.py:3320: in decorator
+    self.add_api_route(
+fastapi/routing.py:3229: in add_api_route
+    route = route_class(
+fastapi/routing.py:1293: in __init__
+    _populate_api_route_state(
+fastapi/routing.py:1157: in _populate_api_route_state
+    ) = _build_dependant_with_parameterless_dependencies(
+fastapi/routing.py:938: in _build_dependant_with_parameterless_dependencies
+    dependant = get_dependant(path=path, call=call, scope="function")
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+fastapi/dependencies/utils.py:415: in get_dependant
+    param_details = analyze_param(
+fastapi/dependencies/utils.py:633: in analyze_param
+    ensure_multipart_is_installed()
+fastapi/dependencies/utils.py:151: in ensure_multipart_is_installed
+    raise RuntimeError(multipart_not_installed_error) from None
+E   RuntimeError: Form data requires "python-multipart" to be installed. 
+E   You can install "python-multipart" with: 
+E   
+E   pip install python-multipart
+_ ERROR collecting tests/test_tutorial/test_request_body_limits/test_tutorial001.py _
+tests/test_tutorial/test_request_body_limits/test_tutorial001.py:4: in <module>
+    from docs_src.request_body_limits.tutorial001 import app
+docs_src/request_body_limits/tutorial001.py:12: in <module>
+    @uploads.post("/")
+     ^^^^^^^^^^^^^^^^^
+fastapi/routing.py:3320: in decorator
+    self.add_api_route(
+fastapi/routing.py:3229: in add_api_route
+    route = route_class(
+fastapi/routing.py:1293: in __init__
+    _populate_api_route_state(
+fastapi/routing.py:1157: in _populate_api_route_state
+    ) = _build_dependant_with_parameterless_dependencies(
+fastapi/routing.py:938: in _build_dependant_with_parameterless_dependencies
+    dependant = get_dependant(path=path, call=call, scope="function")
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+fastapi/dependencies/utils.py:415: in get_dependant
+    param_details = analyze_param(
+fastapi/dependencies/utils.py:633: in analyze_param
+    ensure_multipart_is_installed()
+fastapi/dependencies/utils.py:151: in ensure_multipart_is_installed
+    raise RuntimeError(multipart_not_installed_error) from None
+E   RuntimeError: Form data requires "python-multipart" to be installed. 
+E   You can install "python-multipart" with: 
+E   
+E   pip install python-multipart
+_ ERROR collecting tests/test_tutorial/test_request_body_limits/test_tutorial002.py _
+tests/test_tutorial/test_request_body_limits/test_tutorial002.py:4: in <module>
+    from docs_src.request_body_limits.tutorial002 import app
+docs_src/request_body_limits/tutorial002.py:8: in <module>
+    @app.post("/notes")
+     ^^^^^^^^^^^^^^^^^^
+fastapi/routing.py:3320: in decorator
+    self.add_api_route(
+fastapi/routing.py:3229: in add_api_route
+    route = route_class(
+fastapi/routing.py:1293: in __init__
+    _populate_api_route_state(
+fastapi/routing.py:1157: in _populate_api_route_state
+    ) = _build_dependant_with_parameterless_dependencies(
+fastapi/routing.py:938: in _build_dependant_with_parameterless_dependencies
+    dependant = get_dependant(path=path, call=call, scope="function")
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+fastapi/dependencies/utils.py:415: in get_dependant
+    param_details = analyze_param(
+fastapi/dependencies/utils.py:633: in analyze_param
+    ensure_multipart_is_installed()
+fastapi/dependencies/utils.py:151: in ensure_multipart_is_installed
+    raise RuntimeError(multipart_not_installed_error) from None
+E   RuntimeError: Form data requires "python-multipart" to be installed. 
+E   You can install "python-multipart" with: 
+E   
+E   pip install python-multipart
+___________ ERROR collecting tests/test_union_form_normalization.py ____________
+tests/test_union_form_normalization.py:35: in <module>
+    @app.post("/union")
+     ^^^^^^^^^^^^^^^^^^
+fastapi/routing.py:3320: in decorator
+    self.add_api_route(
+fastapi/routing.py:3229: in add_api_route
+    route = route_class(
+fastapi/routing.py:1293: in __init__
+    _populate_api_route_state(
+fastapi/routing.py:1157: in _populate_api_route_state
+    ) = _build_dependant_with_parameterless_dependencies(
+fastapi/routing.py:938: in _build_dependant_with_parameterless_dependencies
+    dependant = get_dependant(path=path, call=call, scope="function")
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+fastapi/dependencies/utils.py:415: in get_dependant
+    param_details = analyze_param(
+fastapi/dependencies/utils.py:633: in analyze_param
+    ensure_multipart_is_installed()
+fastapi/dependencies/utils.py:151: in ensure_multipart_is_installed
+    raise RuntimeError(multipart_not_installed_error) from None
+E   RuntimeError: Form data requires "python-multipart" to be installed. 
+E   You can install "python-multipart" with: 
+E   
+E   pip install python-multipart
+__________________ ERROR collecting tests/test_union_forms.py __________________
+tests/test_union_forms.py:21: in <module>
+    @app.post("/form-union/")
+     ^^^^^^^^^^^^^^^^^^^^^^^^
+fastapi/routing.py:3320: in decorator
+    self.add_api_route(
+fastapi/routing.py:3229: in add_api_route
+    route = route_class(
+fastapi/routing.py:1293: in __init__
+    _populate_api_route_state(
+fastapi/routing.py:1157: in _populate_api_route_state
+    ) = _build_dependant_with_parameterless_dependencies(
+fastapi/routing.py:938: in _build_dependant_with_parameterless_dependencies
+    dependant = get_dependant(path=path, call=call, scope="function")
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+fastapi/dependencies/utils.py:415: in get_dependant
+    param_details = analyze_param(
+fastapi/dependencies/utils.py:633: in analyze_param
+    ensure_multipart_is_installed()
+fastapi/dependencies/utils.py:151: in ensure_multipart_is_installed
+    raise RuntimeError(multipart_not_installed_error) from None
+E   RuntimeError: Form data requires "python-multipart" to be installed. 
+E   You can install "python-multipart" with: 
+E   
+E   pip install python-multipart
+=========================== short test summary info ============================
+ERROR tests/test_custom_middleware_exception.py - RuntimeError: Form data req...
+ERROR tests/test_file_and_form_order_issue_9116.py - RuntimeError: Form data ...
+ERROR tests/test_form_default.py - RuntimeError: Form data requires "python-m...
+ERROR tests/test_forms_from_non_typing_sequences.py - RuntimeError: Form data...
+ERROR tests/test_forms_multiple_unions.py - RuntimeError: Form data requires ...
+ERROR tests/test_forms_optional_unions.py - RuntimeError: Form data requires ...
+ERROR tests/test_forms_single_model.py - RuntimeError: Form data requires "py...
+ERROR tests/test_forms_single_param.py - RuntimeError: Form data requires "py...
+ERROR tests/test_json_type.py - RuntimeError: Form data requires "python-mult...
+ERROR tests/test_optional_file_list.py - RuntimeError: Form data requires "py...
+ERROR tests/test_request_params/test_file/test_list.py - RuntimeError: Form d...
+ERROR tests/test_request_params/test_file/test_nullable_and_defaults.py - Run...
+ERROR tests/test_request_params/test_file/test_optional.py - RuntimeError: Fo...
+ERROR tests/test_request_params/test_file/test_optional_list.py - RuntimeErro...
+ERROR tests/test_request_params/test_file/test_required.py - RuntimeError: Fo...
+ERROR tests/test_request_params/test_form/test_list.py - RuntimeError: Form d...
+ERROR tests/test_request_params/test_form/test_optional_list.py - RuntimeErro...
+ERROR tests/test_request_params/test_form/test_optional_str.py - RuntimeError...
+ERROR tests/test_request_params/test_form/test_required_str.py - RuntimeError...
+ERROR tests/test_security_oauth2.py - RuntimeError: Form data requires "pytho...
+ERROR tests/test_security_oauth2_optional.py - RuntimeError: Form data requir...
+ERROR tests/test_security_oauth2_optional_description.py - RuntimeError: Form...
+ERROR tests/test_tuples.py - RuntimeError: Form data requires "python-multipa...
+ERROR tests/test_tutorial/test_request_body_limits/test_tutorial001.py - Runt...
+ERROR tests/test_tutorial/test_request_body_limits/test_tutorial002.py - Runt...
+ERROR tests/test_union_form_normalization.py - RuntimeError: Form data requir...
+ERROR tests/test_union_forms.py - RuntimeError: Form data requires "python-mu...
+!!!!!!!!!!!!!!!!!!! Interrupted: 27 errors during collection !!!!!!!!!!!!!!!!!!!
+9 skipped, 27 errors in 14.79s

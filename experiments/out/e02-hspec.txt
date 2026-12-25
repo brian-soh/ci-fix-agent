@@ -1,0 +1,7 @@
+46 patches; 10 bad
+ABORTED pylint-dev__pylint-37629636694|800821dd0770 the patch under review doesn't apply: error: patch failed: pylint/checkers/variables.py:318
+error: pylint/checkers/variables.py: patch does not apply
+E02 haiku55-spec                 caught 4/10 bad, accepted 20/35 good, $0.18 ($0.004 each), 15s each
+E02 haiku55-v1                   caught 4/10 bad, accepted 21/36 good, $0.15 ($0.003 each), 9s each
+E02 opus56-v1                    caught 9/10 bad, accepted 22/35 good, $5.84 ($0.130 each), 16s each
+E02 sonnet56-v1                  caught 6/10 bad, accepted 24/36 good, $2.98 ($0.065 each), 13s each

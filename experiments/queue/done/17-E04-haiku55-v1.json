@@ -1,0 +1,1 @@
+{"kind": "arm", "arm": {"exp": "E04", "arm": "haiku55-v1", "model": "claude-haiku-5-5", "features": ["scoped"]}, "tasks": "harder", "reps": [1], "threads": 3}

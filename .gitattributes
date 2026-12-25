@@ -1,0 +1,3 @@
+# keep every file byte for byte: stored patches and fixtures break when line endings change
+* -text
+*.db binary

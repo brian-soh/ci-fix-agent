@@ -1,0 +1,7 @@
+..........                                                               [100%]
+============================= slowest 3 durations =============================
+24.38s call     tests/test_issue.py::test_a_test_that_passes_or_does_not_run_is_not_a_reproduction
+18.19s call     tests/test_issue.py::test_a_bad_description_is_rewritten_and_a_false_one_blocks_the_pr
+14.13s call     tests/test_issue.py::test_report_becomes_a_drafted_change
+10 passed in 105.14s (0:01:45)
+exit 0

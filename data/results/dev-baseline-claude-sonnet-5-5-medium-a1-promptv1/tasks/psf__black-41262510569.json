@@ -1,0 +1,60 @@
+{
+ "task_id": "psf__black-41262510569",
+ "config": "baseline",
+ "model": "claude-sonnet-5-5",
+ "prompt_version": "v1",
+ "features": [],
+ "started_at": "2026-12-24T19:34:56.281098+00:00",
+ "wall_seconds": 4.25,
+ "status": "not_fixed",
+ "fixed": false,
+ "diagnosis": {
+  "failing_step": "tox -e ci-py314 -- -v --color=yes",
+  "failing_tests": [
+   "tests/test_format.py::test_simple_format[fmtskip_after_multiline_import]"
+  ],
+  "cause_category": "logic_bug",
+  "suspected_files": [
+   "src/black/comments.py",
+   "src/black/linegen.py",
+   "src/black/lines.py"
+  ],
+  "explanation": "Black inserts an extra blank line between a multi-line `from d import (...); h = 1  # fmt: skip` statement and the following `i = 2`. The expected output keeps them adjacent, but the actual output has a blank line, and the tree diff shows a newline token moving into the prefix of `i`. The `# fmt: skip` conversion in `convert_one_fmt_off_pair` appears to mishandle the closing-paren line of a multi-line import followed by another statement, so the trailing newline ends up in the next statement's prefix. The omitted diff and source files were not provided, so I cannot identify the exact faulty lines or write a safe unified diff without guessing at the context. Returning an empty patch rather than a fabricated one."
+ },
+ "declined": null,
+ "attempts": [
+  {
+   "attempt": 1,
+   "diff": "",
+   "summary": "",
+   "guard_violations": [
+    "empty patch"
+   ],
+   "apply_error": null,
+   "build_error": null,
+   "targeted": null,
+   "full": null,
+   "new_failures": [],
+   "passed_on_rerun": [],
+   "still_failing": [],
+   "passed": false,
+   "reason": "patch rejected by the guard: empty patch"
+  }
+ ],
+ "usage": {
+  "calls": 1,
+  "input_tokens": 4,
+  "output_tokens": 368,
+  "cache_creation_input_tokens": 35256,
+  "cache_read_input_tokens": 0,
+  "cost_usd": 0.091828,
+  "served_models": [
+   "claude-sonnet-5-5"
+  ],
+  "fallback_used": false
+ },
+ "tool_calls": 0,
+ "diagnosis_file_hit": true,
+ "cause_match": true,
+ "error": null
+}

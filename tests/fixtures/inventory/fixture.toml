@@ -1,0 +1,6 @@
+description = "Item.qty renamed to Item.quantity; one method still reads the old attribute"
+cause = "type_or_attribute_error"
+expected_files = ["inventory/stock.py"]
+green_message = "Add inventory stock tracking"
+bug_message = "Rename Item.qty to Item.quantity for clarity"
+fix_message = "Use quantity in low_stock after rename"

@@ -1,0 +1,1 @@
+Another engineer will make the change from your diagnosis alone, without seeing this conversation. In `explanation`, after the cause, say exactly what to change: file, function, the new behavior, and what must stay as it is. Name every place that needs the change.

@@ -1,0 +1,108 @@
+urllib3/urllib3 @ 2cb4be9effbdb919d95b20b7142d71826f5d103b
+sandbox error: image build failed for urllib3/urllib3:
+ [internal] load build context
+#5 transferring context: 2.23MB 0.2s done
+#5 DONE 0.2s
+
+#6 [2/8] RUN pip install --no-cache-dir uv
+#6 CACHED
+
+#7 [3/8] RUN mkdir -p /cifix /src
+#7 CACHED
+
+#8 [4/8] COPY cifix_install.py /opt/cifix_install.py
+#8 CACHED
+
+#9 [5/8] COPY src/ /src/
+#9 DONE 0.1s
+
+#10 [6/8] WORKDIR /src
+#10 DONE 0.0s
+
+#11 [7/8] RUN find . -type f -o -type l | sed 's|^\./||' | sort > /opt/cifix-src-files.txt
+#11 DONE 0.3s
+
+#12 [8/8] RUN python /opt/cifix_install.py
+#12 0.619 + uv pip install -e . --group test
+#12 0.632 warning: The `UV_SYSTEM_PYTHON` environment variable is deprecated and will be removed in a future release. Use `UV_PIP_SYSTEM_PYTHON` instead.
+#12 0.764 Using Python 3.12.16 environment at: /usr/local
+#12 1.424    Updating https://github.com/urllib3/hypercorn (urllib3-changes)
+#12 1.438 error: Failed to download and build `hypercorn @ git+https://github.com/urllib3/hypercorn@urllib3-changes`
+#12 1.438   cause: Git operation failed
+#12 1.438   cause: Git executable not found. Ensure that Git is installed and available.
+#12 1.441 cifix_install: install failed
+#12 ERROR: process "/bin/sh -c python /opt/cifix_install.py" did not complete successfully: exit code: 1
+------
+ > [8/8] RUN python /opt/cifix_install.py:
+0.619 + uv pip install -e . --group test
+0.632 warning: The `UV_SYSTEM_PYTHON` environment variable is deprecated and will be removed in a future release. Use `UV_PIP_SYSTEM_PYTHON` instead.
+0.764 Using Python 3.12.16 environment at: /usr/local
+1.424    Updating https://github.com/urllib3/hypercorn (urllib3-changes)
+1.438 error: Failed to download and build `hypercorn @ git+https://github.com/urllib3/hypercorn@urllib3-changes`
+1.438   cause: Git operation failed
+1.438   cause: Git executable not found. Ensure that Git is installed and available.
+1.441 cifix_install: install failed
+------
+Dockerfile:9
+--------------------
+   7 |     WORKDIR /src
+   8 |     RUN find . -type f -o -type l | sed 's|^\./||' | sort > /opt/cifix-src-files.txt
+   9 | >>> RUN python /opt/cifix_install.py
+  10 |     
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c python /opt/cifix_install.py" did not complete successfully: exit code: 1
+
+
+image build failed for urllib3/urllib3:
+ [internal] load build context
+#5 transferring context: 2.23MB 0.2s done
+#5 DONE 0.2s
+
+#6 [2/8] RUN pip install --no-cache-dir uv
+#6 CACHED
+
+#7 [3/8] RUN mkdir -p /cifix /src
+#7 CACHED
+
+#8 [4/8] COPY cifix_install.py /opt/cifix_install.py
+#8 CACHED
+
+#9 [5/8] COPY src/ /src/
+#9 DONE 0.1s
+
+#10 [6/8] WORKDIR /src
+#10 DONE 0.0s
+
+#11 [7/8] RUN find . -type f -o -type l | sed 's|^\./||' | sort > /opt/cifix-src-files.txt
+#11 DONE 0.3s
+
+#12 [8/8] RUN python /opt/cifix_install.py
+#12 0.619 + uv pip install -e . --group test
+#12 0.632 warning: The `UV_SYSTEM_PYTHON` environment variable is deprecated and will be removed in a future release. Use `UV_PIP_SYSTEM_PYTHON` instead.
+#12 0.764 Using Python 3.12.16 environment at: /usr/local
+#12 1.424    Updating https://github.com/urllib3/hypercorn (urllib3-changes)
+#12 1.438 error: Failed to download and build `hypercorn @ git+https://github.com/urllib3/hypercorn@urllib3-changes`
+#12 1.438   cause: Git operation failed
+#12 1.438   cause: Git executable not found. Ensure that Git is installed and available.
+#12 1.441 cifix_install: install failed
+#12 ERROR: process "/bin/sh -c python /opt/cifix_install.py" did not complete successfully: exit code: 1
+------
+ > [8/8] RUN python /opt/cifix_install.py:
+0.619 + uv pip install -e . --group test
+0.632 warning: The `UV_SYSTEM_PYTHON` environment variable is deprecated and will be removed in a future release. Use `UV_PIP_SYSTEM_PYTHON` instead.
+0.764 Using Python 3.12.16 environment at: /usr/local
+1.424    Updating https://github.com/urllib3/hypercorn (urllib3-changes)
+1.438 error: Failed to download and build `hypercorn @ git+https://github.com/urllib3/hypercorn@urllib3-changes`
+1.438   cause: Git operation failed
+1.438   cause: Git executable not found. Ensure that Git is installed and available.
+1.441 cifix_install: install failed
+------
+Dockerfile:9
+--------------------
+   7 |     WORKDIR /src
+   8 |     RUN find . -type f -o -type l | sed 's|^\./||' | sort > /opt/cifix-src-files.txt
+   9 | >>> RUN python /opt/cifix_install.py
+  10 |     
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c python /opt/cifix_install.py" did not complete successfully: exit code: 1
+

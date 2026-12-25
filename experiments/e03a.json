@@ -1,0 +1,4 @@
+[{"arm":{"exp":"E03","arm":"haiku-v1","model":"claude-haiku-5-5","features":["scoped"]},"tasks":"quick"},
+ {"arm":{"exp":"E03","arm":"haiku-worktree","model":"claude-haiku-5-5","features":["scoped","worktree"]},"tasks":"quick"},
+ {"arm":{"exp":"E03","arm":"haiku-oneshot-edits","arch":"oneshot","model":"claude-haiku-5-5","features":["scoped"]},"tasks":"quick"},
+ {"arm":{"exp":"E03","arm":"haiku-oneshot-diff","arch":"baseline","model":"claude-haiku-5-5","features":["scoped"]},"tasks":"quick"}]

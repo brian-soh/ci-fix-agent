@@ -1,0 +1,8 @@
+........................................................................ [ 96%]
+...                                                                      [100%]
+============================= slowest 3 durations =============================
+3.00s call     tests/test_standards.py::test_pylint_knows_pytest_fixtures
+2.62s call     tests/test_standards.py::test_pylint_adds_what_our_checks_miss
+1.01s call     tests/test_standards.py::test_pylint_and_our_checks_agree_on_clean_code
+75 passed in 8.70s
+exit 0

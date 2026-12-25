@@ -1,0 +1,98 @@
+pylint-dev/pylint @ 3385212328cae4e17795ae0c937a69a5a507d2f0
+exit 2: 6 collection_error in 3.9s
+
+
+
+==================================== ERRORS ====================================
+_______________________ ERROR collecting tests/benchmark _______________________
+/usr/local/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+<frozen importlib._bootstrap>:1387: in _gcd_import
+    ???
+<frozen importlib._bootstrap>:1360: in _find_and_load
+    ???
+<frozen importlib._bootstrap>:1331: in _find_and_load_unlocked
+    ???
+<frozen importlib._bootstrap>:935: in _load_unlocked
+    ???
+/usr/local/lib/python3.12/site-packages/_pytest/assertion/rewrite.py:185: in exec_module
+    exec(co, module.__dict__)
+tests/benchmark/conftest.py:26: in <module>
+    from pylint.testutils._primer import PackageToLint
+pylint/testutils/_primer/__init__.py:7: in <module>
+    from pylint.testutils._primer.package_to_lint import (
+pylint/testutils/_primer/package_to_lint.py:13: in <module>
+    from git import GitCommandError
+E   ModuleNotFoundError: No module named 'git'
+_________ ERROR collecting tests/reporters/unittest_junit_reporter.py __________
+ImportError while importing test module '/src/tests/reporters/unittest_junit_reporter.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/local/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/reporters/unittest_junit_reporter.py:14: in <module>
+    from pytest_remaster import CaseData, GoldenMaster, discover_test_cases
+E   ModuleNotFoundError: No module named 'pytest_remaster'
+_________ ERROR collecting tests/testutils/_primer/test_comparator.py __________
+ImportError while importing test module '/src/tests/testutils/_primer/test_comparator.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/local/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/testutils/_primer/test_comparator.py:12: in <module>
+    from pylint.testutils._primer.comparator import (
+pylint/testutils/_primer/__init__.py:7: in <module>
+    from pylint.testutils._primer.package_to_lint import (
+pylint/testutils/_primer/package_to_lint.py:13: in <module>
+    from git import GitCommandError
+E   ModuleNotFoundError: No module named 'git'
+_______ ERROR collecting tests/testutils/_primer/test_package_to_lint.py _______
+ImportError while importing test module '/src/tests/testutils/_primer/test_package_to_lint.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/local/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/testutils/_primer/test_package_to_lint.py:9: in <module>
+    from git import GitCommandError
+E   ModuleNotFoundError: No module named 'git'
+___________ ERROR collecting tests/testutils/_primer/test_primer.py ____________
+ImportError while importing test module '/src/tests/testutils/_primer/test_primer.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/local/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/testutils/_primer/test_primer.py:19: in <module>
+    from pylint.testutils._primer import PackageToLint
+pylint/testutils/_primer/__init__.py:7: in <module>
+    from pylint.testutils._primer.package_to_lint import (
+pylint/testutils/_primer/package_to_lint.py:13: in <module>
+    from git import GitCommandError
+E   ModuleNotFoundError: No module named 'git'
+______ ERROR collecting tests/testutils/_primer/test_pyreverse_primer.py _______
+ImportError while importing test module '/src/tests/testutils/_primer/test_pyreverse_primer.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/local/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/testutils/_primer/test_pyreverse_primer.py:21: in <module>
+    from pylint.testutils._primer.package_to_lint import PackageToLint
+pylint/testutils/_primer/__init__.py:7: in <module>
+    from pylint.testutils._primer.package_to_lint import (
+pylint/testutils/_primer/package_to_lint.py:13: in <module>
+    from git import GitCommandError
+E   ModuleNotFoundError: No module named 'git'
+=========================== short test summary info ============================
+ERROR tests/benchmark - ModuleNotFoundError: No module named 'git'
+ERROR tests/reporters/unittest_junit_reporter.py
+ERROR tests/testutils/_primer/test_comparator.py
+ERROR tests/testutils/_primer/test_package_to_lint.py
+ERROR tests/testutils/_primer/test_primer.py
+ERROR tests/testutils/_primer/test_pyreverse_primer.py
+!!!!!!!!!!!!!!!!!!! Interrupted: 6 errors during collection !!!!!!!!!!!!!!!!!!!!
+6 errors in 2.46s

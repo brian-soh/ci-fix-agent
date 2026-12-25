@@ -1,0 +1,2 @@
+task_id,config,status,fixed,attempts,seconds,cost_usd,tokens,diagnosis_file_hit,cause_match,fallback_used
+wntrblm__nox-45708516061,full,fixed,True,1,417.88,0.00231,30234,True,False,False

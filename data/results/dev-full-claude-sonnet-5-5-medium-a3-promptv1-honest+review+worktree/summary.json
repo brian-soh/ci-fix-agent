@@ -1,0 +1,20 @@
+{
+ "tasks": 3,
+ "fixed": 2,
+ "fix_rate": 0.6666666666666666,
+ "median_seconds": 441.25,
+ "p90_seconds": 710.138,
+ "median_cost_usd": 0.10436519999999999,
+ "median_tokens": 90792,
+ "total_cost_usd": 0.4867283,
+ "diagnosis_accuracy": 1.0,
+ "cause_accuracy": 0.6666666666666666,
+ "mean_attempts_on_fixed": 1,
+ "fallback_tasks": 0,
+ "run": "dev-full-claude-sonnet-5-5-medium-a3-promptv1-honest+review+worktree",
+ "split": "dev",
+ "config": "full",
+ "model": "claude-sonnet-5-5",
+ "complete": true,
+ "stopped": null
+}

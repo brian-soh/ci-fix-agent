@@ -1,0 +1,1 @@
+[{"kind": "arm", "arm": {"exp": "E03", "arm": "haiku-oneshot-files", "arch": "oneshot-files", "features": ["scoped"], "model": "claude-haiku-5-5"}, "tasks": ["ansible__ansible-lint-42267811000", "pallets__click-46977496399", "psf__black-39874673605", "psf__black-41262510569", "pytest-dev__pytest-48980595281", "urllib3__urllib3-45642933391"], "reps": [1], "threads": 3}]

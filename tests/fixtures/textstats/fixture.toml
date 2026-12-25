@@ -1,0 +1,7 @@
+description = "Module renamed from tokenize.py to tokens.py, one import left pointing at the old name"
+cause = "import_or_missing_module"
+expected_files = ["textstats/core.py"]
+green_message = "Add text statistics helpers"
+bug_message = "Rename tokenize module to tokens to avoid shadowing the stdlib"
+bug_delete = ["textstats/tokenize.py"]
+fix_message = "Fix stale import after tokens rename"

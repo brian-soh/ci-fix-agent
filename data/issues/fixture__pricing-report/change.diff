@@ -1,0 +1,25 @@
+diff --git a/pricing/discounts.py b/pricing/discounts.py
+index d40182b..67fb0dc 100644
+--- a/pricing/discounts.py
++++ b/pricing/discounts.py
+@@ -12,7 +12,7 @@ def apply_discount(total: float, rate: float) -> float:
+ 
+ 
+ def _is_bulk(quantity: int) -> bool:
+-    return quantity > BULK_THRESHOLD
++    return quantity >= BULK_THRESHOLD
+ 
+ 
+ def bulk_price(unit_price: float, quantity: int) -> float:
+diff --git a/tests/test_discounts.py b/tests/test_discounts.py
+index 6469fbf..286b50c 100644
+--- a/tests/test_discounts.py
++++ b/tests/test_discounts.py
+@@ -18,3 +18,7 @@ def test_small_order_has_no_discount():
+ 
+ def test_large_order_gets_bulk_rate():
+     assert bulk_price(5.00, 20) == 90.00
++
++
++def test_order_at_threshold_gets_bulk_rate():
++    assert bulk_price(5.00, BULK_THRESHOLD) == 45.00

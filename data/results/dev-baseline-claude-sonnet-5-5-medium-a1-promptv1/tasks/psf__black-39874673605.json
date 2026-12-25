@@ -1,0 +1,60 @@
+{
+ "task_id": "psf__black-39874673605",
+ "config": "baseline",
+ "model": "claude-sonnet-5-5",
+ "prompt_version": "v1",
+ "features": [],
+ "started_at": "2026-12-24T19:34:45.373006+00:00",
+ "wall_seconds": 7.5,
+ "status": "not_fixed",
+ "fixed": false,
+ "diagnosis": {
+  "failing_step": "tox -e ci-py314 -- -v --color=yes",
+  "failing_tests": [
+   "tests/test_format.py::test_simple_format[preview_redundant_comparison_parentheses]"
+  ],
+  "cause_category": "logic_bug",
+  "suspected_files": [
+   "src/black/linegen.py",
+   "src/black/mode.py",
+   "src/black/nodes.py"
+  ],
+  "explanation": "The preview feature for removing redundant comparison parentheses (#5539) interacts badly with the newly merged top-level/assert handling. For `assert (a) == b` where the parenthesized operand has a comment or is multiline, the expected output strips the invisible/optional parens around the whole comparison and keeps the operand's own parens, formatted as `assert (\\n    # comment\\n    a\\n) == b`. The actual output instead wraps the whole comparison in optional parentheses and splits it, adding an extra nested paren layer. The actual atom/comparison tree shows the entire comparison being wrapped in an atom with real parens, so the right-hand-side/optional-paren handling in linegen is being applied after the operand-paren normalization and choosing to split on the outer invisible parens. The log and diff omit the relevant source (src/black/linegen.py, ~95k chars of diff were truncated), so I cannot see the exact lines to change and cannot produce an applicable unified diff without guessing at context. Fixing this needs the `normalize_invisible_parens`/`rhs` prefer-splitting-on-operand-parens logic in linegen.py for comparison operands that carry comments or multiline content, so that the outer invisible parens are not made visible when the left or right operand is a parenthesized atom that can split on its own parens (as the existing `_prefer_split_rhs_oop`/`can_omit_invisible_parens` logic does for call trailers). I am not providing a patch, to avoid sending a malformed or incorrect diff."
+ },
+ "declined": null,
+ "attempts": [
+  {
+   "attempt": 1,
+   "diff": "",
+   "summary": "",
+   "guard_violations": [
+    "empty patch"
+   ],
+   "apply_error": null,
+   "build_error": null,
+   "targeted": null,
+   "full": null,
+   "new_failures": [],
+   "passed_on_rerun": [],
+   "still_failing": [],
+   "passed": false,
+   "reason": "patch rejected by the guard: empty patch"
+  }
+ ],
+ "usage": {
+  "calls": 1,
+  "input_tokens": 4,
+  "output_tokens": 635,
+  "cache_creation_input_tokens": 40588,
+  "cache_read_input_tokens": 0,
+  "cost_usd": 0.107828,
+  "served_models": [
+   "claude-sonnet-5-5"
+  ],
+  "fallback_used": false
+ },
+ "tool_calls": 0,
+ "diagnosis_file_hit": false,
+ "cause_match": true,
+ "error": null
+}

@@ -1,0 +1,48 @@
+{
+ "task_id": "pytest-dev__pytest-48980595281",
+ "config": "full",
+ "model": "claude-sonnet-5-5",
+ "prompt_version": "v1",
+ "features": [
+  "honest",
+  "review",
+  "worktree"
+ ],
+ "started_at": "2026-12-24T21:24:56.660618+00:00",
+ "wall_seconds": 12.72,
+ "status": "declined",
+ "fixed": false,
+ "diagnosis": {
+  "failing_step": "tox run -e py310-twisted24-coverage",
+  "failing_tests": [
+   "testing/test_unittest.py::TestTrialUnittest::test_trial_error"
+  ],
+  "cause_category": "logic_bug",
+  "suspected_files": [
+   "testing/test_unittest.py",
+   "src/_pytest/terminal.py"
+  ],
+  "explanation": "The latest commit (#14902) changed the terminal error headings to \"ERROR at teardown of X (nodeid)\". test_trial_error still fnmatches \"*_ ERROR at teardown of TC.test_four _*\", which no longer matches, because the heading now has a \"(test_trial_error.py::TC::test_four)\" suffix. The trial behaviour itself is unchanged. The test expectation is outdated."
+ },
+ "declined": {
+  "reason": "test_is_wrong_or_outdated",
+  "evidence": "Commit for #14902 changed src/_pytest/terminal.py so error headings read \"ERROR at teardown of TC.test_four (test_trial_error.py::TC::test_four)\". The log shows the actual heading is '____ ERROR at teardown of TC.test_four (test_trial_error.py::TC::test_four) ____'. testing/test_unittest.py::test_trial_error still expects \"*_ ERROR at teardown of TC.test_four _*\". The new heading format is intended and has its own test, so the expectation in test_unittest.py needs updating. Tests are read-only for me, and reverting the feature would be wrong."
+ },
+ "attempts": [],
+ "usage": {
+  "calls": 3,
+  "input_tokens": 8,
+  "output_tokens": 1183,
+  "cache_creation_input_tokens": 13285,
+  "cache_read_input_tokens": 21329,
+  "cost_usd": 0.047191399999999994,
+  "served_models": [
+   "claude-sonnet-5-5"
+  ],
+  "fallback_used": false
+ },
+ "tool_calls": 6,
+ "diagnosis_file_hit": true,
+ "cause_match": false,
+ "error": null
+}

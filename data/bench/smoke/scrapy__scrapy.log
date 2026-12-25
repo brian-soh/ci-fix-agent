@@ -1,0 +1,289 @@
+scrapy/scrapy @ 585bfeca02fe6a089d431439958ff8b7c7ac610c
+exit 1: 102 error, 10 failed, 6322 passed, 525 skipped, 88 xfailed in 1493.0s
+
+
+^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/site-packages/twisted/internet/defer.py:1082: in _runCallbacks
+    current.result = callback(  # type: ignore[operator]
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+endpoints = []
+
+    def startConnectionAttempts(
+        endpoints: list[TCP6ClientEndpoint | TCP4ClientEndpoint],
+    ) -> Deferred[IProtocol]:
+        """
+        Given a sequence of endpoints obtained via name resolution, start
+        connecting to a new one every C{self._attemptDelay} seconds until
+        one of the connections succeeds, all of them fail, or the attempt
+        is cancelled.
+    
+        @param endpoints: a list of all the endpoints we might try to
+            connect to, as determined by name resolution.
+        @type endpoints: L{list} of L{IStreamServerEndpoint}
+    
+        @return: a Deferred that fires with the result of the
+            C{endpoint.connect} method that completes the fastest, or fails
+            with the first connection error it encountered if none of them
+            succeed.
+        @rtype: L{Deferred} failing with L{error.ConnectingCancelledError}
+            or firing with L{IProtocol}
+        """
+        if not endpoints:
+>           raise error.DNSLookupError(
+                f"no results for hostname lookup: {self._hostText}"
+            )
+E           twisted.internet.error.DNSLookupError: DNS lookup failed: no results for hostname lookup: books.toscrape.com.
+
+/usr/local/lib/python3.12/site-packages/twisted/internet/endpoints.py:1139: DNSLookupError
+
+The above exception was the direct cause of the following exception:
+
+self = <tests.test_downloader_handler_twisted_http11.TestRealWebsite object at 0x7f353c4ad820>
+caplog = <_pytest.logging.LogCaptureFixture object at 0x7f353c4ae180>
+verify_certs = False
+
+    @pytest.mark.parametrize("verify_certs", [True, False])
+    @coroutine_test
+    async def test_tls_logging(
+        self, caplog: pytest.LogCaptureFixture, verify_certs: bool
+    ) -> None:
+        if verify_certs and not self.platform_cert_store_works:
+            pytest.skip("Cannot verify certificates")
+        request = Request("https://books.toscrape.com/")
+        async with self.get_dh(
+            {
+                "DOWNLOADER_CLIENT_TLS_VERBOSE_LOGGING": True,
+                "DOWNLOAD_VERIFY_CERTIFICATES": verify_certs,
+            }
+        ) as download_handler:
+            with caplog.at_level("DEBUG"):
+>               response = await download_handler.download_request(request)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/utils/bases/download_handlers_http.py:2437: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+scrapy/core/downloader/handlers/http11.py:414: in download_request
+    with wrap_twisted_exceptions():
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:158: in __exit__
+    self.gen.throw(value)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    @contextmanager
+    def wrap_twisted_exceptions() -> Iterator[None]:
+        """Context manager that wraps Twisted exceptions into Scrapy exceptions."""
+        try:
+            yield
+        except SchemeNotSupported as e:
+            raise UnsupportedURLSchemeError(str(e)) from e
+        except CancelledError as e:
+            raise DownloadCancelledError(str(e)) from e
+        except TxConnectionRefusedError as e:
+            raise DownloadConnectionRefusedError(str(e)) from e
+        except DNSLookupError as e:
+>           raise CannotResolveHostError(str(e)) from e
+E           scrapy.exceptions.CannotResolveHostError: DNS lookup failed: no results for hostname lookup: books.toscrape.com.
+
+scrapy/utils/_download_handlers.py:66: CannotResolveHostError
+------------------------------ Captured log call -------------------------------
+INFO     scrapy._addons:_addons.py:49 Enabled addons:
+[]
+INFO     scrapy.utils.log:log.py:269 Scrapy 2.20.0 started (bot: scrapybot)
+INFO     scrapy.utils.log:log.py:277 Versions:
+{'lxml': '6.2.1',
+ 'libxml2': '2.14.6',
+ 'cssselect': '1.6.0',
+ 'parsel': '1.12.1',
+ 'w3lib': '2.6.0',
+ 'Twisted': '26.10.0',
+ 'Python': '3.12.16 (main, Dec 19 2026, 03:02:40) [GCC 14.2.0]',
+ 'pyOpenSSL': '26.5.1 (OpenSSL 4.1.1 1 Dec 2026)',
+ 'cryptography': '51.0.1',
+ 'Platform': 'Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.41'}
+DEBUG    scrapy.utils.log:log.py:283 Using reactor: twisted.internet.asyncioreactor.AsyncioSelectorReactor
+DEBUG    scrapy.utils.log:log.py:285 Using asyncio event loop: asyncio.unix_events._UnixSelectorEventLoop
+INFO     scrapy._middleware:_middleware.py:103 Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.logcount.LogCount',
+ 'scrapy.extensions.memusage.MemoryUsage',
+ 'scrapy.extensions.logstats.LogStats',
+ 'scrapy.extensions.event_loop_lag.EventLoopLagMonitor']
+INFO     scrapy.crawler:crawler.py:266 Overridden settings:
+{'DOWNLOADER_CLIENT_TLS_VERBOSE_LOGGING': True,
+ 'DOWNLOAD_TIMEOUT': 30,
+ 'FEED_MODE': 'overwrite',
+ 'REMOTE_CONTROL_ENABLED': False,
+ 'TELNETCONSOLE_ENABLED': False}
+------------------------------ Captured log call -------------------------------
+INFO     scrapy._addons:_addons.py:49 Enabled addons:
+[]
+INFO     scrapy.utils.log:log.py:269 Scrapy 2.20.0 started (bot: scrapybot)
+INFO     scrapy.utils.log:log.py:277 Versions:
+{'lxml': '6.2.1',
+ 'libxml2': '2.14.6',
+ 'cssselect': '1.6.0',
+ 'parsel': '1.12.1',
+ 'w3lib': '2.6.0',
+ 'Twisted': '26.10.0',
+ 'Python': '3.12.16 (main, Dec 19 2026, 03:02:40) [GCC 14.2.0]',
+ 'pyOpenSSL': '26.5.1 (OpenSSL 4.1.1 1 Dec 2026)',
+ 'cryptography': '51.0.1',
+ 'Platform': 'Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.41'}
+DEBUG    scrapy.utils.log:log.py:283 Using reactor: twisted.internet.asyncioreactor.AsyncioSelectorReactor
+DEBUG    scrapy.utils.log:log.py:285 Using asyncio event loop: asyncio.unix_events._UnixSelectorEventLoop
+INFO     scrapy._middleware:_middleware.py:103 Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.logcount.LogCount',
+ 'scrapy.extensions.memusage.MemoryUsage',
+ 'scrapy.extensions.logstats.LogStats',
+ 'scrapy.extensions.event_loop_lag.EventLoopLagMonitor']
+INFO     scrapy.crawler:crawler.py:266 Overridden settings:
+{'DOWNLOADER_CLIENT_TLS_VERBOSE_LOGGING': True,
+ 'DOWNLOAD_TIMEOUT': 30,
+ 'FEED_MODE': 'overwrite',
+ 'REMOTE_CONTROL_ENABLED': False,
+ 'TELNETCONSOLE_ENABLED': False}
+------------------------------ Captured log call -------------------------------
+INFO     scrapy._addons:_addons.py:49 Enabled addons:
+[]
+INFO     scrapy.utils.log:log.py:269 Scrapy 2.20.0 started (bot: scrapybot)
+INFO     scrapy.utils.log:log.py:277 Versions:
+{'lxml': '6.2.1',
+ 'libxml2': '2.14.6',
+ 'cssselect': '1.6.0',
+ 'parsel': '1.12.1',
+ 'w3lib': '2.6.0',
+ 'Twisted': '26.10.0',
+ 'Python': '3.12.16 (main, Dec 19 2026, 03:02:40) [GCC 14.2.0]',
+ 'pyOpenSSL': '26.5.1 (OpenSSL 4.1.1 1 Dec 2026)',
+ 'cryptography': '51.0.1',
+ 'Platform': 'Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.41'}
+DEBUG    scrapy.utils.log:log.py:283 Using reactor: twisted.internet.asyncioreactor.AsyncioSelectorReactor
+DEBUG    scrapy.utils.log:log.py:285 Using asyncio event loop: asyncio.unix_events._UnixSelectorEventLoop
+INFO     scrapy._middleware:_middleware.py:103 Enabled extensions:
+['scrapy.extensions.corestats.CoreStats',
+ 'scrapy.extensions.logcount.LogCount',
+ 'scrapy.extensions.memusage.MemoryUsage',
+ 'scrapy.extensions.logstats.LogStats',
+ 'scrapy.extensions.event_loop_lag.EventLoopLagMonitor']
+INFO     scrapy.crawler:crawler.py:266 Overridden settings:
+{'DOWNLOADER_CLIENT_TLS_VERBOSE_LOGGING': True,
+ 'DOWNLOAD_TIMEOUT': 30,
+ 'FEED_MODE': 'overwrite',
+ 'REMOTE_CONTROL_ENABLED': False,
+ 'TELNETCONSOLE_ENABLED': False}
+=========================== short test summary info ============================
+FAILED tests/test_downloader_handler_aiohttp.py::TestRealWebsite::test_download
+FAILED tests/test_downloader_handler_aiohttp.py::TestRealWebsite::test_download_with_spider
+FAILED tests/test_downloader_handler_aiohttp.py::TestRealWebsite::test_verify_certs
+FAILED tests/test_downloader_handler_aiohttp.py::TestRealWebsite::test_tls_logging[True]
+FAILED tests/test_downloader_handler_aiohttp.py::TestRealWebsite::test_tls_logging[False]
+FAILED tests/test_downloader_handler_twisted_http11.py::TestRealWebsite::test_download
+FAILED tests/test_downloader_handler_twisted_http11.py::TestRealWebsite::test_download_with_spider
+FAILED tests/test_downloader_handler_twisted_http11.py::TestRealWebsite::test_verify_certs
+FAILED tests/test_downloader_handler_twisted_http11.py::TestRealWebsite::test_tls_logging[True]
+FAILED tests/test_downloader_handler_twisted_http11.py::TestRealWebsite::test_tls_logging[False]
+ERROR tests/test_downloader_handler_aiohttp.py::TestMitmProxy::test_proxy[HTTP dest-http]
+ERROR tests/test_downloader_handler_aiohttp.py::TestMitmProxy::test_proxy[HTTP dest-https]
+ERROR tests/test_downloader_handler_aiohttp.py::TestMitmProxy::test_proxy[HTTP dest-socks5]
+ERROR tests/test_downloader_handler_aiohttp.py::TestMitmProxy::test_proxy[HTTPS dest-http]
+ERROR tests/test_downloader_handler_aiohttp.py::TestMitmProxy::test_proxy[HTTPS dest-https]
+ERROR tests/test_downloader_handler_aiohttp.py::TestMitmProxy::test_proxy[HTTPS dest-socks5]
+ERROR tests/test_downloader_handler_aiohttp.py::TestMitmProxy::test_proxy_auth_error[HTTP dest-http]
+ERROR tests/test_downloader_handler_aiohttp.py::TestMitmProxy::test_proxy_auth_error[HTTP dest-https]
+ERROR tests/test_downloader_handler_aiohttp.py::TestMitmProxy::test_proxy_auth_error[HTTP dest-socks5]
+ERROR tests/test_downloader_handler_aiohttp.py::TestMitmProxy::test_proxy_auth_error[HTTPS dest-http]
+ERROR tests/test_downloader_handler_aiohttp.py::TestMitmProxy::test_proxy_auth_error[HTTPS dest-https]
+ERROR tests/test_downloader_handler_aiohttp.py::TestMitmProxy::test_proxy_auth_error[HTTPS dest-socks5]
+ERROR tests/test_downloader_handler_aiohttp.py::TestMitmProxy::test_proxy_dont_leak_auth_header[HTTP dest-http]
+ERROR tests/test_downloader_handler_aiohttp.py::TestMitmProxy::test_proxy_dont_leak_auth_header[HTTP dest-https]
+ERROR tests/test_downloader_handler_aiohttp.py::TestMitmProxy::test_proxy_dont_leak_auth_header[HTTP dest-socks5]
+ERROR tests/test_downloader_handler_aiohttp.py::TestMitmProxy::test_proxy_dont_leak_auth_header[HTTPS dest-http]
+ERROR tests/test_downloader_handler_aiohttp.py::TestMitmProxy::test_proxy_dont_leak_auth_header[HTTPS dest-https]
+ERROR tests/test_downloader_handler_aiohttp.py::TestMitmProxy::test_proxy_dont_leak_auth_header[HTTPS dest-socks5]
+ERROR tests/test_downloader_handler_aiohttp.py::TestMitmProxy::test_proxy_redirect[HTTP dest-http]
+ERROR tests/test_downloader_handler_aiohttp.py::TestMitmProxy::test_proxy_redirect[HTTP dest-https]
+ERROR tests/test_downloader_handler_aiohttp.py::TestMitmProxy::test_proxy_redirect[HTTP dest-socks5]
+ERROR tests/test_downloader_handler_aiohttp.py::TestMitmProxy::test_proxy_redirect[HTTPS dest-http]
+ERROR tests/test_downloader_handler_aiohttp.py::TestMitmProxy::test_proxy_redirect[HTTPS dest-https]
+ERROR tests/test_downloader_handler_aiohttp.py::TestMitmProxy::test_proxy_redirect[HTTPS dest-socks5]
+ERROR tests/test_downloader_handler_aiohttp.py::TestMitmProxy::test_proxy_headers[HTTP dest-http]
+ERROR tests/test_downloader_handler_aiohttp.py::TestMitmProxy::test_proxy_headers[HTTP dest-https]
+ERROR tests/test_downloader_handler_aiohttp.py::TestMitmProxy::test_proxy_headers[HTTPS dest-http]
+ERROR tests/test_downloader_handler_aiohttp.py::TestMitmProxy::test_proxy_headers[HTTPS dest-https]
+ERROR tests/test_downloader_handler_aiohttp.py::TestMitmProxy::test_proxy_ipv6_destination[HTTP dest-http]
+ERROR tests/test_downloader_handler_aiohttp.py::TestMitmProxy::test_proxy_ipv6_destination[HTTP dest-https]
+ERROR tests/test_downloader_handler_aiohttp.py::TestMitmProxy::test_proxy_ipv6_destination[HTTP dest-socks5]
+ERROR tests/test_downloader_handler_aiohttp.py::TestMitmProxy::test_proxy_ipv6_destination[HTTPS dest-http]
+ERROR tests/test_downloader_handler_aiohttp.py::TestMitmProxy::test_proxy_ipv6_destination[HTTPS dest-https]
+ERROR tests/test_downloader_handler_aiohttp.py::TestMitmProxy::test_proxy_ipv6_destination[HTTPS dest-socks5]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxy::test_proxy[HTTP dest-http]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxy::test_proxy[HTTP dest-https]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxy::test_proxy[HTTP dest-socks5]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxy::test_proxy[HTTPS dest-http]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxy::test_proxy[HTTPS dest-https]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxy::test_proxy[HTTPS dest-socks5]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxy::test_proxy_auth_error[HTTP dest-http]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxy::test_proxy_auth_error[HTTP dest-https]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxy::test_proxy_auth_error[HTTP dest-socks5]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxy::test_proxy_auth_error[HTTPS dest-http]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxy::test_proxy_auth_error[HTTPS dest-https]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxy::test_proxy_auth_error[HTTPS dest-socks5]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxy::test_proxy_dont_leak_auth_header[HTTP dest-http]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxy::test_proxy_dont_leak_auth_header[HTTP dest-https]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxy::test_proxy_dont_leak_auth_header[HTTP dest-socks5]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxy::test_proxy_dont_leak_auth_header[HTTPS dest-http]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxy::test_proxy_dont_leak_auth_header[HTTPS dest-https]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxy::test_proxy_dont_leak_auth_header[HTTPS dest-socks5]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxy::test_proxy_redirect[HTTP dest-http]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxy::test_proxy_redirect[HTTP dest-https]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxy::test_proxy_redirect[HTTP dest-socks5]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxy::test_proxy_redirect[HTTPS dest-http]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxy::test_proxy_redirect[HTTPS dest-https]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxy::test_proxy_redirect[HTTPS dest-socks5]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxy::test_proxy_headers[HTTP dest-http]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxy::test_proxy_headers[HTTP dest-https]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxy::test_proxy_headers[HTTPS dest-http]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxy::test_proxy_headers[HTTPS dest-https]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxy::test_proxy_ipv6_destination[HTTP dest-http]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxy::test_proxy_ipv6_destination[HTTP dest-https]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxy::test_proxy_ipv6_destination[HTTP dest-socks5]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxy::test_proxy_ipv6_destination[HTTPS dest-http]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxy::test_proxy_ipv6_destination[HTTPS dest-https]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxy::test_proxy_ipv6_destination[HTTPS dest-socks5]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxyIPv6::test_proxy[HTTP dest-http]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxyIPv6::test_proxy[HTTP dest-https]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxyIPv6::test_proxy[HTTP dest-socks5]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxyIPv6::test_proxy[HTTPS dest-http]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxyIPv6::test_proxy[HTTPS dest-https]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxyIPv6::test_proxy[HTTPS dest-socks5]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxyIPv6::test_proxy_auth_error[HTTP dest-http]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxyIPv6::test_proxy_auth_error[HTTP dest-https]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxyIPv6::test_proxy_auth_error[HTTP dest-socks5]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxyIPv6::test_proxy_auth_error[HTTPS dest-http]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxyIPv6::test_proxy_auth_error[HTTPS dest-https]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxyIPv6::test_proxy_auth_error[HTTPS dest-socks5]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxyIPv6::test_proxy_dont_leak_auth_header[HTTP dest-http]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxyIPv6::test_proxy_dont_leak_auth_header[HTTP dest-https]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxyIPv6::test_proxy_dont_leak_auth_header[HTTP dest-socks5]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxyIPv6::test_proxy_dont_leak_auth_header[HTTPS dest-http]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxyIPv6::test_proxy_dont_leak_auth_header[HTTPS dest-https]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxyIPv6::test_proxy_dont_leak_auth_header[HTTPS dest-socks5]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxyIPv6::test_proxy_redirect[HTTP dest-http]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxyIPv6::test_proxy_redirect[HTTP dest-https]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxyIPv6::test_proxy_redirect[HTTP dest-socks5]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxyIPv6::test_proxy_redirect[HTTPS dest-http]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxyIPv6::test_proxy_redirect[HTTPS dest-https]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxyIPv6::test_proxy_redirect[HTTPS dest-socks5]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxyIPv6::test_proxy_headers[HTTP dest-http]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxyIPv6::test_proxy_headers[HTTP dest-https]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxyIPv6::test_proxy_headers[HTTPS dest-http]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxyIPv6::test_proxy_headers[HTTPS dest-https]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxyIPv6::test_proxy_ipv6_destination[HTTP dest-http]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxyIPv6::test_proxy_ipv6_destination[HTTP dest-https]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxyIPv6::test_proxy_ipv6_destination[HTTP dest-socks5]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxyIPv6::test_proxy_ipv6_destination[HTTPS dest-http]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxyIPv6::test_proxy_ipv6_destination[HTTPS dest-https]
+ERROR tests/test_downloader_handler_twisted_http11.py::TestMitmProxyIPv6::test_proxy_ipv6_destination[HTTPS dest-socks5]
+10 failed, 6322 passed, 525 skipped, 88 xfailed, 102 errors, 20 rerun in 1487.47s (0:24:47)

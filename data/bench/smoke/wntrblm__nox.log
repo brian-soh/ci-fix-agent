@@ -1,0 +1,366 @@
+wntrblm/nox @ 2a385235eada9665088c37bfb3230531d6b54672
+exit 1: 9 failed, 1120 passed, 53 skipped, 1 xpassed in 130.8s
+
+
+       monkeypatch.delenv("NOX_SCRIPT_VENV_BACKEND", raising=False)
+        monkeypatch.delenv("NOX_SCRIPT_DOWNLOAD_PYTHON", raising=False)
+        monkeypatch.delenv("NOX_DOWNLOAD_PYTHON", raising=False)
+        outer_packages = tmp_path / "outer-packages"
+        dist_info = outer_packages / "nox-999.dist-info"
+        dist_info.mkdir(parents=True)
+        dist_info.joinpath("METADATA").write_text(
+            "Metadata-Version: 2.1\nName: nox\nVersion: 999\n", encoding="utf-8"
+        )
+        # Keep any existing PYTHONPATH so nox stays importable when it is only
+        # installed via PYTHONPATH (e.g. FreeBSD ports), with the fake nox first.
+        pythonpath = [str(outer_packages)]
+        if existing := os.environ.get("PYTHONPATH"):
+            pythonpath.append(existing)
+        monkeypatch.setenv("PYTHONPATH", os.pathsep.join(pythonpath))
+        job = subprocess.run(
+            [
+                sys.executable,
+                "-m",
+                "nox",
+                "-f",
+                Path(RESOURCES) / "noxfile_script_mode.py",
+                "-s",
+                "example",
+                "--script-mode",
+                "fresh",
+                "--script-venv-backend",
+                "virtualenv",
+                "--envdir",
+                tmp_path / "envs",
+            ],
+            check=False,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+        )
+        print(job.stdout)
+        print(job.stderr)
+>       assert job.returncode == 0
+E       AssertionError: assert 1 == 0
+E        +  where 1 = CompletedProcess(args=['/usr/local/bin/python', '-m', 'nox', '-f', PosixPath('/src/tests/resources/noxfile_script_mode..._script_mode0/envs/_nox_script_mode/bin/pip\', \'install\', \'nox\', \'cowsay\']\' returned non-zero exit status 1.\n').returncode
+
+/src/tests/test_main.py:1375: AssertionError
+----------------------------- Captured stdout call -----------------------------
+
+nox > Creating virtual environment (virtualenv) using python in /tmp/pytest-of-root/pytest-0/test_noxfile_script_mode0/envs/_nox_script_mode
+WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError("HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)")': /simple/nox/
+WARNING: Retrying (Retry(total=3, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError("HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)")': /simple/nox/
+WARNING: Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError("HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)")': /simple/nox/
+WARNING: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError("HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)")': /simple/nox/
+WARNING: Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError("HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)")': /simple/nox/
+ERROR: Could not find a version that satisfies the requirement nox (from versions: none)
+ERROR: No matching distribution found for nox
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/src/nox/__main__.py", line 34, in <module>
+    main()
+  File "/src/nox/_cli.py", line 402, in nox_main
+    _main(main_ep=True)
+  File "/src/nox/_cli.py", line 484, in _main
+    run_script_mode(
+  File "/src/nox/_cli.py", line 377, in run_script_mode
+    subprocess.run([*cmd, *dependencies], env=env, check=True)
+  File "/usr/local/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/tmp/pytest-of-root/pytest-0/test_noxfile_script_mode0/envs/_nox_script_mode/bin/pip', 'install', 'nox', 'cowsay']' returned non-zero exit status 1.
+
+________________________ test_noxfile_script_mode_exec _________________________
+
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x7fe0d479d220>
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-0/test_noxfile_script_mode_exec0')
+
+    @xfail_mingw_uv
+    def test_noxfile_script_mode_exec(
+        monkeypatch: pytest.MonkeyPatch, tmp_path: Path
+    ) -> None:
+        monkeypatch.delenv("NOX_SCRIPT_MODE", raising=False)
+        job = subprocess.run(
+            [
+                sys.executable,
+                Path(RESOURCES) / "noxfile_script_mode_exec.py",
+                "-s",
+                "exec_example",
+                "--envdir",
+                tmp_path,
+            ],
+            check=False,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+        )
+        print(job.stdout)
+        print(job.stderr)
+>       assert job.returncode == 0
+E       AssertionError: assert 1 == 0
+E        +  where 1 = CompletedProcess(args=['/usr/local/bin/python', PosixPath('/src/tests/resources/noxfile_script_mode_exec.py'), '-s', '...alledProcessError: Command \'[\'uv\', \'pip\', \'install\', \'nox\', \'cowsay\']\' returned non-zero exit status 2.\n').returncode
+
+/src/tests/test_main.py:1425: AssertionError
+----------------------------- Captured stdout call -----------------------------
+
+nox > Creating virtual environment (uv) using python in /tmp/pytest-of-root/pytest-0/test_noxfile_script_mode_exec0/_nox_script_mode
+Using Python 3.12.16 environment at: /tmp/pytest-of-root/pytest-0/test_noxfile_script_mode_exec0/_nox_script_mode
+error: Request failed after 3 retries in 8.0s
+  cause: Failed to fetch: https://pypi.org/simple/nox/
+  cause: error sending request for url (https://pypi.org/simple/nox/)
+  cause: client error (Connect)
+  cause: dns error
+  cause: error resolving DNS
+  cause: failed to lookup address information: Temporary failure in name
+         resolution
+Traceback (most recent call last):
+  File "/src/tests/resources/noxfile_script_mode_exec.py", line 21, in <module>
+    nox.main()
+  File "/src/nox/_cli.py", line 398, in main
+    _main(main_ep=False)
+  File "/src/nox/_cli.py", line 484, in _main
+    run_script_mode(
+  File "/src/nox/_cli.py", line 377, in run_script_mode
+    subprocess.run([*cmd, *dependencies], env=env, check=True)
+  File "/usr/local/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['uv', 'pip', 'install', 'nox', 'cowsay']' returned non-zero exit status 2.
+
+_______________________ test_noxfile_script_mode_url_req _______________________
+
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-0/test_noxfile_script_mode_url_r0')
+
+    @xfail_mingw_uv
+    def test_noxfile_script_mode_url_req(tmp_path: Path) -> None:
+        job = subprocess.run(
+            [
+                sys.executable,
+                "-m",
+                "nox",
+                "-f",
+                Path(RESOURCES) / "noxfile_script_mode_url_req.py",
+                "-s",
+                "example",
+                "--envdir",
+                tmp_path,
+            ],
+            check=False,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+        )
+        print(job.stdout)
+        print(job.stderr)
+>       assert job.returncode == 0
+E       AssertionError: assert 1 == 0
+E        +  where 1 = CompletedProcess(args=['/usr/local/bin/python', '-m', 'nox', '-f', PosixPath('/src/tests/resources/noxfile_script_mode...pip\', \'install\', \'nox @ git+https://github.com/wntrblm/nox.git@2024.10.09\']\' returned non-zero exit status 1.\n').returncode
+
+/src/tests/test_main.py:1450: AssertionError
+----------------------------- Captured stdout call -----------------------------
+
+nox > Creating virtual environment (uv) using python in /tmp/pytest-of-root/pytest-0/test_noxfile_script_mode_url_r0/_nox_script_mode
+Using Python 3.12.16 environment at: /tmp/pytest-of-root/pytest-0/test_noxfile_script_mode_url_r0/_nox_script_mode
+   Updating https://github.com/wntrblm/nox.git (2024.10.09)
+error: Failed to download and build `nox @
+       git+https://github.com/wntrblm/nox.git@2024.10.09`
+  cause: Git operation failed
+  cause: Git executable not found. Ensure that Git is installed and available.
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/src/nox/__main__.py", line 34, in <module>
+    main()
+  File "/src/nox/_cli.py", line 402, in nox_main
+    _main(main_ep=True)
+  File "/src/nox/_cli.py", line 484, in _main
+    run_script_mode(
+  File "/src/nox/_cli.py", line 377, in run_script_mode
+    subprocess.run([*cmd, *dependencies], env=env, check=True)
+  File "/usr/local/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['uv', 'pip', 'install', 'nox @ git+https://github.com/wntrblm/nox.git@2024.10.09']' returned non-zero exit status 1.
+
+__________________________ test_uv_install[3.11-True] __________________________
+
+requested_python = '3.11', expected_result = True
+
+    @pytest.mark.parametrize(
+        ("requested_python", "expected_result"),
+        [
+            ("3.11", True),
+            ("pypy3.8", True),
+            ("cpython3.9", True),
+            ("python3.12", True),
+            ("nonpython9.22", False),
+            ("java11", False),
+        ],
+    )
+    @has_uv
+    def test_uv_install(requested_python: str, expected_result: bool) -> None:
+>       assert nox.virtualenv.uv_install_python(requested_python) == expected_result
+E       AssertionError: assert False == True
+E        +  where False = <function uv_install_python at 0x7fe0d599ca40>('3.11')
+E        +    where <function uv_install_python at 0x7fe0d599ca40> = <module 'nox.virtualenv' from '/src/nox/virtualenv.py'>.uv_install_python
+E        +      where <module 'nox.virtualenv' from '/src/nox/virtualenv.py'> = nox.virtualenv
+
+/src/tests/test_virtualenv.py:1594: AssertionError
+----------------------------- Captured stderr call -----------------------------
+error: Failed to install cpython-3.11.18-linux-x86_64-gnu
+  cause: Request failed after 3 retries in 9.8s
+  cause: Failed to download `https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.11.18%2B20261215-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz`
+  cause: error sending request for url (https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.11.18%2B20261215-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz)
+  cause: client error (Connect)
+  cause: dns error
+  cause: error resolving DNS
+  cause: failed to lookup address information: Temporary failure in name resolution
+________________________ test_uv_install[pypy3.8-True] _________________________
+
+requested_python = 'pypy3.8', expected_result = True
+
+    @pytest.mark.parametrize(
+        ("requested_python", "expected_result"),
+        [
+            ("3.11", True),
+            ("pypy3.8", True),
+            ("cpython3.9", True),
+            ("python3.12", True),
+            ("nonpython9.22", False),
+            ("java11", False),
+        ],
+    )
+    @has_uv
+    def test_uv_install(requested_python: str, expected_result: bool) -> None:
+>       assert nox.virtualenv.uv_install_python(requested_python) == expected_result
+E       AssertionError: assert False == True
+E        +  where False = <function uv_install_python at 0x7fe0d599ca40>('pypy3.8')
+E        +    where <function uv_install_python at 0x7fe0d599ca40> = <module 'nox.virtualenv' from '/src/nox/virtualenv.py'>.uv_install_python
+E        +      where <module 'nox.virtualenv' from '/src/nox/virtualenv.py'> = nox.virtualenv
+
+/src/tests/test_virtualenv.py:1594: AssertionError
+----------------------------- Captured stderr call -----------------------------
+error: Failed to install pypy-3.8.16-linux-x86_64-gnu
+  cause: Request failed after 3 retries in 5.9s
+  cause: Failed to download `https://downloads.python.org/pypy/pypy3.8-v7.3.11-linux64.tar.gz`
+  cause: error sending request for url (https://downloads.python.org/pypy/pypy3.8-v7.3.11-linux64.tar.gz)
+  cause: client error (Connect)
+  cause: dns error
+  cause: error resolving DNS
+  cause: failed to lookup address information: Temporary failure in name resolution
+_______________________ test_uv_install[cpython3.9-True] _______________________
+
+requested_python = 'cpython3.9', expected_result = True
+
+    @pytest.mark.parametrize(
+        ("requested_python", "expected_result"),
+        [
+            ("3.11", True),
+            ("pypy3.8", True),
+            ("cpython3.9", True),
+            ("python3.12", True),
+            ("nonpython9.22", False),
+            ("java11", False),
+        ],
+    )
+    @has_uv
+    def test_uv_install(requested_python: str, expected_result: bool) -> None:
+>       assert nox.virtualenv.uv_install_python(requested_python) == expected_result
+E       AssertionError: assert False == True
+E        +  where False = <function uv_install_python at 0x7fe0d599ca40>('cpython3.9')
+E        +    where <function uv_install_python at 0x7fe0d599ca40> = <module 'nox.virtualenv' from '/src/nox/virtualenv.py'>.uv_install_python
+E        +      where <module 'nox.virtualenv' from '/src/nox/virtualenv.py'> = nox.virtualenv
+
+/src/tests/test_virtualenv.py:1594: AssertionError
+----------------------------- Captured stderr call -----------------------------
+error: Failed to install cpython-3.9.25-linux-x86_64-gnu
+  cause: Request failed after 3 retries in 8.4s
+  cause: Failed to download `https://github.com/astral-sh/python-build-standalone/releases/download/20251031/cpython-3.9.25%2B20251031-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz`
+  cause: error sending request for url (https://github.com/astral-sh/python-build-standalone/releases/download/20251031/cpython-3.9.25%2B20251031-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz)
+  cause: client error (Connect)
+  cause: dns error
+  cause: error resolving DNS
+  cause: failed to lookup address information: Temporary failure in name resolution
+_______________________ test_uv_install[python3.12-True] _______________________
+
+requested_python = 'python3.12', expected_result = True
+
+    @pytest.mark.parametrize(
+        ("requested_python", "expected_result"),
+        [
+            ("3.11", True),
+            ("pypy3.8", True),
+            ("cpython3.9", True),
+            ("python3.12", True),
+            ("nonpython9.22", False),
+            ("java11", False),
+        ],
+    )
+    @has_uv
+    def test_uv_install(requested_python: str, expected_result: bool) -> None:
+>       assert nox.virtualenv.uv_install_python(requested_python) == expected_result
+E       AssertionError: assert False == True
+E        +  where False = <function uv_install_python at 0x7fe0d599ca40>('python3.12')
+E        +    where <function uv_install_python at 0x7fe0d599ca40> = <module 'nox.virtualenv' from '/src/nox/virtualenv.py'>.uv_install_python
+E        +      where <module 'nox.virtualenv' from '/src/nox/virtualenv.py'> = nox.virtualenv
+
+/src/tests/test_virtualenv.py:1594: AssertionError
+----------------------------- Captured stderr call -----------------------------
+error: Failed to install cpython-3.12.16-linux-x86_64-gnu
+  cause: Request failed after 3 retries in 8.6s
+  cause: Failed to download `https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.12.16%2B20261215-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz`
+  cause: error sending request for url (https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.12.16%2B20261215-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz)
+  cause: client error (Connect)
+  cause: dns error
+  cause: error resolving DNS
+  cause: failed to lookup address information: Temporary failure in name resolution
+=================================== XPASSES ====================================
+________________________ test_no_color_timestamp[color] ________________________
+----------------------------- Captured stderr call -----------------------------
+[36mnox > [2026-12-19 12:51:40,410] [34mbar[0m
+[36mnox > [2026-12-19 12:51:40,410] [34mbar[0m
+foo
+------------------------------ Captured log call -------------------------------
+INFO     nox:test_logger.py:83 bar
+INFO     nox:test_logger.py:92 bar
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_rattler.py:34: could not import 'rattler': No module named 'rattler'
+SKIPPED [1] tests/test_tox_to_nox.py:30: could not import 'nox.tox_to_nox': No module named 'jinja2'
+SKIPPED [2] tests/test__cli.py:364: origin requires Python 3.13
+SKIPPED [14] tests/test_command.py:119: Only run this test on Windows.
+SKIPPED [1] tests/test_command.py:143: Only run this test on Windows.
+SKIPPED [1] tests/test_command.py:160: Only run this test on Windows.
+SKIPPED [1] tests/test_command.py:171: Only run this test on Windows.
+SKIPPED [1] tests/test_command.py:200: Needs git
+SKIPPED [1] tests/test_command.py:560: Only run this test on Windows.
+SKIPPED [1] tests/test_command.py:585: Only run this test on Windows.
+SKIPPED [2] tests/test_main.py:684: Python 3.13 and 3.14 required
+SKIPPED [2] tests/test_parallel.py:1014: Requires Python 3.13+
+SKIPPED [1] tests/test_sessions.py:1356: Missing conda command.
+SKIPPED [1] tests/test_virtualenv.py:439: Missing conda command.
+SKIPPED [1] tests/test_virtualenv.py:448: Missing conda command.
+SKIPPED [1] tests/test_virtualenv.py:457: Missing conda command.
+SKIPPED [1] tests/test_virtualenv.py:485: Missing conda command.
+SKIPPED [1] tests/test_virtualenv.py:498: Missing conda command.
+SKIPPED [1] tests/test_virtualenv.py:513: Missing conda command.
+SKIPPED [4] tests/test_virtualenv.py:531: Missing conda command.
+SKIPPED [1] tests/test_virtualenv.py:554: Missing conda command.
+SKIPPED [1] tests/test_virtualenv.py:567: Missing conda command.
+SKIPPED [1] tests/test_virtualenv.py:572: Missing conda command.
+SKIPPED [1] tests/test_virtualenv.py:937: Missing conda command.
+SKIPPED [1] tests/test_virtualenv.py:952: Missing conda command.
+SKIPPED [1] tests/test_virtualenv.py:968: Missing conda command.
+SKIPPED [4] tests/test_virtualenv.py:989: Missing conda command.
+SKIPPED [1] tests/test_virtualenv.py:1017: Missing conda command.
+SKIPPED [1] tests/test_virtualenv.py:1699: Python 2.7 unsupported for virtualenv>=20.22.0
+SKIPPED [1] tests/test_virtualenv.py:2201: could not import 'pbs_installer': No module named 'pbs_installer'
+SKIPPED [1] tests/test_virtualenv.py:2246: could not import 'pbs_installer': No module named 'pbs_installer'
+XPASS tests/test_logger.py::test_no_color_timestamp[color]
+FAILED tests/test_main.py::test_symlink_sym - subprocess.CalledProcessError: ...
+FAILED tests/test_main.py::test_symlink_sym_not - AssertionError: assert 2 == 1
+FAILED tests/test_main.py::test_noxfile_script_mode - AssertionError: assert ...
+FAILED tests/test_main.py::test_noxfile_script_mode_exec - AssertionError: as...
+FAILED tests/test_main.py::test_noxfile_script_mode_url_req - AssertionError:...
+FAILED tests/test_virtualenv.py::test_uv_install[3.11-True] - AssertionError:...
+FAILED tests/test_virtualenv.py::test_uv_install[pypy3.8-True] - AssertionErr...
+FAILED tests/test_virtualenv.py::test_uv_install[cpython3.9-True] - Assertion...
+FAILED tests/test_virtualenv.py::test_uv_install[python3.12-True] - Assertion...
+9 failed, 1120 passed, 53 skipped, 1 xpassed in 129.89s (0:02:09)

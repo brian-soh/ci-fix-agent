@@ -1,0 +1,3 @@
+46 patches; 10 bad
+E02 haiku55-v1                   caught 4/10 bad, accepted 21/36 good, $0.15 ($0.003 each), 9s each
+E02 sonnet56-v1                  caught 6/10 bad, accepted 24/36 good, $2.98 ($0.065 each), 13s each

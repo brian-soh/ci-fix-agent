@@ -1,0 +1,168 @@
+jupyter-server/jupyter_server @ db93ba3c9272b81655b5a70b42e29035a68d5fc6
+exit 1: 23 failed, 1145 passed, 34 skipped, 4 xpassed in 327.2s
+
+
+ 'implementation': 'ipython', 'implementation_version': '9.19.1', 'language_info': {'name': 'python', 'version': '3.12.16', 'mimetype': 'text/x-python', 'codemirror_mode': {'name': 'ipython', 'version': 3}, 'pygments_lexer': 'ipython3', 'nbconvert_exporter': 'python', 'file_extension': '.py'}, 'banner': "Python 3.12.16 (main, Dec 19 2026, 03:02:40) [GCC 14.2.0]\nType 'copyright', 'credits' or 'license' for more information\nIPython 9.19.1 -- An enhanced Interactive Python. Type '?' for help.\nTip: Use `ipython --help-all | less` to view all the IPython configuration options.\n", 'help_links': [{'text': 'Python Reference', 'url': 'https://docs.python.org/3.12'}, {'text': 'IPython Reference', 'url': 'https://ipython.readthedocs.io/en/stable/'}, {'text': 'NumPy Reference', 'url': 'https://docs.scipy.org/doc/numpy/reference/'}, {'text': 'SciPy Reference', 'url': 'https://docs.scipy.org/doc/scipy/reference/'}, {'text': 'Matplotlib Reference', 'url': 'https://matplotlib.org/contents.html'}, {'text': 'SymPy Reference', 'url': 'http://docs.sympy.org/latest/index.html'}, {'text': 'pandas Reference', 'url': 'https://pandas.pydata.org/pandas-docs/stable/'}], 'supported_features': ['kernel subshells', 'debugger']}
+[32mINFO    [0m ServerApp:channels.py:702 Adapting from protocol version 5.3 (kernel e1d0cee1-378c-406a-ab79-e39d1a2fe4fb) to 5.4 (client).
+[35mDEBUG   [0m ServerApp:log.py:111 101 GET /a%40b/api/kernels/e1d0cee1-378c-406a-ab79-e39d1a2fe4fb/channels (7aff6a3710b84e73829da05ca27be34f@127.0.0.1) 1120.37ms
+[35mDEBUG   [0m ServerApp:websocket.py:146 Opening websocket /a%40b/api/kernels/e1d0cee1-378c-406a-ab79-e39d1a2fe4fb/channels
+[32mINFO    [0m ServerApp:websocket.py:74 Connecting to kernel e1d0cee1-378c-406a-ab79-e39d1a2fe4fb.
+[35mDEBUG   [0m ServerApp:kernelmanager.py:412 Getting buffer for e1d0cee1-378c-406a-ab79-e39d1a2fe4fb
+[35mDEBUG   [0m ServerApp:connect.py:696 Connecting to: tcp://127.0.0.1:39297
+[35mDEBUG   [0m ServerApp:connect.py:696 Connecting to: tcp://127.0.0.1:58105
+[35mDEBUG   [0m ServerApp:connect.py:696 Connecting to: tcp://127.0.0.1:45787
+[35mDEBUG   [0m ServerApp:connect.py:696 Connecting to: tcp://127.0.0.1:38997
+[35mDEBUG   [0m ServerApp:connect.py:696 Connecting to: tcp://127.0.0.1:58105
+[35mDEBUG   [0m ServerApp:connect.py:696 Connecting to: tcp://127.0.0.1:45787
+[35mDEBUG   [0m ServerApp:channels.py:197 Nudge: e1d0cee1-378c-406a-ab79-e39d1a2fe4fb execution_state=idle
+[35mDEBUG   [0m ServerApp:kernelmanager.py:649 activity on e1d0cee1-378c-406a-ab79-e39d1a2fe4fb: status (idle)
+[35mDEBUG   [0m ServerApp:channels.py:290 Nudge: attempt 1 on kernel e1d0cee1-378c-406a-ab79-e39d1a2fe4fb
+[35mDEBUG   [0m ServerApp:channels.py:247 Nudge: IOPub received: e1d0cee1-378c-406a-ab79-e39d1a2fe4fb
+[35mDEBUG   [0m ServerApp:channels.py:250 Nudge: resolving iopub future: e1d0cee1-378c-406a-ab79-e39d1a2fe4fb
+[35mDEBUG   [0m ServerApp:kernelmanager.py:649 activity on e1d0cee1-378c-406a-ab79-e39d1a2fe4fb: status (idle)
+[35mDEBUG   [0m ServerApp:channels.py:233 Nudge: shell info reply received: e1d0cee1-378c-406a-ab79-e39d1a2fe4fb
+[35mDEBUG   [0m ServerApp:channels.py:235 Nudge: resolving shell future: e1d0cee1-378c-406a-ab79-e39d1a2fe4fb
+[35mDEBUG   [0m ServerApp:channels.py:240 Nudge: control info reply received: e1d0cee1-378c-406a-ab79-e39d1a2fe4fb
+[35mDEBUG   [0m ServerApp:kernelmanager.py:649 activity on e1d0cee1-378c-406a-ab79-e39d1a2fe4fb: status (idle)
+[35mDEBUG   [0m ServerApp:kernelmanager.py:649 activity on e1d0cee1-378c-406a-ab79-e39d1a2fe4fb: status (idle)
+[35mDEBUG   [0m ServerApp:kernelmanager.py:649 activity on e1d0cee1-378c-406a-ab79-e39d1a2fe4fb: status (idle)
+[35mDEBUG   [0m ServerApp:identity.py:499 Accepting token-authenticated request from 127.0.0.1
+[35mDEBUG   [0m ServerApp:identity.py:530 Generating new user for token-authenticated request: 031d4f0e0e2448328bd5cc50019a9595
+[35mDEBUG   [0m ServerApp:log.py:111 200 GET /a%40b/api/kernels/e1d0cee1-378c-406a-ab79-e39d1a2fe4fb (031d4f0e0e2448328bd5cc50019a9595@127.0.0.1) 0.82ms
+[35mDEBUG   [0m ServerApp:identity.py:499 Accepting token-authenticated request from 127.0.0.1
+[35mDEBUG   [0m ServerApp:identity.py:530 Generating new user for token-authenticated request: 61de02c7fb8348aca03a72d2b4b69e38
+[35mDEBUG   [0m ServerApp:test_api.py:48 DEBUG**** calling super().restart_kernel with newports=True
+[35mDEBUG   [0m ServerApp:kernelmanager.py:649 activity on e1d0cee1-378c-406a-ab79-e39d1a2fe4fb: status (idle)
+[35mDEBUG   [0m ServerApp:kernelmanager.py:656 activity on e1d0cee1-378c-406a-ab79-e39d1a2fe4fb: shutdown_reply
+[35mDEBUG   [0m ServerApp:kernelmanager.py:649 activity on e1d0cee1-378c-406a-ab79-e39d1a2fe4fb: status (idle)
+[35mDEBUG   [0m ServerApp:manager.py:531 Starting kernel: ['/usr/local/bin/python', '-m', 'ipykernel_launcher', '-f', '/tmp/pytest-of-root/pytest-0/test_restart_kernel_jp_server_3/runtime/kernel-e1d0cee1-378c-406a-ab79-e39d1a2fe4fb.json']
+[35mDEBUG   [0m ServerApp:connect.py:696 Connecting to: tcp://127.0.0.1:38251
+[32mINFO    [0m ServerApp:multikernelmanager.py:435 Kernel restarted: e1d0cee1-378c-406a-ab79-e39d1a2fe4fb
+[35mDEBUG   [0m ServerApp:connect.py:696 Connecting to: tcp://127.0.0.1:52191
+[35mDEBUG   [0m ServerApp:kernelmanager.py:614 Watching kernel activity: e1d0cee1-378c-406a-ab79-e39d1a2fe4fb
+[35mDEBUG   [0m ServerApp:connect.py:696 Connecting to: tcp://127.0.0.1:40573
+[35mDEBUG   [0m ServerApp:log.py:111 200 POST /a%40b/api/kernels/e1d0cee1-378c-406a-ab79-e39d1a2fe4fb/restart (61de02c7fb8348aca03a72d2b4b69e38@127.0.0.1) 124.09ms
+[33mWARNING [0m ServerApp:zmqstream.py:597 Got events for closed stream <zmq.eventloop.zmqstream.ZMQStream object at 0x7f4668f967b0>
+[33mWARNING [0m ServerApp:zmqstream.py:597 Got events for closed stream <zmq.eventloop.zmqstream.ZMQStream object at 0x7f4668f967b0>
+[35mDEBUG   [0m ServerApp:channels.py:453 Websocket closed e1d0cee1-378c-406a-ab79-e39d1a2fe4fb:017effe7-2580e65fb8c6501025b776d5
+[32mINFO    [0m ServerApp:kernelmanager.py:381 Starting buffering for e1d0cee1-378c-406a-ab79-e39d1a2fe4fb:017effe7-2580e65fb8c6501025b776d5
+[35mDEBUG   [0m ServerApp:kernelmanager.py:433 Clearing buffer for e1d0cee1-378c-406a-ab79-e39d1a2fe4fb
+[35mDEBUG   [0m ServerApp:identity.py:499 Accepting token-authenticated request from 127.0.0.1
+[35mDEBUG   [0m ServerApp:identity.py:530 Generating new user for token-authenticated request: 7999a1b34ac04342be2fff55e0d1ddc5
+[35mDEBUG   [0m ServerApp:log.py:111 200 GET /a%40b/api/kernels/e1d0cee1-378c-406a-ab79-e39d1a2fe4fb (7999a1b34ac04342be2fff55e0d1ddc5@127.0.0.1) 0.59ms
+[35mDEBUG   [0m ServerApp:identity.py:499 Accepting token-authenticated request from 127.0.0.1
+[35mDEBUG   [0m ServerApp:identity.py:530 Generating new user for token-authenticated request: 3c45fef19ec04c4e8eb6fb5b1a2b552d
+[33mWARNING [0m ServerApp:websocket.py:55 No session ID specified
+[32mINFO    [0m ServerApp:channels.py:702 Adapting from protocol version 5.3 (kernel e1d0cee1-378c-406a-ab79-e39d1a2fe4fb) to 5.4 (client).
+[35mDEBUG   [0m ServerApp:log.py:111 101 GET /a%40b/api/kernels/e1d0cee1-378c-406a-ab79-e39d1a2fe4fb/channels (3c45fef19ec04c4e8eb6fb5b1a2b552d@127.0.0.1) 1.14ms
+[35mDEBUG   [0m ServerApp:websocket.py:146 Opening websocket /a%40b/api/kernels/e1d0cee1-378c-406a-ab79-e39d1a2fe4fb/channels
+[32mINFO    [0m ServerApp:websocket.py:74 Connecting to kernel e1d0cee1-378c-406a-ab79-e39d1a2fe4fb.
+[35mDEBUG   [0m ServerApp:kernelmanager.py:412 Getting buffer for e1d0cee1-378c-406a-ab79-e39d1a2fe4fb
+[35mDEBUG   [0m ServerApp:kernelmanager.py:433 Clearing buffer for e1d0cee1-378c-406a-ab79-e39d1a2fe4fb
+[35mDEBUG   [0m ServerApp:connect.py:696 Connecting to: tcp://127.0.0.1:40573
+[35mDEBUG   [0m ServerApp:connect.py:696 Connecting to: tcp://127.0.0.1:52191
+[35mDEBUG   [0m ServerApp:connect.py:696 Connecting to: tcp://127.0.0.1:38251
+[35mDEBUG   [0m ServerApp:connect.py:696 Connecting to: tcp://127.0.0.1:53305
+[35mDEBUG   [0m ServerApp:connect.py:696 Connecting to: tcp://127.0.0.1:52191
+[35mDEBUG   [0m ServerApp:connect.py:696 Connecting to: tcp://127.0.0.1:38251
+[35mDEBUG   [0m ServerApp:channels.py:197 Nudge: e1d0cee1-378c-406a-ab79-e39d1a2fe4fb execution_state=idle
+[35mDEBUG   [0m ServerApp:channels.py:290 Nudge: attempt 1 on kernel e1d0cee1-378c-406a-ab79-e39d1a2fe4fb
+[35mDEBUG   [0m ServerApp:identity.py:499 Accepting token-authenticated request from 127.0.0.1
+[35mDEBUG   [0m ServerApp:identity.py:530 Generating new user for token-authenticated request: 418832361171498a9f634e83bf93a95e
+[35mDEBUG   [0m ServerApp:log.py:111 200 GET /a%40b/api/kernels/e1d0cee1-378c-406a-ab79-e39d1a2fe4fb (418832361171498a9f634e83bf93a95e@127.0.0.1) 0.45ms
+--------------------------- Captured stderr teardown ---------------------------
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/usr/local/lib/python3.12/site-packages/ipykernel_launcher.py", line 8, in <module>
+    from pathlib import Path
+  File "/usr/local/lib/python3.12/pathlib.py", line 8, in <module>
+    import fnmatch
+  File "/usr/local/lib/python3.12/fnmatch.py", line 14, in <module>
+    import re
+  File "/usr/local/lib/python3.12/re/__init__.py", line 124, in <module>
+    import enum
+  File "/usr/local/lib/python3.12/enum.py", line 4, in <module>
+    from operator import or_ as _or_
+  File "/usr/local/lib/python3.12/operator.py", line 414, in <module>
+    from _operator import *
+  File "<frozen importlib._bootstrap>", line 1357, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 417, in __enter__
+  File "<frozen importlib._bootstrap>", line 443, in _get_module_lock
+KeyboardInterrupt
+---------------------------- Captured log teardown -----------------------------
+[32mINFO    [0m ServerApp:serverapp.py:2931 Shutting down 1 extension
+[35mDEBUG   [0m ServerApp:manager.py:431 jupyter_server_terminals | extension app 'jupyter_server_terminals' stopping
+[35mDEBUG   [0m ServerApp:manager.py:433 jupyter_server_terminals | extension app 'jupyter_server_terminals' stopped
+[32mINFO    [0m ServerApp:serverapp.py:2920 Shutting down 1 kernel
+[35mDEBUG   [0m ServerApp:kernelmanager.py:433 Clearing buffer for e1d0cee1-378c-406a-ab79-e39d1a2fe4fb
+[32mINFO    [0m ServerApp:multikernelmanager.py:305 Kernel shutdown: e1d0cee1-378c-406a-ab79-e39d1a2fe4fb
+[35mDEBUG   [0m ServerApp:channels.py:453 Websocket closed e1d0cee1-378c-406a-ab79-e39d1a2fe4fb:0dd9ce87-0c68577cf33bd2f865154ea6
+===Flaky Test Report===
+
+test_connection[jp_server_config0] passed 1 out of the required 1 times. Success!
+test_connection[jp_server_config1] passed 1 out of the required 1 times. Success!
+test_connection[jp_server_config2] passed 1 out of the required 1 times. Success!
+test_execution_state passed 1 out of the required 1 times. Success!
+test_culling_config passed 1 out of the required 1 times. Success!
+test_culling passed 1 out of the required 1 times. Success!
+
+===End Flaky Test Report===
+============================= slowest 10 durations =============================
+13.22s call     tests/services/kernels/test_cull.py::test_cull_idle_disable
+12.12s call     tests/test_terminal.py::test_culling
+11.25s call     tests/services/kernels/test_cull.py::test_cull_connected[jp_server_config0]
+11.19s call     tests/services/kernels/test_cull.py::test_cull_connected[jp_server_config1]
+10.27s call     tests/services/kernels/test_execution_state.py::test_execution_state
+8.24s call     tests/services/kernels/test_cull.py::test_cull_idle[jp_server_config0]
+8.15s call     tests/services/kernels/test_cull.py::test_cull_idle[jp_server_config1]
+7.15s call     tests/services/kernels/test_connection.py::test_no_fd_leak_on_buffer_restore_with_port_change
+5.03s call     tests/test_terminal.py::test_terminal_create_with_cwd
+4.67s call     tests/services/kernels/test_connection.py::test_no_fd_leak_on_disconnect_with_orphaned_kernel_info_channel
+[36m[1m=========================== short test summary info ============================[0m
+[33mSKIPPED[0m [1] tests/nbconvert/test_handlers.py:59: Command 'pandoc' is not available
+[33mSKIPPED[0m [1] tests/nbconvert/test_handlers.py:88: Command 'pandoc' is not available
+[33mSKIPPED[0m [1] tests/nbconvert/test_handlers.py:101: Command 'pandoc' is not available
+[33mSKIPPED[0m [1] tests/nbconvert/test_handlers.py:115: Command 'pandoc' is not available
+[33mSKIPPED[0m [1] tests/nbconvert/test_handlers.py:128: Command 'pandoc' is not available
+[33mSKIPPED[0m [1] tests/nbconvert/test_handlers.py:147: Command 'pandoc' is not available
+[33mSKIPPED[0m [1] tests/nbconvert/test_handlers.py:185: Command 'pandoc' is not available
+[33mSKIPPED[0m [2] tests/nbconvert/test_handlers.py:197: Command 'pandoc' is not available
+[33mSKIPPED[0m [2] tests/nbconvert/test_handlers.py:213: Command 'pandoc' is not available
+[33mSKIPPED[0m [1] tests/services/contents/test_fileio.py:171: requires a local NFS mount
+[33mSKIPPED[0m [2] tests/services/contents/test_fileio.py:320: Windows UNC paths only
+[33mSKIPPED[0m [1] tests/services/contents/test_fileio.py:335: Windows only
+[33mSKIPPED[0m [2] tests/services/contents/test_manager.py:286: Can't test permissions as root
+[33mSKIPPED[0m [4] tests/services/contents/test_manager.py:1222: macOS only - st_birthtime test
+[33mSKIPPED[0m [4] tests/services/contents/test_manager.py:1382: Windows only - st_ctime is creation time
+[33mSKIPPED[0m [1] tests/test_terminal.py:160: Not yet working
+[33mSKIPPED[0m [1] tests/test_terminal.py:197: Not yet working
+[33mSKIPPED[0m [7] tests/conftest.py:44: Skipping this test because it's marked 'integration_test'. Run integration tests using the `--integration_tests` flag.
+[33mXPASS[0m tests/services/sessions/test_api.py::[1mtest_restart_kernel[jp_server_config0][0m - Flaky: the first websocket open can fail with tornado's 'fd N added twice' (a stale ZMQStream handler for a recycled fd), leaving the connection counter at 1. On Windows, close detection is also intermittently too slow after a port-changing kernel restart.
+[33mXPASS[0m tests/services/sessions/test_api.py::[1mtest_restart_kernel[jp_server_config1][0m - Flaky: the first websocket open can fail with tornado's 'fd N added twice' (a stale ZMQStream handler for a recycled fd), leaving the connection counter at 1. On Windows, close detection is also intermittently too slow after a port-changing kernel restart.
+[33mXPASS[0m tests/services/sessions/test_api.py::[1mtest_restart_kernel[jp_server_config2][0m - Flaky: the first websocket open can fail with tornado's 'fd N added twice' (a stale ZMQStream handler for a recycled fd), leaving the connection counter at 1. On Windows, close detection is also intermittently too slow after a port-changing kernel restart.
+[33mXPASS[0m tests/services/sessions/test_api.py::[1mtest_restart_kernel[jp_server_config3][0m - Flaky: the first websocket open can fail with tornado's 'fd N added twice' (a stale ZMQStream handler for a recycled fd), leaving the connection counter at 1. On Windows, close detection is also intermittently too slow after a port-changing kernel restart.
+[31mFAILED[0m tests/extension/test_launch.py::[1mtest_launch_instance[0m - assert False
+[31mFAILED[0m tests/extension/test_launch.py::[1mtest_base_url[0m - assert False
+[31mFAILED[0m tests/extension/test_launch.py::[1mtest_token_file[0m - assert False
+[31mFAILED[0m tests/services/contents/test_manager.py::[1mtest_created_timestamp[jp_contents_manager0][0m - assert datetime.datetime(2026, 12, 19, 12, 15, 38, 450491, tzinfo=datetime....
+[31mFAILED[0m tests/services/contents/test_manager.py::[1mtest_created_timestamp[jp_contents_manager1][0m - assert datetime.datetime(2026, 12, 19, 12, 15, 38, 480491, tzinfo=datetime....
+[31mFAILED[0m tests/services/kernels/test_connection.py::[1mtest_disconnect_resolves_orphaned_kernel_info_future[0m - TimeoutError
+[31mFAILED[0m tests/test_serverapp.py::[1mtest_urls[config1-http://localhost:9999/?token=<generated>-http://127.0.0.1:9999/?token=<generated>-http://localhost:9999/][0m - AssertionError: assert 'http://local...99/?token=...' == 'http://local...n=...
+[31mFAILED[0m tests/test_serverapp.py::[1mtest_urls[config2-http://1.1.1.1:8888/?token=<generated>-http://127.0.0.1:8888/?token=<generated>-http://1.1.1.1:8888/][0m - AssertionError: assert 'http://1.1.1...88/?token=...' == 'http://1.1.1...n=...
+[31mFAILED[0m tests/test_serverapp.py::[1mtest_urls[config3-https://localhost:8888/?token=<generated>-https://127.0.0.1:8888/?token=<generated>-https://localhost:8888/][0m - AssertionError: assert 'https://loca...88/?token=...' == 'https://loca...n=...
+[31mFAILED[0m tests/test_serverapp.py::[1mtest_urls[config4-http://test.org/?token=<generated>-http://127.0.0.1:9999/?token=<generated>-http://localhost:9999/][0m - AssertionError: assert 'http://test.org/?token=...' == 'http://test....n=<g...
+[31mFAILED[0m tests/test_serverapp.py::[1mtest_urls[config5-http://localhost:8888/test/?token=<generated>-http://127.0.0.1:8888/test/?token=<generated>-http://localhost:8888/][0m - AssertionError: assert 'http://local...st/?token=...' == 'http://local...n=...
+[31mFAILED[0m tests/test_serverapp.py::[1mtest_urls[config6-http+unix://%2Ftmp%2Fjp-test.sock/?token=<generated>-http+unix://%2Ftmp%2Fjp-test.sock/?token=<generated>-http+unix://%2Ftmp%2Fjp-test.sock/][0m - AssertionError: assert 'http+unix://...ck/?token=...' == 'http+unix://...n=...
+[31mFAILED[0m tests/test_serverapp.py::[1mtest_urls[config7-http+unix://%2Ftmp%2Fjp-test.sock/test/?token=<generated>-http+unix://%2Ftmp%2Fjp-test.sock/test/?token=<generated>-http+unix://%2Ftmp%2Fjp-test.sock/][0m - AssertionError: assert 'http+unix://...st/?token=...' == 'http+unix://...n=...
+[31mFAILED[0m tests/test_serverapp.py::[1mtest_urls[config8-http://localhost:8888/?token=<generated>-http://127.0.0.1:8888/?token=<generated>-http://localhost:8888/][0m - AssertionError: assert 'http://local...88/?token=...' == 'http://local...n=...
+[31mFAILED[0m tests/test_serverapp.py::[1mtest_urls[config9-http://0.0.0.0:8888/?token=<generated>-http://127.0.0.1:8888/?token=<generated>-http://myhost:8888/][0m - AssertionError: assert 'http://0.0.0...88/?token=...' == 'http://0.0.0...n=...
+[31mFAILED[0m tests/test_serverapp.py::[1mtest_urls[config10-http://[::]:8888/?token=<generated>-http://[::1]:8888/?token=<generated>-http://myhost:8888/][0m - AssertionError: assert 'http://[::]:8888/?token=...' == 'http://[::]:...n=<...
+[31mFAILED[0m tests/test_serverapp.py::[1mtest_connect_url[config0-http://localhost:8888/?token=<generated>\n    http://127.0.0.1:8888/?token=<generated>][0m - AssertionError: assert 'http://local...88/?token=...' == 'http://local...n=...
+[31mFAILED[0m tests/test_serverapp.py::[1mtest_connect_url[config1-http://127.0.0.1:8888/?token=<generated>][0m - AssertionError: assert 'http://127.0...88/?token=...' == 'http://127.0...n=...
+[31mFAILED[0m tests/test_serverapp.py::[1mtest_connect_url[config2-http+unix://%2Ftmp%2Fjp-test.sock/?token=<generated>][0m - AssertionError: assert 'http+unix://...ck/?token=...' == 'http+unix://...n=...
+[31mFAILED[0m tests/test_serverapp.py::[1mtest_connect_url[config3-connect_url3][0m - AssertionError: assert 'http://myhos...ne will work.' == 'http://myhos...ne...
+[31mFAILED[0m tests/test_serverapp.py::[1mtest_connect_url[config4-connect_url4][0m - AssertionError: assert 'http://myhos...ne will work.' == 'http://myhos...ne...
+[31mFAILED[0m tests/test_serverapp.py::[1mtest_password_auth_logs_connect_url_for_wildcard[0m - AssertionError: assert not '42f3558c'
+[31mFAILED[0m tests/test_serverapp.py::[1mtest_browser_open_files[True][0m - assert []
+[31m[31m[1m23 failed[0m, [32m1145 passed[0m, [33m34 skipped[0m, [33m4 xpassed[0m, [33m1 warning[0m[31m in 323.43s (0:05:23)[0m[0m

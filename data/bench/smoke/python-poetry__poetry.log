@@ -1,0 +1,386 @@
+python-poetry/poetry @ 3e3f1827b91d1c9b11be8fe6a8bcdb59732d2bfe
+exit 1: 9 failed, 3360 passed, 38 skipped, 2 xfailed in 181.2s
+
+
+10/test_builder_setup_generation_0/extended_project']' returned non-zero exit status 1.
+
+/usr/local/lib/python3.12/subprocess.py:571: CalledProcessError
+
+During handling of the above exception, another exception occurred:
+
+path = PosixPath('/tmp/pytest-of-root/pytest-0/popen-gw10/test_builder_setup_generation_0/extended_project')
+environment = VirtualEnv("/tmp/tmpc2e8uwi0/.venv"), editable = True
+deps = False, upgrade = True
+
+    def pip_install(
+        path: Path,
+        environment: Env,
+        editable: bool = False,
+        deps: bool = False,
+        upgrade: bool = False,
+    ) -> str:
+        is_wheel = path.suffix == ".whl"
+    
+        # We disable version check here as we are already pinning to version available in
+        # either the virtual environment or the virtualenv package embedded wheel. Version
+        # checks are a wasteful network call that adds a lot of wait time when installing a
+        # lot of packages.
+        args = [
+            "install",
+            "--disable-pip-version-check",
+            "--isolated",
+            "--no-input",
+            "--prefix",
+            str(environment.path),
+        ]
+    
+        if not is_wheel and not editable:
+            args.insert(1, "--use-pep517")
+    
+        if upgrade:
+            args.append("--upgrade")
+    
+        if not deps:
+            args.append("--no-deps")
+    
+        if editable:
+            if not path.is_dir():
+                raise PoetryError(
+                    "Cannot install non directory dependencies in editable mode"
+                )
+            args.append("-e")
+    
+        args.append(str(path))
+    
+        try:
+>           return environment.run_pip(*args)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+/src/src/poetry/utils/pip.py:56: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/src/src/poetry/utils/env/base_env.py:433: in run_pip
+    return self._run(cmd, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+/src/src/poetry/utils/env/virtual_env.py:127: in _run
+    return super()._run(cmd, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = VirtualEnv("/tmp/tmpc2e8uwi0/.venv")
+cmd = ['/tmp/tmpc2e8uwi0/.venv/bin/python', '-m', 'pip', 'install', '--disable-pip-version-check', '--isolated', ...]
+kwargs = {}
+
+    def _run(self, cmd: list[str], **kwargs: Any) -> str:
+        """
+        Run a command inside the Python environment.
+        """
+        call = kwargs.pop("call", False)
+        env = kwargs.pop("env", dict(os.environ))
+        stderr = kwargs.pop("stderr", subprocess.STDOUT)
+    
+        try:
+            if call:
+                assert stderr != subprocess.PIPE
+                subprocess.check_call(cmd, stderr=stderr, env=env, **kwargs)
+                output = ""
+            else:
+                output = subprocess.check_output(
+                    cmd, stderr=stderr, env=env, text=True, encoding="locale", **kwargs
+                )
+        except CalledProcessError as e:
+>           raise EnvCommandError(e)
+E           poetry.utils.env.exceptions.EnvCommandError: Command ['/tmp/tmpc2e8uwi0/.venv/bin/python', '-m', 'pip', 'install', '--disable-pip-version-check', '--isolated', '--no-input', '--prefix', '/tmp/tmpc2e8uwi0/.venv', '--upgrade', '--no-deps', '-e', '/tmp/pytest-of-root/pytest-0/popen-gw10/test_builder_setup_generation_0/extended_project'] errored with the following return code 1
+E           
+E           Output:
+E           Obtaining file:///tmp/pytest-of-root/pytest-0/popen-gw10/test_builder_setup_generation_0/extended_project
+E             Installing build dependencies: started
+E             Installing build dependencies: finished with status 'error'
+E             error: subprocess-exited-with-error
+E             
+E             × installing build dependencies did not run successfully.
+E             │ exit code: 1
+E             ╰─> [7 lines of output]
+E                 WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError("HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)")': /simple/setuptools/
+E                 WARNING: Retrying (Retry(total=3, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError("HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)")': /simple/setuptools/
+E                 WARNING: Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError("HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)")': /simple/setuptools/
+E                 WARNING: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError("HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)")': /simple/setuptools/
+E                 WARNING: Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError("HTTPSConnection(host='pypi.org', port=443): Failed to resolve 'pypi.org' ([Errno -3] Temporary failure in name resolution)")': /simple/setuptools/
+E                 ERROR: Could not find a version that satisfies the requirement setuptools>=40.8.0 (from versions: none)
+E                 ERROR: No matching distribution found for setuptools>=40.8.0
+E                 [end of output]
+E             
+E             note: This error originates from a subprocess, and is likely not a problem with pip.
+E           ERROR: Failed to build 'file:///tmp/pytest-of-root/pytest-0/popen-gw10/test_builder_setup_generation_0/extended_project' when installing build dependencies
+
+/src/src/poetry/utils/env/base_env.py:472: EnvCommandError
+
+The above exception was the direct cause of the following exception:
+
+fixture_dir = <function fixture_dir.<locals>._fixture_dir at 0x7fdb4a22c360>
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-0/popen-gw10/test_builder_setup_generation_0')
+
+    @pytest.mark.network
+    def test_builder_setup_generation_runs_with_pip_editable(
+        fixture_dir: FixtureDirGetter, tmp_path: Path
+    ) -> None:
+        # create an isolated copy of the project
+        fixture = fixture_dir("extended_project")
+        extended_project = tmp_path / "extended_project"
+    
+        shutil.copytree(fixture, extended_project)
+        assert extended_project.exists()
+    
+        poetry = Factory().create_poetry(extended_project)
+    
+        # we need a venv with pip and setuptools since we are verifying setup.py builds
+        with ephemeral_environment(flags={"no-pip": False}) as venv:
+            builder = EditableBuilder(poetry, venv, NullIO())
+>           builder.build()
+
+/src/tests/masonry/builders/test_editable_builder.py:339: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/src/src/poetry/masonry/builders/editable.py:64: in build
+    self._setup_build()
+/src/src/poetry/masonry/builders/editable.py:103: in _setup_build
+    pip_install(self._path, self._env, upgrade=True, editable=True)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+path = PosixPath('/tmp/pytest-of-root/pytest-0/popen-gw10/test_builder_setup_generation_0/extended_project')
+environment = VirtualEnv("/tmp/tmpc2e8uwi0/.venv"), editable = True
+deps = False, upgrade = True
+
+    def pip_install(
+        path: Path,
+        environment: Env,
+        editable: bool = False,
+        deps: bool = False,
+        upgrade: bool = False,
+    ) -> str:
+        is_wheel = path.suffix == ".whl"
+    
+        # We disable version check here as we are already pinning to version available in
+        # either the virtual environment or the virtualenv package embedded wheel. Version
+        # checks are a wasteful network call that adds a lot of wait time when installing a
+        # lot of packages.
+        args = [
+            "install",
+            "--disable-pip-version-check",
+            "--isolated",
+            "--no-input",
+            "--prefix",
+            str(environment.path),
+        ]
+    
+        if not is_wheel and not editable:
+            args.insert(1, "--use-pep517")
+    
+        if upgrade:
+            args.append("--upgrade")
+    
+        if not deps:
+            args.append("--no-deps")
+    
+        if editable:
+            if not path.is_dir():
+                raise PoetryError(
+                    "Cannot install non directory dependencies in editable mode"
+                )
+            args.append("-e")
+    
+        args.append(str(path))
+    
+        try:
+            return environment.run_pip(*args)
+        except EnvCommandError as e:
+>           raise PoetryError(f"Failed to install {path}") from e
+E           poetry.exceptions.PoetryError: Failed to install /tmp/pytest-of-root/pytest-0/popen-gw10/test_builder_setup_generation_0/extended_project
+
+/src/src/poetry/utils/pip.py:58: PoetryError
+------------------------------ Captured log call -------------------------------
+INFO     python_discovery._discovery:_discovery.py:77 find interpreter for spec PythonSpec(path=/usr/local/bin/python)
+INFO     python_discovery._discovery:_discovery.py:86 proposed PythonInfo(spec=CPython3.12.16.final.0-64-x86_64, exe=/usr/local/bin/python, platform=linux, version='3.12.16 (main, Dec 19 2026, 03:02:40) [GCC 14.2.0]', encoding_fs_io=utf-8-utf-8)
+WARNING  virtualenv.seed.embed.base_embed:base_embed.py:76 DEPRECATION: the --wheel and --no-wheel options do nothing; virtualenv no longer bundles wheel. They will be removed in a release after 2026-12. Stop passing them.
+INFO     virtualenv.run.session:session.py:89 create virtual environment via CPython3Posix(dest=/tmp/tmpc2e8uwi0/.venv, clear=False, no_vcs_ignore=False, venv_redirect=None, global=False)
+INFO     virtualenv.run.session:session.py:96 add seed packages via FromAppData(download=False, pip=bundle, via=copy, app_data_dir=/root/.cache/virtualenv)
+INFO     distlib.util:util.py:583 changing mode of /tmp/tmp5ofs9x0f/pip3 to 755
+INFO     distlib.util:util.py:583 changing mode of /tmp/tmp5ofs9x0f/pip to 755
+INFO     distlib.util:util.py:583 changing mode of /tmp/tmp5ofs9x0f/pip-3.12 to 755
+INFO     distlib.util:util.py:583 changing mode of /tmp/tmp5ofs9x0f/pip3.12 to 755
+INFO     distlib.util:util.py:583 changing mode of /tmp/tmpc2e8uwi0/.venv/bin/pip3 to 755
+INFO     distlib.util:util.py:583 changing mode of /tmp/tmpc2e8uwi0/.venv/bin/pip to 755
+INFO     distlib.util:util.py:583 changing mode of /tmp/tmpc2e8uwi0/.venv/bin/pip-3.12 to 755
+INFO     distlib.util:util.py:583 changing mode of /tmp/tmpc2e8uwi0/.venv/bin/pip3.12 to 755
+INFO     virtualenv.run.session:session.py:111 add activators for Bash, CShell, Fish, Nushell, PowerShell, Python, Xonsh
+______ test_execute_prints_warning_for_yanked_package[operations1-False] _______
+[gw3] linux -- Python 3.12.16 /usr/local/bin/python
+
+config = <tests.conftest.Config object at 0x7f3cf77c9880>
+pool = <poetry.repositories.repository_pool.RepositoryPool object at 0x7f3cf515ae10>
+io = <cleo.io.buffered_io.BufferedIO object at 0x7f3cf515acc0>
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-0/popen-gw3/test_execute_prints_warning_fo0')
+env = MockEnv("/tmp/pytest-of-root/pytest-0/popen-gw3/test_execute_prints_warning_fo0/.venv")
+operations = [<Uninstall black (21.11b0)>, <Uninstall pytest (3.5.1)>]
+has_warning = False
+
+    @pytest.mark.parametrize(
+        "operations, has_warning",
+        [
+            (
+                [Install(Package("black", "21.11b0")), Install(Package("pytest", "3.5.1"))],
+                True,
+            ),
+            (
+                [
+                    Uninstall(Package("black", "21.11b0")),
+                    Uninstall(Package("pytest", "3.5.1")),
+                ],
+                False,
+            ),
+            (
+                [
+                    Update(Package("black", "19.10b0"), Package("black", "21.11b0")),
+                    Update(Package("pytest", "3.5.0"), Package("pytest", "3.5.1")),
+                ],
+                True,
+            ),
+        ],
+    )
+    def test_execute_prints_warning_for_yanked_package(
+        config: Config,
+        pool: RepositoryPool,
+        io: BufferedIO,
+        tmp_path: Path,
+        env: MockEnv,
+        operations: list[Operation],
+        has_warning: bool,
+    ) -> None:
+        config.merge({"cache-dir": str(tmp_path)})
+    
+        executor = Executor(env, pool, config, io)
+    
+        return_code = executor.execute(operations)
+    
+        expected = (
+            "Warning: The file chosen for install of black 21.11b0 "
+            "(black-21.11b0-py3-none-any.whl) is yanked. Reason for being yanked: "
+            "Broken regex dependency. Use 21.11b1 instead."
+        )
+        output = io.fetch_output()
+        error = io.fetch_error()
+>       assert return_code == 0, f"\noutput: {output}\nerror: {error}\n"
+E       AssertionError: 
+E         output: 
+E         Package operations: 0 installs, 0 updates, 2 removals
+E         
+E           - Removing black (21.11b0)
+E         
+E           RuntimeError
+E         
+E           embedded pip wheel not found
+E         
+E           at /src/src/poetry/utils/env/base_env.py:178 in get_embedded_wheel
+E               174│         wheel = get_embed_wheel(
+E               175│             distribution, f"{self.version_info[0]}.{self.version_info[1]}"
+E               176│         )
+E               177│         if wheel is None:
+E             → 178│             raise RuntimeError(f"embedded {distribution} wheel not found")
+E               179│         return wheel.path
+E               180│ 
+E               181│     @property
+E               182│     def pip_embedded(self) -> Path:
+E         
+E         Cannot install black.
+E         
+E         
+E         error: 
+E         
+E       assert 1 == 0
+
+/src/tests/installation/test_executor.py:504: AssertionError
+_________________ test_executor_remove_uses_run_pip_by_default _________________
+[gw3] linux -- Python 3.12.16 /usr/local/bin/python
+
+config = <tests.conftest.Config object at 0x7f3cf647d220>
+pool = <poetry.repositories.repository_pool.RepositoryPool object at 0x7f3cf794d130>
+io = <cleo.io.buffered_io.BufferedIO object at 0x7f3cf794e2d0>
+env = MockEnv("/tmp/pytest-of-root/pytest-0/popen-gw3/test_executor_remove_uses_run_0/.venv")
+
+    def test_executor_remove_uses_run_pip_by_default(
+        config: Config,
+        pool: RepositoryPool,
+        io: BufferedIO,
+        env: MockEnv,
+    ) -> None:
+        executor = Executor(env, pool, config, io)
+        package = Package("attrs", "17.4.0")
+    
+>       assert executor._remove(package) == 0
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+/src/tests/installation/test_executor.py:2078: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+/src/src/poetry/installation/executor.py:645: in _remove
+    return self.run_pip("uninstall", package.name, "-y")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/src/src/poetry/installation/executor.py:463: in run_pip
+    self._env.run_pip(*args, **kwargs)
+/src/src/poetry/utils/env/base_env.py:431: in run_pip
+    pip = self.get_pip_command()
+          ^^^^^^^^^^^^^^^^^^^^^^
+/src/src/poetry/utils/env/base_env.py:398: in get_pip_command
+    return [str(self.python), str(self.pip_embedded)]
+                                  ^^^^^^^^^^^^^^^^^
+/src/src/poetry/utils/env/base_env.py:184: in pip_embedded
+    self._embedded_pip_path = self.get_embedded_wheel("pip") / "pip"
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = MockEnv("/tmp/pytest-of-root/pytest-0/popen-gw3/test_executor_remove_uses_run_0/.venv")
+distribution = 'pip'
+
+    def get_embedded_wheel(self, distribution: str) -> Path:
+        wheel = get_embed_wheel(
+            distribution, f"{self.version_info[0]}.{self.version_info[1]}"
+        )
+        if wheel is None:
+>           raise RuntimeError(f"embedded {distribution} wheel not found")
+E           RuntimeError: embedded pip wheel not found
+
+/src/src/poetry/utils/env/base_env.py:178: RuntimeError
+=============================== warnings summary ===============================
+tests/repositories/test_legacy_repository.py::test_package_partial_yank
+tests/repositories/test_legacy_repository.py::test_package_partial_yank
+  <string>:8: BuildBackendWarning: This backport is meant only for Python 2.
+  Python 3 users do not need it, as the concurrent.futures package is available in the standard library.
+
+tests/repositories/test_legacy_repository.py::test_package_partial_yank
+tests/repositories/test_legacy_repository.py::test_package_partial_yank
+  /tmp/tmpht2xm14s/.venv/lib/python3.12/site-packages/setuptools/dist.py:788: BuildBackendWarning: Usage of dash-separated 'upload-dir' will not be supported in future versions. Please use the underscore name 'upload_dir' instead
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+SKIPPED [1] tests/console/commands/test_run.py:158: Poetry only installs CMD script files for console scripts of editable dependencies on Windows
+SKIPPED [3] tests/console/commands/env/test_activate.py:64: Only Windows shells
+SKIPPED [1] tests/utils/env/test_env_manager.py:1412: requires darwin
+SKIPPED [1] tests/console/commands/self/test_sync.py:26: Only relevant for `poetry self install`
+SKIPPED [6] tests/utils/env/test_env_site_packages.py:156: Windows path separators
+SKIPPED [1] tests/utils/test_python_manager.py:104: Windows only
+SKIPPED [1] tests/console/commands/test_sync.py:26: Only relevant for `poetry install`
+SKIPPED [1] tests/vcs/git/test_system.py:37: These tests requires git cli
+SKIPPED [1] tests/vcs/git/test_system.py:48: These tests requires git cli
+SKIPPED [1] tests/vcs/git/test_system.py:43: These tests requires git cli
+SKIPPED [1] tests/vcs/git/test_system.py:32: These tests requires git cli
+SKIPPED [1] tests/installation/test_executor.py:514: https://github.com/python-poetry/poetry/issues/7983
+SKIPPED [19] tests/utils/test_compat.py:43: Windows paths
+XFAIL tests/puzzle/test_solver.py::test_solver_local_version_variant_is_not_wrongly_excluded_via_stale_lock - The dependencies of a plain release leak onto its local variants, because `==2.12.1` also matches `2.12.1+cpu`. Only the resulting orphan decisions are handled, not the leak itself.
+XFAIL tests/puzzle/test_solver.py::test_solver_local_version_variant_is_not_wrongly_excluded - The dependencies of a plain release leak onto its local variants, because `==2.12.1` also matches `2.12.1+cpu`. Only the resulting orphan decisions are handled, not the leak itself.
+FAILED tests/installation/test_chef.py::test_prepare_directory_with_extensions
+FAILED tests/installation/test_executor.py::test_execute_prints_warning_for_yanked_package[operations2-True]
+FAILED tests/installation/test_executor.py::test_execute_executes_a_batch_of_operations
+FAILED tests/installation/test_executor.py::test_update_install_failure_propagates_with_pip_path
+FAILED tests/installation/test_uninstaller.py::test_uninstall_distribution_removes_dist_info_last_and_is_rerunnable
+FAILED tests/utils/env/test_env.py::test_env_system_packages_are_relative_to_lib[True]
+FAILED tests/masonry/builders/test_editable_builder.py::test_builder_setup_generation_runs_with_pip_editable
+FAILED tests/installation/test_executor.py::test_execute_prints_warning_for_yanked_package[operations1-False]
+FAILED tests/installation/test_executor.py::test_executor_remove_uses_run_pip_by_default
+9 failed, 3360 passed, 38 skipped, 2 xfailed, 4 warnings in 178.56s (0:02:58)

@@ -1,0 +1,64 @@
+{
+ "task_id": "scrapy__scrapy-36352165834",
+ "config": "baseline",
+ "model": "claude-sonnet-5-5",
+ "prompt_version": "v1",
+ "features": [],
+ "started_at": "2026-12-24T20:49:00.477784+00:00",
+ "wall_seconds": 9.58,
+ "status": "not_fixed",
+ "fixed": false,
+ "diagnosis": {
+  "failing_step": "uvx --with tox-uv tox",
+  "failing_tests": [
+   "tests/test_addons.py::TestAddonManager::test_load_settings",
+   "tests/test_crawler_runners.py::test_crawl_multiple",
+   "tests/test_closespider.py::test_closespider_itemcount",
+   "tests/test_core_downloader.py::TestContextFactory::test_payload"
+  ],
+  "cause_category": "logic_bug",
+  "suspected_files": [
+   "scrapy/extensions/corestats.py",
+   "scrapy/utils/_signal_registry.py",
+   "scrapy/signals.py"
+  ],
+  "explanation": "The new signal registry warns (UserWarning, turned into an error by the test config) when a handler declares an argument its signal does not send. CoreStats.spider_closed declares 'error', but the registry's table of built-in signal args for spider_closed does not include 'error'. The warning fires while the ExtensionManager is built in Crawler._apply_settings(), so almost every test that creates a crawler fails or errors. The two sides disagree: either the signal args table is missing 'error', or the handler should not declare it. The engine's close_async takes an error, so the table is probably the side that is missing it. I was not shown the contents of corestats.py, _signal_registry.py or the builtin signal args table. Any diff I wrote would be a guess that might not apply, so I am not including one. The fix is to make the two agree: add 'error' to the args sent by spider_closed in the builtin signal args table, or remove the 'error' parameter from CoreStats.spider_closed and any other built-in handlers that declare it."
+ },
+ "declined": null,
+ "attempts": [
+  {
+   "attempt": 1,
+   "diff": "",
+   "summary": "",
+   "guard_violations": [
+    "empty patch"
+   ],
+   "apply_error": null,
+   "build_error": null,
+   "targeted": null,
+   "full": null,
+   "new_failures": [],
+   "passed_on_rerun": [],
+   "still_failing": [],
+   "passed": false,
+   "reason": "patch rejected by the guard: empty patch",
+   "review": null
+  }
+ ],
+ "usage": {
+  "calls": 1,
+  "input_tokens": 4,
+  "output_tokens": 1131,
+  "cache_creation_input_tokens": 42900,
+  "cache_read_input_tokens": 0,
+  "cost_usd": 0.118568,
+  "served_models": [
+   "claude-sonnet-5-5"
+  ],
+  "fallback_used": false
+ },
+ "tool_calls": 0,
+ "diagnosis_file_hit": true,
+ "cause_match": true,
+ "error": null
+}

@@ -1,0 +1,7 @@
+description = "Bulk discount boundary: orders of exactly 10 items stop getting the discount"
+cause = "logic_bug"
+expected_files = ["pricing/discounts.py"]
+green_message = "Add pricing helpers"
+bug_message = "Tidy bulk pricing and add order summary"
+fix_message = "Restore inclusive bulk threshold"
+covering_tests = ["tests/test_discounts.py::test_bulk_threshold_is_inclusive"]

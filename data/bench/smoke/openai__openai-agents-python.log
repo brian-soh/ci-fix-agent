@@ -1,0 +1,31 @@
+openai/openai-agents-python @ b07ee0930a2a070d1cc4935478d049fd556e3b44
+exit 2: 2 collection_error in 63.3s
+
+
+
+==================================== ERRORS ====================================
+_____________ ERROR collecting tests/extensions/a2a/test_client.py _____________
+ImportError while importing test module '/src/tests/extensions/a2a/test_client.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/local/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/extensions/a2a/test_client.py:11: in <module>
+    from a2a.types import (
+E   ModuleNotFoundError: No module named 'a2a'
+____________ ERROR collecting tests/extensions/a2a/test_executor.py ____________
+ImportError while importing test module '/src/tests/extensions/a2a/test_executor.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/local/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/extensions/a2a/test_executor.py:11: in <module>
+    from a2a.client import ClientCallContext
+E   ModuleNotFoundError: No module named 'a2a'
+=========================== short test summary info ============================
+ERROR tests/extensions/a2a/test_client.py
+ERROR tests/extensions/a2a/test_executor.py
+!!!!!!!!!!!!!!!!!!! Interrupted: 2 errors during collection !!!!!!!!!!!!!!!!!!!!
+2 errors in 55.50s

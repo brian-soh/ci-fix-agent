@@ -1,0 +1,70 @@
+pydantic/pydantic @ 779f9c03144d2732b0d7ec792b6a6507525ae098
+sandbox error: `libc` (build script) due to 1 previous error
+#12 20.67          error: could not compile `zerocopy` (build script) due to 1 previous error
+#12 20.67          error: could not compile `target-lexicon` (build script) due to 1 previous error
+#12 20.67          💥 maturin failed
+#12 20.67            Caused by: Failed to build a native library through cargo
+#12 20.67            Caused by: Cargo build finished with "exit status: 101": `env -u CARGO PYO3_BUILD_EXTENSION_MODULE="1" PYO3_ENVIRONMENT_SIGNATURE="cpython-3.12-64bit" PYO3_PYTHON="/root/.cache/uv/builds-v0/.tmpl5bNAz/bin/python" PYTHON_SYS_EXECUTABLE="/root/.cache/uv/builds-v0/.tmpl5bNAz/bin/python" "cargo" "rustc" "--profile" "dev" "--message-format" "json-render-diagnostics" "--manifest-path" "/src/pydantic-core/Cargo.toml" "--lib" "--crate-type" "cdylib"`
+#12 20.67          Error: command ['maturin', 'pep517', 'build-wheel', '-i', '/root/.cache/uv/builds-v0/.tmpl5bNAz/bin/python', '--compatibility', 'off', '--editable'] returned non-zero exit status 1
+#12 20.67 
+#12 20.67 hint: `pydantic-core` was included because `pydantic` (v2.15.0a0+dev) depends on `pydantic-core`
+#12 20.67 hint: Build failures usually indicate a problem with the package or the build environment
+#12 20.67 cifix_install: install failed
+#12 ERROR: process "/bin/sh -c python /opt/cifix_install.py" did not complete successfully: exit code: 1
+------
+ > [8/8] RUN python /opt/cifix_install.py:
+20.67          error: could not compile `zerocopy` (build script) due to 1 previous error
+20.67          error: could not compile `target-lexicon` (build script) due to 1 previous error
+20.67          💥 maturin failed
+20.67            Caused by: Failed to build a native library through cargo
+20.67            Caused by: Cargo build finished with "exit status: 101": `env -u CARGO PYO3_BUILD_EXTENSION_MODULE="1" PYO3_ENVIRONMENT_SIGNATURE="cpython-3.12-64bit" PYO3_PYTHON="/root/.cache/uv/builds-v0/.tmpl5bNAz/bin/python" PYTHON_SYS_EXECUTABLE="/root/.cache/uv/builds-v0/.tmpl5bNAz/bin/python" "cargo" "rustc" "--profile" "dev" "--message-format" "json-render-diagnostics" "--manifest-path" "/src/pydantic-core/Cargo.toml" "--lib" "--crate-type" "cdylib"`
+20.67          Error: command ['maturin', 'pep517', 'build-wheel', '-i', '/root/.cache/uv/builds-v0/.tmpl5bNAz/bin/python', '--compatibility', 'off', '--editable'] returned non-zero exit status 1
+20.67 
+20.67 hint: `pydantic-core` was included because `pydantic` (v2.15.0a0+dev) depends on `pydantic-core`
+20.67 hint: Build failures usually indicate a problem with the package or the build environment
+20.67 cifix_install: install failed
+------
+Dockerfile:9
+--------------------
+   7 |     WORKDIR /src
+   8 |     RUN find . -type f -o -type l | sed 's|^\./||' | sort > /opt/cifix-src-files.txt
+   9 | >>> RUN python /opt/cifix_install.py
+  10 |     
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c python /opt/cifix_install.py" did not complete successfully: exit code: 1
+
+
+`libc` (build script) due to 1 previous error
+#12 20.67          error: could not compile `zerocopy` (build script) due to 1 previous error
+#12 20.67          error: could not compile `target-lexicon` (build script) due to 1 previous error
+#12 20.67          💥 maturin failed
+#12 20.67            Caused by: Failed to build a native library through cargo
+#12 20.67            Caused by: Cargo build finished with "exit status: 101": `env -u CARGO PYO3_BUILD_EXTENSION_MODULE="1" PYO3_ENVIRONMENT_SIGNATURE="cpython-3.12-64bit" PYO3_PYTHON="/root/.cache/uv/builds-v0/.tmpl5bNAz/bin/python" PYTHON_SYS_EXECUTABLE="/root/.cache/uv/builds-v0/.tmpl5bNAz/bin/python" "cargo" "rustc" "--profile" "dev" "--message-format" "json-render-diagnostics" "--manifest-path" "/src/pydantic-core/Cargo.toml" "--lib" "--crate-type" "cdylib"`
+#12 20.67          Error: command ['maturin', 'pep517', 'build-wheel', '-i', '/root/.cache/uv/builds-v0/.tmpl5bNAz/bin/python', '--compatibility', 'off', '--editable'] returned non-zero exit status 1
+#12 20.67 
+#12 20.67 hint: `pydantic-core` was included because `pydantic` (v2.15.0a0+dev) depends on `pydantic-core`
+#12 20.67 hint: Build failures usually indicate a problem with the package or the build environment
+#12 20.67 cifix_install: install failed
+#12 ERROR: process "/bin/sh -c python /opt/cifix_install.py" did not complete successfully: exit code: 1
+------
+ > [8/8] RUN python /opt/cifix_install.py:
+20.67          error: could not compile `zerocopy` (build script) due to 1 previous error
+20.67          error: could not compile `target-lexicon` (build script) due to 1 previous error
+20.67          💥 maturin failed
+20.67            Caused by: Failed to build a native library through cargo
+20.67            Caused by: Cargo build finished with "exit status: 101": `env -u CARGO PYO3_BUILD_EXTENSION_MODULE="1" PYO3_ENVIRONMENT_SIGNATURE="cpython-3.12-64bit" PYO3_PYTHON="/root/.cache/uv/builds-v0/.tmpl5bNAz/bin/python" PYTHON_SYS_EXECUTABLE="/root/.cache/uv/builds-v0/.tmpl5bNAz/bin/python" "cargo" "rustc" "--profile" "dev" "--message-format" "json-render-diagnostics" "--manifest-path" "/src/pydantic-core/Cargo.toml" "--lib" "--crate-type" "cdylib"`
+20.67          Error: command ['maturin', 'pep517', 'build-wheel', '-i', '/root/.cache/uv/builds-v0/.tmpl5bNAz/bin/python', '--compatibility', 'off', '--editable'] returned non-zero exit status 1
+20.67 
+20.67 hint: `pydantic-core` was included because `pydantic` (v2.15.0a0+dev) depends on `pydantic-core`
+20.67 hint: Build failures usually indicate a problem with the package or the build environment
+20.67 cifix_install: install failed
+------
+Dockerfile:9
+--------------------
+   7 |     WORKDIR /src
+   8 |     RUN find . -type f -o -type l | sed 's|^\./||' | sort > /opt/cifix-src-files.txt
+   9 | >>> RUN python /opt/cifix_install.py
+  10 |     
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c python /opt/cifix_install.py" did not complete successfully: exit code: 1
+

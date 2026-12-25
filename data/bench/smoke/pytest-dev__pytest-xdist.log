@@ -1,0 +1,24 @@
+pytest-dev/pytest-xdist @ 097f3310ba05dc35a19964776ecbc6bc78f73694
+exit 0: 269 passed, 6 skipped, 10 xfailed in 168.1s
+
+
+...........................s..x..........xx..............s.........x.... [ 25%]
+........................................................................ [ 50%]
+...........x...x........................x.ss..................s......... [ 75%]
+......................x..............................x.......s.....x.    [100%]
+=========================== short test summary info ============================
+SKIPPED [3] ../usr/local/lib/python3.12/site-packages/_pytest/pytester.py:1554: could not import 'pexpect': No module named 'pexpect'
+SKIPPED [1] testing/acceptance_test.py:902: pytest 9.2.0 does not have the pytest_warning_captured hook.
+SKIPPED [1] testing/test_plugin.py:150: could not import 'psutil': No module named 'psutil'
+SKIPPED [1] testing/test_workermanage.py:456: no 'gspecs' option found
+XFAIL at setup of testing/acceptance_test.py::TestDistEach::test_simple_diffoutput - [NOTRUN] other python versions might not have pytest installed
+XFAIL testing/acceptance_test.py::test_terminate_on_hangingnode
+XFAIL at setup of testing/acceptance_test.py::test_session_hooks - [NOTRUN] works if run outside test suite
+XFAIL testing/acceptance_test.py::TestNodeFailure::test_each_multiple - #20: xdist race condition on node restart
+XFAIL testing/test_dsession.py::TestDistReporter::test_rsync_printing
+XFAIL testing/test_dsession.py::test_pytest_issue419 - duplicate test ids not supported yet
+XFAIL testing/test_looponfail.py::TestLooponFailing::test_looponfail_removed_test - broken by pytest 3.1+
+XFAIL testing/test_remote.py::TestWorkerInteractor::test_happy_run_events_converted - implement a simple test for event production
+XFAIL at setup of testing/test_workermanage.py::TestNodeManager::test_rsync_roots_no_roots - [NOTRUN] 
+XFAIL testing/test_workermanage.py::test_unserialize_warning_msg[Nested] - Nested warning classes are not supported.
+269 passed, 6 skipped, 10 xfailed in 167.38s (0:02:47)

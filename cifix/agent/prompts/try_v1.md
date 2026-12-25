@@ -1,0 +1,1 @@
+Before you submit, use run_python to try the changed code on at least three inputs the failing tests don't cover: inputs of the same kind as the failing one, and inputs near it whose behavior was already right and must not change. If one comes out wrong, the fix isn't general enough: correct it first.

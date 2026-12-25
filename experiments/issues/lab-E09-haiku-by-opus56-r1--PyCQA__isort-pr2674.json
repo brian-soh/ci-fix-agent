@@ -1,0 +1,32 @@
+{
+ "status": "declined",
+ "model": "claude-haiku-5-5",
+ "review_model": "claude-opus-5-6",
+ "prompt_version": "v1",
+ "reproduction": {
+  "usage": {
+   "calls": 4,
+   "input_tokens": 10,
+   "output_tokens": 1023,
+   "cache_creation_input_tokens": 17164,
+   "cache_read_input_tokens": 11709,
+   "cost_usd": 0.00277509,
+   "served_models": [
+    "claude-haiku-5-5"
+   ],
+   "fallback_used": false
+  },
+  "tool_calls": 6,
+  "error": null,
+  "status": "declined",
+  "diff": "",
+  "tests": [],
+  "output": "",
+  "explanation": "",
+  "reason": "already_fixed: At commit 2acb491, isort/_parse_utils.py lines 71-73 already split the line once (code = line.split(\"#\", maxsplit=1)[0]) and use `code` for both the \";\" guard and the loop, so a trailing comment is never treated as a statement. The reported fix for skip_line is in place. The existing test tests/unit/test_isort.py::test_same_line_statements_with_trailing_comments (lines 2168-2177) covers the reported input \"import sys; # comment\\nimport os\\n\" and asserts find_imports_in_code returns both imports, check_code is False, and isort.code yields \"import os\\nimport sys  # comment\\n\". Running that test: 1 passed. The reported bug does not reproduce.",
+  "attempts": []
+ },
+ "fix": null,
+ "change": null,
+ "cost_usd": 0.00277509
+}
