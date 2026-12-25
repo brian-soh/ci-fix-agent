@@ -57,11 +57,12 @@ def labelled() -> list[dict]:
 
 
 def _light_tree(row: dict, dest: Path) -> None:
-    """Only the files a review reads: those the patch touches and the failing tests'. Whole trees cost memory and time."""
+    """Only the files a review reads: those the patch touches and the failing tests'. Whole trees cost memory and time.
+    .gitattributes comes along because git needs it to match a diff to files with Windows line endings."""
     from .. import gitutil
     from ..guard import parse_diff
 
-    wanted = {*parse_diff(row["diff"]).files, *(t.split("::", 1)[0] for t in row["task"].failing_tests)}
+    wanted = {".gitattributes", *parse_diff(row["diff"]).files, *(t.split("::", 1)[0] for t in row["task"].failing_tests)}
     dest.mkdir(parents=True)
     with tarfile.open(f"data/bench/trees/{row['task'].task_id}.tar.gz") as tf:
         tf.extractall(dest, members=[m for m in tf if m.name.removeprefix("./") in wanted], filter="data")
@@ -121,7 +122,7 @@ def report(exp: str) -> None:
 
 
 def main(argv: list[str]) -> None:
-    """exp arm model effort prompt which   (which: all | judged | small)"""
+    """exp arm model effort prompt which   (which: all | judged | small | harder)"""
     exp, arm, model, effort, prompt, which = argv[:6]
     rows = labelled()
     if which == "judged":
@@ -132,6 +133,12 @@ def main(argv: list[str]) -> None:
             if r["good"]:
                 firsts.setdefault(r["task"].task_id, r)
         rows = [r for r in rows if not r["good"]] + list(firsts.values())
+    if which == "harder":  # the harder tasks: every wrong patch, and at most two right ones per task
+        rows, right = [r for r in rows if TASKS.ids()[r["task"].task_id] == "harder" and r["source"] != "human"], defaultdict(list)
+        for r in rows:
+            if r["good"]:
+                right[r["task"].task_id].append(r)
+        rows = [r for r in rows if not r["good"]] + [r for some in right.values() for r in some[:2]]
     print(len(rows), "patches;", sum(not r["good"] for r in rows), "bad")
     run(exp, arm, model, effort, "" if prompt == "v1" else prompt, rows, rep=int(argv[6]) if len(argv) > 6 else 1)
 

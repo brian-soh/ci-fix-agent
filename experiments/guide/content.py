@@ -1,9 +1,10 @@
 """The guide's text. Numbers in the chart come from experiments/log.jsonl; numbers here are typed in and must match the journal."""
 import json
+from datetime import datetime
 from pathlib import Path
 
-STATUS = ("Version 3, provisional, December 24, 2026, 9:40 PM. Drawn from E01, E02, E03 (first arms), E04 (first runs), E05, E07, E08 and E16. "
-          "The architecture, tool and context comparisons are still running, so the shot can change.")
+STATUS = (f"Version 5, provisional, {datetime.now():%B %d, %Y, %#I:%M %p}. Drawn from E01, E02, E03 (first arms), E04 and E15 (first rounds), E05, E07, E08, E09 and E16. "
+          "The comparisons of architecture, tools and context are still running, so the shot can change.")
 VERDICT = ("Build one tool loop that edits files and runs only the related tests, let the test runner decide what is green, and "
            "send a strong reviewer's objection back only when a script proves it. Start with the cheapest model: Haiku 5.5 did "
            "nearly as well as Sonnet 5.5 on the quick tasks for a ninth of the price (E00, E03).")
@@ -18,7 +19,7 @@ TRACK = [
 FACTS = [
     ("$0.011", "per task for the loop with Haiku 5.5, against $0.09 to $0.10 with Sonnet 5.5 (E00, E03)"),
     ("5 of 8", "quick tasks fixed correctly by Haiku 5.5, 6 and 7 of 8 by Sonnet 5.5 in two runs (E00, E03)"),
-    ("13 of 14", "bad patches that Opus 5.6 objected to as a reviewer. It also objected to 17 of 49 good ones (E02)"),
+    ("19 of 21", "bad patches that Opus 5.6 objected to as a reviewer. It also objected to 18 of 60 good ones (E02)"),
     ("95%", "of sandbox time goes to the whole suite. Related tests alone caught 2 of 3 regressions (E01)"),
 ]
 SHOT_TITLE = "The shot"
@@ -48,10 +49,12 @@ BARS = [
 BARS_NOTE = ("Cost is per task. A design shows up here once at least 6 of its 8 runs are done. Haiku's runs checked patches with related tests "
              "only, Sonnet's with the whole suite. With 8 tasks, a gap of one or two is no clear difference.")
 AIM = [
+    ("Fixes that touch more than one file, or any file you can't show in full", "Search-and-replace edits in a copy of the repository", "Asking for a diff",
+     "On 9 harder tasks, edits gave a green first patch in 43 of 43 runs, with four models. Diffs went green in 14 of 22 runs, or 9 of 12 with the missing header lines added", "E04, E15", "repeated"),
     ("A suite that takes minutes", "The failing tests' files plus up to 8 test files that name a changed module, on every try; the whole suite once on the final patch",
      "The whole suite on every try", "Caught 2 of 3 regressions with 0.1% to 24% of the tests. The miss went through a plugin", "E01", "seen once"),
     ("A green patch and no idea whether it's right", "Opus 5.6 as reviewer, with the patched function in view", "Haiku 5.5 as reviewer",
-     "Bad patches caught: Opus 13 of 14, Sonnet 5.6 10 of 14, Haiku 4 of 9. Good ones accepted: 32 of 49, 33 of 50, 21 of 36. $0.13, $0.06 and $0.003 a review", "E02", "seen once"),
+     "Bad patches caught: Opus 19 of 21, Sonnet 5.6 16 of 21, Haiku 5 of 14. Good ones accepted: 42 of 60, 41 of 61, 33 of 49. $0.13, $0.06 and $0.003 a review. On the harder bugs, where every test had passed, Sonnet caught 4 of 4 and Opus 3 of 4, so Sonnet is a fair choice at half the price", "E02", "seen once"),
     ("An objection from a reviewer", "A script that asserts the right behavior, run before and after the patch. Send a failure back once, then show it to a person", "The reviewer's yes or no, or a script as a hard gate",
      "Scripts confirmed 7 of 11 objections to bad patches and refuted 3 of 5 to patches with a small flaw. On 10 good patches or human fixes, 5 scripts failed too: each showed a real change that the maintainers accepted or missed", "E05", "seen once"),
     ("A test that broke because behavior was changed on purpose", "Also run the script on the last green commit. If it fails there too, ask a person",
@@ -70,11 +73,13 @@ AIM = [
      "Untrue claims found: Haiku 6 of 7 at $0.002, Sonnet 5.6 and Opus 5.6 7 of 7", "E07", "seen once"),
 ]
 LEAVE_OUT = [
-    ("A reviewer as a silent yes or no gate", "Even the best one turned down 17 of 49 good patches. Its objections are useful, its verdict isn't", "E02", "seen once"),
-    ("Haiku 5.5 as a reviewer", "It rejected 15 of 36 good patches and still missed 5 of 9 bad ones. A second prompt did no better", "E02", "seen once"),
+    ("A reviewer as a silent yes or no gate", "Even the best one turned down 18 of 60 good patches. Its objections are useful, its verdict isn't", "E02", "seen once"),
+    ("Haiku 5.5 as a reviewer", "It rejected 16 of 49 good patches and still missed 9 of 14 bad ones. A second prompt did no better", "E02", "seen once"),
     ("The whole suite on every try", "95% of the sandbox time for one more regression caught in 41 stored attempts", "E01", "seen once"),
 ]
 FAILS = [
+    ("The fix breaks a neighbor of the reported input", "isort: imports that are indented and have a comment vanished from the output, in 2 of Haiku 5.5's patches. networkx: a call that used to end ran forever on a graph with only self-loops, once with Haiku 5.5 and once with Sonnet 5.5. Every test passed (E04, E15)",
+     "A strong reviewer: Sonnet 5.6 named a failing input for all 4 such patches it was shown, Opus 5.6 for 3 (E02). Then run a few inputs next to the reported one, each with a short time limit. Not finishing is a result", "repeated"),
     ("The tests pass and the fix is wrong", "ansible-lint: the test was wrong, but the patch bent the rule for variable files until the test passed. False warnings on 20 of 90 inputs (E03)",
      "Reviewer, then a script (E02, E05). Compare behavior before and after on inputs near the failing one", "seen once"),
     ("The patch only handles the case the test names", "pytest: a check for the setup phase, so teardown errors stay ambiguous. Two Haiku runs did this (E03)",
@@ -85,6 +90,8 @@ FAILS = [
     ("The script that should prove a flaw doesn't run", "Haiku 5.5 sent one with every line break written as backslash-n, so a wrong patch got away (E05)", "Compile the script first. If it only compiles after unescaping, use that version", "seen once"),
     ("The diff never applies", "The old agent refused 19 of 27 diffs on the harder tasks. 8 were its own fault: without <code>diff --git</code> lines, <code>git apply --recount</code> reads the next file's header as a removed line, and the error names the wrong file. The other 11 had wrong context lines (E04)",
      "Let the model edit by search and replace. If you take diffs, add the missing lines before you apply them", "repeated"),
+    ("A diff that was right doesn't apply", "dateutil's files have Windows line endings. A copy without the project's <code>.gitattributes</code> made git refuse 2 good patches (E02)",
+     "Copy <code>.gitattributes</code> with the files, and test your harness on one repository like that", "seen once"),
     ("The machine runs out of memory", "Seven containers at once failed a correct patch (before E00). Later, one sqlglot test file alone grew to 2.2 GB and left 0.2 GB (E04)", "Look at free memory before each start and while a suite runs. Never store a timed-out baseline", "seen once"),
 ]
 BUILD = [
@@ -112,10 +119,12 @@ EVIDENCE = [
     ("E01", "Whole suite on every try, or related tests?", "Related tests caught 2 of 3 regressions in 41 stored attempts"),
     ("E02", "Which reviewer tells right from wrong?", "Opus 5.6 catches most, but none can be a silent gate"),
     ("E03", "Which shape and tools suit a weak model?", "Still running. The loop with Haiku 5.5 passed 7 of 8, 5 correct"),
+    ("E04", "Which model is worth its price on harder bugs?", "Running. With edit tools all four models passed every harder task they ran on the first try, at 1 cent (Haiku 5.5) to 29 cents (Opus 5.6). Which of those fixes are right is still being checked"),
     ("E05", "Can a script settle a reviewer's objection?", "It proves that behavior changed, not that the change is unwanted. 7 of 11 objections to bad patches confirmed"),
     ("E07", "Who writes the PR text, and who spots an untrue claim?", "Sonnet 5.6 writes, Haiku 5.5 checks"),
     ("E08", "Does it decline when the test is wrong?", "Yes. Haiku 5.5 and Sonnet 5.6 declined 5 of 5 clear cases, Opus 5.6 4 of 5. A sixth could go either way, and all three fixed it"),
     ("E09", "Does it turn a bug report into a correct PR?", "Running. Its first three declines were all right: two bugs were already fixed at the starting commit, and one report asked for a feature"),
+    ("E15", "Diffs, or search-and-replace edits?", "Edits: 43 of 43 runs green on the first patch. Diffs: 14 of 22, and most of the misses never reached a test"),
     ("E16", "How often do fixes break Google's code style?", "About half the time, like the human fixes, and nearly always on line length"),
 ]
 KIT_INTRO = "<p>Paste the first block into an empty folder to start. The other blocks are the prompts and tools that ran in the experiments, word for word. <code>$name</code> marks a value the harness fills in.</p>"

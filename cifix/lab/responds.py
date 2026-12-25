@@ -41,7 +41,8 @@ def comments_for(change, extra: list[dict]) -> list[Comment]:
 
 def main(job: dict) -> None:
     """{"exp", "arm", "model", "reviewer", "changes": [paths from experiments/issues], "extra": {path: [{label, text, good: [outcomes]}]}}"""
-    done = {r.get("transcript") for r in map(json.loads, LOG.read_text(encoding="utf-8").splitlines()) if r["ended"] != "aborted"}
+    done = {r["transcript"] for r in map(json.loads, LOG.read_text(encoding="utf-8").splitlines())
+            if r.get("exp") == job["exp"] and r["ended"] != "aborted"}
     key = get_secret("ANTHROPIC_API_KEY")
     OUT.mkdir(parents=True, exist_ok=True)
     for path in job["changes"]:

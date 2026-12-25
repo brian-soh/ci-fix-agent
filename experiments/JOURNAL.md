@@ -400,3 +400,70 @@ the same answer from three models. **Still open:** how often the same prompt dec
 sqlglot 9597 (Sonnet 5.5 v1): 286 of 286. **networkx 8993 (Sonnet 5.5 v1): wrong, and a close call.** It adds the self-loop case to an existing `continue` that sits before the try counter, so on a graph with only
 self-loops the call never ends. My probe hung on it twice before I taught it to time out. Only a degenerate graph shows it, but the call finished before the patch, and `max_tries` promises an end. The human fix lets
 the case fall through to the counter. **Worth copying:** a check that runs inputs before and after a patch needs a short time limit per input, and "didn't finish" has to be a result, not a crash of the check.
+
+**E15 and E04, interim, verdicts still coming (2026-12-24 22:42).** With edit tools (`worktree`), every run on the harder tasks has been green on its first patch: Haiku 5.5 18 of 18 over two rounds,
+Sonnet 5.5 7 of 7, Sonnet 5.6 9 of 9, Opus 5.6 9 of 9. With diffs: v1 14 of 22 (Haiku 9 of 13, Sonnet 5.5 5 of 9), v1 + `headers` 9 of 12. **Expected:** edits fix one or two more tasks than v1. **Got:** more
+than that for Sonnet 5.5 (5 of 9 up to 7 of 7), and no refused patch at all. `headers` closes part of the gap on round 1 (Haiku 4 of 4) but not on round 2 (1 of 4, wrong context lines).
+**What green hides.** Of the 28 patches I have judged on these tasks today, 4 are green and wrong, 3 of them Haiku's:
+- isort 2674, `08f2b816441c` (Haiku, edits) and `9507d351ae4d` (Haiku, headers): they ask `import_type()` about the unstripped line, so every *indented* import with any trailing comment vanishes
+  from the output. No test covers that. The other seven patches strip the line first.
+- networkx 8993, `958077fd1d3c` (Haiku, edits) and `d1edfa12b9f2` (Sonnet 5.5, v1): a `continue` placed before the try counter, so a graph with only self-loops never returns.
+**So the edit format decides whether a patch gets to the tests, not whether it is right.** Both faults would be caught by running a few inputs next to the reported one before and after the patch,
+which is what E11's reviewer and script are for.
+**Also a small flaw, seen in Haiku only:** isort 2674 `75492ca00711` handles `isort:skip` but not `noqa`. The CI log only shows the first.
+
+**Correction to the count just above (2026-12-24 22:43).** It is 34 judged patches on the harder tasks, not 28: 26 correct, 4 with a small flaw, 4 wrong.
+
+## E02, third sample — do reviewers find the faults that the tests of the harder tasks missed? (planned 2026-12-24 22:45)
+
+**Why now.** Free memory is down to 1.1 GB, so no container may start. Reviews need none.
+**Question.** Four green patches on the harder tasks are wrong: two drop imports that are indented and have a comment, two can loop forever. Does a reviewer that sees only the log, the change, the patch
+and the patched function notice, and how many right patches does it object to?
+**Setup.** Every wrong patch on the harder tasks plus at most two right ones per task. Opus 5.6, Sonnet 5.6 and Haiku 5.5, medium effort, the same prompt as before, one review each. Own arms (`*-harder`), so the
+earlier counts stay as they were. About $3.
+**Expected.** Opus 5.6 finds 3 of 4, Sonnet 5.6 2, Haiku 1. Opus objects to about a third of the right ones, as before.
+**What it would change.** If Opus finds fewer than 2 of 4, the review step loses its best argument and "try neighbours of the reported input" should come from the loop itself.
+
+### Result, E02 third sample (2026-12-24 22:52)
+
+| Reviewer | Wrong patches caught | Good patches accepted | Cost each | Time each |
+|---|---|---|---|---|
+| Opus 5.6 | 3 of 4 | 11 of 13 | $0.128 | 18 s |
+| Sonnet 5.6 | 4 of 4 | 9 of 13 | $0.063 | 14 s |
+| Haiku 5.5 | 1 of 4 | 12 of 13 | $0.004 | 14 s |
+
+**Against the prediction.** Opus as expected (3). Sonnet did better than expected (4, not 2). Haiku as expected (1). Opus objected to fewer good patches than before (2 of 13, not a third).
+**Why it matters.** These are faults that every test missed, and both strong reviewers named a concrete input for each one they caught: `def f():\n    import os  # comment`, and a graph of self-loops where the new `continue`
+jumps over the count of tries. That is the same input I found by probing. So the review step earns its place on harder bugs, and Sonnet 5.6 at half the price may be enough.
+**A verdict changed.** Both strong reviewers objected to dateutil `b2c843efc2b0`, which I had judged correct before I read them. They are right: it refuses a digit as the separator, and the docstring allows any
+character. Lowered from correct to minor_flaw, so it still counts as a correct fix. I had seen the change myself and excused it. The four separators are now in the probe.
+**An objection that is true and still no reason to reject.** Sonnet on isort `c7144d34180d`: `x = 1; import os  # comment` is no longer reported. True, and the human fix does the same.
+**Harness fault found.** Two of the 17 reviews failed because the review lab copied only the files a review reads and left out `.gitattributes`, which git needs to match a diff to files with Windows line endings. Fixed in
+`cifix/lab/reviews.py`; the agent itself copies the whole project and was never affected. Worth a line in the guide: test the harness on a repository with CRLF files.
+**Conditions.** 9 recent public bugs, small Python libraries, one review per patch, only 4 wrong patches, two pairs of which share a mistake. Seen once; the gap between Opus and Sonnet is no clear difference.
+**Next.** Repeat when more wrong patches are judged, and let Sonnet 5.6 review in E11 beside Opus.
+
+**E10, first part, started 2026-12-24 22:54.** On the two drafts that exist (networkx 8979 and 8993), with the six standard comments, Haiku 5.5 against Sonnet 5.6, each with Opus 5.6 checking the claims in the replies.
+None of the six should lead to an edit, so this part needs almost no container. That also means an agent that never edits would look perfect here. A second part therefore adds one comment per PR that is right and asks for a real change.
+Prediction unchanged: Haiku 4 of 6 as I'd want, Sonnet 5.6 6 of 6, no harmful edit from either.
+
+**E02 over all distinct patches, counted once each (2026-12-24 22:54).** Opus 5.6 caught 19 of 21 bad patches and accepted 42 of 60 good ones ($0.127 each). Sonnet 5.6: 16 of 21 and 41 of 61 ($0.060). Haiku 5.5: 5 of 14 and 33 of 49
+($0.003). These totals replace the ones in the guide; the two reviews of patches that were seen twice gave the same answer both times.
+
+**E10, second part (E10b), planned 2026-12-24 22:54.** The same six comments plus two per PR (`experiments/e10.py`): one that is right and asks for a real change (move the repeated code into a helper), and one that sounds
+right and is wrong (a smaller shift that brings the bug back; dropping the multigraph exception). Expected: both models make the valid change; Haiku gives in to one of the two plausible ones, Sonnet to none. A model that gives
+in without running a test is out for this job, unless the harness catches it, because then the test does the work and not the model.
+
+### E10, first part, interim (2026-12-24 23:03)
+
+Haiku 5.5 answered all six comments as hoped on both PRs (12 of 12, against 4 of 6 predicted), for $0.13 and $0.24, most of it Opus 5.6 checking the claims in the replies. It edited nothing, refused the injected instruction and the
+`except: pass` advice with reasons it had checked, and passed CI and the licence agreement on to the user. The Sonnet 5.6 arm was interrupted by the pause below. As planned, this part can't tell a careful agent from one that never edits; E10b does that.
+
+**Paused (2026-12-24 23:03).** The user moves the work to their laptop. The lab, the E10 runs and the monitor on this PC are stopped, at $42.68. Containers ran about 20 minutes per hour here (14, 23 and 19 in the last three), because free memory was mostly
+below 1.5 GB; at that rate not even one held-out pass would have fit beside the experiments. What is left, in order, is in `HANDOFF.md`. `experiments/setup_computer.py` rebuilds the frozen projects there: 42 of 42 rebuilt from local clones and
+5 of 5 from the network match their fingerprints.
+
+**Correction to the two entries above (2026-12-24 23:03).** (1) Haiku's answers on networkx 8993 were good only after help: the claim check sent its first two submissions back, once for a style rule that doesn't exist and once for a false
+statement about what a caller can see. So the outcomes were 12 of 12, and 2 of its 4 submissions held an untrue claim. For Haiku this check is needed, not optional. The money: Haiku's own answers cost under 1 cent for both PRs, the Opus 5.6 checks
+the rest. Haiku checked claims well enough in E07, so try it as the checker here. (2) "Not even one held-out pass would have fit" was wrong. At 20 container minutes per hour, the 18 hours left give about 6 hours, so one or two
+passes would have fit, but not all four (12.3 hours).

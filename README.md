@@ -30,8 +30,14 @@ uv run cifix doctor
 The tests need no Docker and no key. For real runs, install Docker Desktop and set the two secrets with `scripts/set-secret.ps1`.
 
 Not in the repository: the frozen source trees (`data/bench/trees/`, 670 MB), the raw CI logs (`data/bench/logs/`, `data/live/`)
-and the scratch folder `.cifix/`. Without the trees, `cifix bench run` and the experiments in `experiments/` can't run, but
-`cifix issue`, `cifix respond`, `cifix fix --fixture` and `cifix guard` can. Copy `data/bench/trees/` over by hand to run the benchmark.
+and the scratch folder `.cifix/`. `cifix bench run` and the experiments in `experiments/` need the trees. This rebuilds them from their
+public repositories (about 1.7 GB of downloads) and checks each one:
+
+```powershell
+uv run python experiments/setup_computer.py
+```
+
+To go on with the experiments there, read [HANDOFF.md](HANDOFF.md).
 
 `data/spend.db` is a copy. Each computer counts only its own spending from then on, so the $100 cap no longer covers both.
 

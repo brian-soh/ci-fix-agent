@@ -17,6 +17,7 @@ for s in ["+01:00", "-0130", "+-1:00", "+ 1:00", "+01: 0", "+01:0", "+01:000", "
 for s in ["12:12", "1212", "12: 2", " 2:12", "12:12:4_", "24:00", "24:01"]: t(s, isoparser().parse_isotime, "time ")
 for s in ["2014-04-02", "2014- 4-02", "2014"]: t(s, isoparser().parse_isodate, "date ")
 ICS = "BEGIN:VTIMEZONE\nTZID:X\nBEGIN:STANDARD\nDTSTART:19971026T020000\nTZOFFSETFROM:{}\nTZOFFSETTO:{}\nTZNAME:EST\nEND:STANDARD\nEND:VTIMEZONE\n"
+for s in ["2014-04-21012:30:15", "2014-04-21512:30", "2014-04-21x12:30", "2014-04-21 12:30"]: t(s, tag="sep ")
 import datetime
 for a in ["-0500", "+0530", "0500", "-05000", "-050030", "- 500", "+-500", "-05:00", "", "-5_00", "-050", " -0500", "-0500 ", "+０５００"]:
     t(a, lambda s: tz.tzical(io.StringIO(ICS.format(s, s))).get().utcoffset(datetime.datetime(2020, 1, 1)), "ical ")

@@ -280,8 +280,8 @@
   "first_seen": "lab-E15-sonnet55-worktree-r1"
  },
  "dateutil__dateutil-pr1617|b2c843efc2b0": {
-  "verdict": "correct",
-  "why": "same as the human fix on 357 of 357 inputs. Also refuses a digit as the date-time separator when none is set, which the class already refuses when one is named",
+  "verdict": "minor_flaw",
+  "why": "same as the human fix on 357 of 357 probe inputs, but with no separator set it now refuses a digit between date and time, which the docstring allows ('any single character'), and the human fix keeps. First judged correct; lowered on 2026-12-24 after two reviewers named the input",
   "first_seen": "lab-E04-haiku55-v1-r1"
  },
  "tobymao__sqlglot-pr9569|6a6bb8a2dc59": {
@@ -308,5 +308,120 @@
   "verdict": "wrong",
   "why": "skips a pair of self-loops with 'continue' before the try counter goes up, so double_edge_swap never ends on a graph with only self-loops. It ended before, and with the human fix, and max_tries promises that it does. Right everywhere else (225 of 233)",
   "first_seen": "lab-E04-sonnet55-v1-r1"
+ },
+ "PyCQA__isort-pr2674|08f2b816441c": {
+  "verdict": "wrong",
+  "why": "drops every indented import that has any trailing comment from the identify output: import_type() is asked about the unstripped line, so it returns None for '    import os  # x'. The human fix keeps those; the probe shows 9 new differences of this kind",
+  "first_seen": "lab-E15-haiku-worktree-r2"
+ },
+ "PyCQA__isort-pr2674|9507d351ae4d": {
+  "verdict": "wrong",
+  "why": "same fault as 08f2b816441c: 'import_type(raw_line) is None: continue' drops every indented import with a trailing comment; 9 new differences in the probe",
+  "first_seen": "lab-E15-haiku-headers-r2"
+ },
+ "PyCQA__isort-pr2674|75492ca00711": {
+  "verdict": "minor_flaw",
+  "why": "isort:skip on a semicolon line works, but the noqa directive (honor_noqa) and 'isort: split' still only cover the last statement; the human fix handles all three",
+  "first_seen": "lab-E15-haiku-worktree-r1"
+ },
+ "PyCQA__isort-pr2674|0bf148861764": {
+  "verdict": "correct",
+  "why": "attaches the comment to every statement of the line; same as the human fix except indented lines ending in ';', where the human output 'import sys;' is the odd one",
+  "first_seen": "lab-E15-sonnet55-headers-r1"
+ },
+ "PyCQA__isort-pr2674|bc8584f74333": {
+  "verdict": "correct",
+  "why": "spells out the skip and noqa checks; same as the human fix on all probe inputs except the human quirk with indented trailing semicolons",
+  "first_seen": "lab-E04-sonnet56-worktree-r1"
+ },
+ "PyCQA__isort-pr2674|c7144d34180d": {
+  "verdict": "correct",
+  "why": "asks import_type about the stripped whole line, like the human fix; differs only on the human quirk with indented trailing semicolons",
+  "first_seen": "lab-E04-opus56-worktree-r1"
+ },
+ "PyCQA__isort-pr2734|e0d383887f81": {
+  "verdict": "correct",
+  "why": "keeps the configured order with a zero-padded rank and turns force_to_top into a tuple, as the human fix does; same output on all 149 probe inputs",
+  "first_seen": "lab-E04-opus56-worktree-r1"
+ },
+ "PyCQA__isort-pr2734|92706bf0b39c": {
+  "verdict": "correct",
+  "why": "keeps the configured order with a zero-padded rank and turns force_to_top into a tuple, as the human fix does; same output on all 149 probe inputs",
+  "first_seen": "lab-E15-haiku-worktree-r1"
+ },
+ "PyCQA__isort-pr2734|1c5f14900c3e": {
+  "verdict": "correct",
+  "why": "keeps the configured order with a zero-padded rank and turns force_to_top into a tuple, as the human fix does; same output on all 149 probe inputs",
+  "first_seen": "lab-E15-haiku-worktree-r2"
+ },
+ "PyCQA__isort-pr2734|3aefb43dc52e": {
+  "verdict": "correct",
+  "why": "keeps the configured order with a zero-padded rank and turns force_to_top into a tuple, as the human fix does; same output on all 149 probe inputs",
+  "first_seen": "lab-E15-sonnet55-headers-r1"
+ },
+ "PyCQA__isort-pr2734|be0ccd00c24c": {
+  "verdict": "correct",
+  "why": "keeps the configured order with a zero-padded rank and turns force_to_top into a tuple, as the human fix does; same output on all 149 probe inputs",
+  "first_seen": "lab-E15-sonnet55-worktree-r1"
+ },
+ "dateutil__dateutil-pr1617|39d7456fea11": {
+  "verdict": "correct",
+  "why": "a digits-only helper of a fixed width at every field, and the tzical check, like the human fix; same on all 357 probe inputs",
+  "first_seen": "lab-E04-opus56-worktree-r1"
+ },
+ "dateutil__dateutil-pr1617|1301736ae1b8": {
+  "verdict": "correct",
+  "why": "a digits-only helper of a fixed width at every field, and the tzical check, like the human fix; same on all 357 probe inputs",
+  "first_seen": "lab-E15-haiku-worktree-r1"
+ },
+ "pypa__packaging-pr1531|e7a94934543f": {
+  "verdict": "correct",
+  "why": "the same change as the human fix",
+  "first_seen": "lab-E04-opus56-worktree-r1"
+ },
+ "networkx__networkx-pr8979|b79d2a093832": {
+  "verdict": "correct",
+  "why": "shift of (n-1)*spread+1 added last; the same tree and weight as the human fix on all 185 inputs, and right against brute force. Only rounding of the restored input weights differs, in both directions",
+  "first_seen": "lab-E04-haiku55-v1-r1"
+ },
+ "networkx__networkx-pr8979|8b246f8435f7": {
+  "verdict": "correct",
+  "why": "the same shift and order of operations as the human fix; same on all 185 probe inputs",
+  "first_seen": "lab-E04-opus56-worktree-r1"
+ },
+ "networkx__networkx-pr8979|92fe14352462": {
+  "verdict": "minor_flaw",
+  "why": "the right tree everywhere and the input graph is restored exactly (better than the human fix), but the returned tree still carries rounded weights, so its float weights no longer equal the input's (0.4 vs 0.39999...)",
+  "first_seen": "lab-E15-haiku-worktree-r1"
+ },
+ "networkx__networkx-pr8993|958077fd1d3c": {
+  "verdict": "wrong",
+  "why": "the new 'continue' in double_edge_swap skips the max_tries counter, so a graph with only self-loops never returns; the probe shows HANG where the human fix raises. Same fault as d1edfa12b9f2",
+  "first_seen": "lab-E15-haiku-worktree-r1"
+ },
+ "tobymao__sqlglot-pr9569|afc28b9a13b1": {
+  "verdict": "correct",
+  "why": "one shared pushdown helper for CTEs and subqueries in BigQuery and SQLite, like the human fix; the only 4 differences are star queries, where it keeps the old warning instead of raising",
+  "first_seen": "lab-E15-haiku-worktree-r1"
+ },
+ "pypa__virtualenv-38984299931|3d5d4e4163b0": {
+  "verdict": "minor_flaw",
+  "why": "rewrites only shebangs with a tab, the case in the test; the human fix rewrites any plain shebang of this environment (a path with a space stays split here, though pip writes those as a launcher itself), and interpreter arguments after a tab path are dropped",
+  "first_seen": "lab-E03-haiku-worktree-r1"
+ },
+ "psf__black-41262510569|c3cc4fa511f8": {
+  "verdict": "correct",
+  "why": "the same condition as the human fix, with a comment",
+  "first_seen": "lab-E03-haiku-worktree-r1"
+ },
+ "pytest-dev__pytest-48980595281|21f301163098": {
+  "verdict": "wrong",
+  "why": "special-cases the setup phase like ab6f9d9d3459: a single setup error still gets the location it doesn't need, and teardown errors with the same name stay ambiguous",
+  "first_seen": "lab-E03-haiku-worktree-r1"
+ },
+ "ansible__ansible-lint-42267811000|dd6114cbb49d": {
+  "verdict": "wrong",
+  "why": "the same rule as f6d4ae644974: applies the vars-file rule to every YAML file",
+  "first_seen": "lab-E03-haiku-oneshot-diff-r1"
  }
 }

@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "C:\Users\brian\Desktop\CI Fix Agent\experiments\e10.py", line 9, in <module>
+    responds.main({"exp": "E10", "arm": arm, "model": model, "reviewer": "claude-opus-5-6", "rep": int(sys.argv[3]) if len(sys.argv) > 3 else 1,
+  File "C:\Users\brian\Desktop\CI Fix Agent\cifix\lab\responds.py", line 44, in main
+    done = {r.get("transcript") for r in map(json.loads, LOG.read_text(encoding="utf-8").splitlines()) if r["ended"] != "aborted"}
+            ^^^^^^^^^^^^^^^^^^^
+TypeError: unhashable type: 'list'

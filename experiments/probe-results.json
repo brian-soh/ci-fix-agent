@@ -7128,5 +7128,1861 @@ true
 }
 ]
 }
+},
+"PyCQA__isort-pr2674|08f2b816441c": {
+"same": 169,
+"of": 180,
+"differs": {
+"'    import sys;'''": [
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # comment'": [
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"float '    import sys;'' # comment'": [
+{
+"code": "x = 1\nif x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":3 indented import sys;",
+":4 indented import os"
+],
+"still parses": true
+},
+{
+"code": "x = 1\nif x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":4 indented import os"
+],
+"still parses": true
+},
+{
+"code": "x = 1\nif x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":3 indented import sys",
+":4 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;''# comment'": [
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # comment\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # a; b'": [
+{
+"code": "if x:\n    import os\n    import sys  # a; b\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # a; b\n",
+"check": false,
+"imports": [
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # a; b\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # import foo'": [
+{
+"code": "if x:\n    import os\n    import sys  # import foo\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # import foo\n",
+"check": false,
+"imports": [
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # import foo\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # noqa'": [
+{
+"code": "if x:\n    import os\n    import sys  # noqa\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa\n",
+"check": false,
+"imports": [
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;''  '": [
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # x # y'": [
+{
+"code": "if x:\n    import os\n    import sys  # x # y\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # x # y\n",
+"check": false,
+"imports": [
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # x # y\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"'    import sys;'' # noqa: E401'": [
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+],
+"noqa '    import sys;'' # noqa: E401'": [
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys;",
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":3 indented import os"
+],
+"still parses": true
+},
+{
+"code": "if x:\n    import os\n    import sys  # noqa: E401\n",
+"check": false,
+"imports": [
+":2 indented import sys",
+":3 indented import os"
+],
+"still parses": true
+}
+]
+}
+},
+"PyCQA__isort-pr2734|e0d383887f81": {
+"same": 149,
+"of": 149,
+"differs": {}
+},
+"PyCQA__isort-pr2734|92706bf0b39c": {
+"same": 149,
+"of": 149,
+"differs": {}
+},
+"PyCQA__isort-pr2734|1c5f14900c3e": {
+"same": 149,
+"of": 149,
+"differs": {}
+},
+"PyCQA__isort-pr2734|3aefb43dc52e": {
+"same": 149,
+"of": 149,
+"differs": {}
+},
+"PyCQA__isort-pr2734|be0ccd00c24c": {
+"same": 149,
+"of": 149,
+"differs": {}
+},
+"dateutil__dateutil-pr1617|39d7456fea11": {
+"same": 357,
+"of": 357,
+"differs": {}
+},
+"dateutil__dateutil-pr1617|1301736ae1b8": {
+"same": 357,
+"of": 357,
+"differs": {}
+},
+"networkx__networkx-pr8979|b79d2a093832": {
+"same": 168,
+"of": 185,
+"differs": {
+"max wide 0": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 1001.8,
+"input kept": true,
+"best": 1001.8,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 1001.8,
+"input kept": false,
+"best": 1001.8,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 1001.8,
+"input kept": true,
+"best": 1001.8,
+"right": true
+}
+],
+"max wide 2": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 2001.0,
+"input kept": false,
+"best": 2001.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 2001.0,
+"input kept": true,
+"best": 2001.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 2001.0,
+"input kept": true,
+"best": 2001.0,
+"right": true
+}
+],
+"max wide 3": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 1021.0,
+"input kept": true,
+"best": 1021.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 1021.0,
+"input kept": false,
+"best": 1021.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 1021.0,
+"input kept": true,
+"best": 1021.0,
+"right": true
+}
+],
+"max wide 4": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 2011.0,
+"input kept": true,
+"best": 2011.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 2011.0,
+"input kept": false,
+"best": 2011.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 2011.0,
+"input kept": true,
+"best": 2011.0,
+"right": true
+}
+],
+"max wide 5": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 2000.4,
+"input kept": false,
+"best": 2000.4,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 2000.4,
+"input kept": true,
+"best": 2000.4,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 2000.4,
+"input kept": true,
+"best": 2000.4,
+"right": true
+}
+],
+"max wide 6": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 1011.0,
+"input kept": false,
+"best": 1011.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 1011.0,
+"input kept": true,
+"best": 1011.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 1011.0,
+"input kept": true,
+"best": 1011.0,
+"right": true
+}
+],
+"max wide 9": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 3001.0,
+"input kept": true,
+"best": 3001.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 3001.0,
+"input kept": false,
+"best": 3001.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 3001.0,
+"input kept": true,
+"best": 3001.0,
+"right": true
+}
+],
+"max wide 11": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 1020.4,
+"input kept": true,
+"best": 1020.4,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 1020.4,
+"input kept": false,
+"best": 1020.4,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 1020.4,
+"input kept": true,
+"best": 1020.4,
+"right": true
+}
+],
+"max wide 13": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 1001.0,
+"input kept": true,
+"best": 1001.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 1001.0,
+"input kept": false,
+"best": 1001.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 1001.0,
+"input kept": true,
+"best": 1001.0,
+"right": true
+}
+],
+"max huge 0": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 3000001.0,
+"input kept": true,
+"best": 3000001.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 3000001.0,
+"input kept": false,
+"best": 3000001.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 3000001.0,
+"input kept": true,
+"best": 3000001.0,
+"right": true
+}
+],
+"max huge 2": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 1000001.0,
+"input kept": true,
+"best": 1000001.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 1000001.0,
+"input kept": false,
+"best": 1000001.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 1000001.0,
+"input kept": true,
+"best": 1000001.0,
+"right": true
+}
+],
+"max huge 3": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 1000000.001,
+"input kept": true,
+"best": 1000000.001,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 1000000.001,
+"input kept": false,
+"best": 1000000.001,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 1000000.001,
+"input kept": true,
+"best": 1000000.001,
+"right": true
+}
+],
+"max huge 4": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 2000001.001,
+"input kept": true,
+"best": 2000001.001,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 2000001.001,
+"input kept": false,
+"best": 2000001.001,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 2000001.001,
+"input kept": true,
+"best": 2000001.001,
+"right": true
+}
+],
+"max huge 5": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 3000001.0,
+"input kept": true,
+"best": 3000001.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 3000001.0,
+"input kept": false,
+"best": 3000001.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 3000001.0,
+"input kept": true,
+"best": 3000001.0,
+"right": true
+}
+],
+"max huge 7": [
+{
+"error": "NetworkXException: No maximum spanning arborescence in G.",
+"input kept": true,
+"best": null,
+"right": true
+},
+{
+"error": "NetworkXException: No maximum spanning arborescence in G.",
+"input kept": false,
+"best": null,
+"right": true
+},
+{
+"error": "NetworkXException: No maximum spanning arborescence in G.",
+"input kept": true,
+"best": null,
+"right": true
+}
+],
+"max huge 9": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 3000001.0,
+"input kept": true,
+"best": 3000001.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 3000001.0,
+"input kept": false,
+"best": 3000001.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 3000001.0,
+"input kept": true,
+"best": 3000001.0,
+"right": true
+}
+],
+"max huge 10": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 4000000.0,
+"input kept": true,
+"best": 4000000.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 4000000.0,
+"input kept": false,
+"best": 4000000.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 4000000.0,
+"input kept": true,
+"best": 4000000.0,
+"right": true
+}
+]
+}
+},
+"networkx__networkx-pr8979|8b246f8435f7": {
+"same": 185,
+"of": 185,
+"differs": {}
+},
+"networkx__networkx-pr8979|92fe14352462": {
+"same": 144,
+"of": 185,
+"differs": {
+"min wide 0": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 2.2,
+"input kept": false,
+"best": 2.2,
+"right": true
+},
+{
+"tree": true,
+"exact weights": false,
+"weight": 2.2,
+"input kept": true,
+"best": 2.2,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 2.2,
+"input kept": false,
+"best": 2.2,
+"right": true
+}
+],
+"max wide 0": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 1001.8,
+"input kept": true,
+"best": 1001.8,
+"right": true
+},
+{
+"tree": true,
+"exact weights": false,
+"weight": 1001.8,
+"input kept": true,
+"best": 1001.8,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 1001.8,
+"input kept": true,
+"best": 1001.8,
+"right": true
+}
+],
+"min wide 1": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 0.8,
+"input kept": false,
+"best": 0.8,
+"right": true
+},
+{
+"tree": true,
+"exact weights": false,
+"weight": 0.8,
+"input kept": true,
+"best": 0.8,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 0.8,
+"input kept": false,
+"best": 0.8,
+"right": true
+}
+],
+"max wide 1": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 10.4,
+"input kept": true,
+"best": 10.4,
+"right": true
+},
+{
+"tree": true,
+"exact weights": false,
+"weight": 10.4,
+"input kept": true,
+"best": 10.4,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 10.4,
+"input kept": true,
+"best": 10.4,
+"right": true
+}
+],
+"min wide 2": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 2.4,
+"input kept": false,
+"best": 2.4,
+"right": true
+},
+{
+"tree": true,
+"exact weights": false,
+"weight": 2.4,
+"input kept": true,
+"best": 2.4,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 2.4,
+"input kept": false,
+"best": 2.4,
+"right": true
+}
+],
+"max wide 2": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 2001.0,
+"input kept": false,
+"best": 2001.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": false,
+"weight": 2001.0,
+"input kept": true,
+"best": 2001,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 2001.0,
+"input kept": true,
+"best": 2001.0,
+"right": true
+}
+],
+"min wide 3": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 2.8,
+"input kept": false,
+"best": 2.8,
+"right": true
+},
+{
+"tree": true,
+"exact weights": false,
+"weight": 2.8,
+"input kept": true,
+"best": 2.8,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 2.8,
+"input kept": false,
+"best": 2.8,
+"right": true
+}
+],
+"max wide 3": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 1021.0,
+"input kept": true,
+"best": 1021.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": false,
+"weight": 1021.0,
+"input kept": true,
+"best": 1021,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 1021.0,
+"input kept": true,
+"best": 1021.0,
+"right": true
+}
+],
+"min wide 4": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 12.4,
+"input kept": false,
+"best": 12.4,
+"right": true
+},
+{
+"tree": true,
+"exact weights": false,
+"weight": 12.4,
+"input kept": true,
+"best": 12.4,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 12.4,
+"input kept": false,
+"best": 12.4,
+"right": true
+}
+],
+"max wide 4": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 2011.0,
+"input kept": true,
+"best": 2011.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": false,
+"weight": 2011.0,
+"input kept": true,
+"best": 2011,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 2011.0,
+"input kept": true,
+"best": 2011.0,
+"right": true
+}
+],
+"min wide 5": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 1.8,
+"input kept": false,
+"best": 1.8,
+"right": true
+},
+{
+"tree": true,
+"exact weights": false,
+"weight": 1.8,
+"input kept": true,
+"best": 1.8,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 1.8,
+"input kept": false,
+"best": 1.8,
+"right": true
+}
+],
+"max wide 5": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 2000.4,
+"input kept": false,
+"best": 2000.4,
+"right": true
+},
+{
+"tree": true,
+"exact weights": false,
+"weight": 2000.4,
+"input kept": true,
+"best": 2000.4,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 2000.4,
+"input kept": true,
+"best": 2000.4,
+"right": true
+}
+],
+"min wide 6": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 10.8,
+"input kept": false,
+"best": 10.8,
+"right": true
+},
+{
+"tree": true,
+"exact weights": false,
+"weight": 10.8,
+"input kept": true,
+"best": 10.8,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 10.8,
+"input kept": false,
+"best": 10.8,
+"right": true
+}
+],
+"max wide 6": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 1011.0,
+"input kept": false,
+"best": 1011.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": false,
+"weight": 1011.0,
+"input kept": true,
+"best": 1011,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 1011.0,
+"input kept": true,
+"best": 1011.0,
+"right": true
+}
+],
+"min wide 9": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 11.8,
+"input kept": false,
+"best": 11.8,
+"right": true
+},
+{
+"tree": true,
+"exact weights": false,
+"weight": 11.8,
+"input kept": true,
+"best": 11.8,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 11.8,
+"input kept": false,
+"best": 11.8,
+"right": true
+}
+],
+"max wide 9": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 3001.0,
+"input kept": true,
+"best": 3001.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": false,
+"weight": 3001.0,
+"input kept": true,
+"best": 3001,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 3001.0,
+"input kept": true,
+"best": 3001.0,
+"right": true
+}
+],
+"min wide 11": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 2.8,
+"input kept": false,
+"best": 2.8,
+"right": true
+},
+{
+"tree": true,
+"exact weights": false,
+"weight": 2.8,
+"input kept": true,
+"best": 2.8,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 2.8,
+"input kept": false,
+"best": 2.8,
+"right": true
+}
+],
+"max wide 11": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 1020.4,
+"input kept": true,
+"best": 1020.4,
+"right": true
+},
+{
+"tree": true,
+"exact weights": false,
+"weight": 1020.4,
+"input kept": true,
+"best": 1020.4,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 1020.4,
+"input kept": true,
+"best": 1020.4,
+"right": true
+}
+],
+"min wide 12": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 1.4,
+"input kept": false,
+"best": 1.4,
+"right": true
+},
+{
+"tree": true,
+"exact weights": false,
+"weight": 1.4,
+"input kept": true,
+"best": 1.4,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 1.4,
+"input kept": false,
+"best": 1.4,
+"right": true
+}
+],
+"max wide 12": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 10.4,
+"input kept": true,
+"best": 10.4,
+"right": true
+},
+{
+"tree": true,
+"exact weights": false,
+"weight": 10.4,
+"input kept": true,
+"best": 10.4,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 10.4,
+"input kept": true,
+"best": 10.4,
+"right": true
+}
+],
+"min wide 13": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 1.4,
+"input kept": false,
+"best": 1.4,
+"right": true
+},
+{
+"tree": true,
+"exact weights": false,
+"weight": 1.4,
+"input kept": true,
+"best": 1.4,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 1.4,
+"input kept": false,
+"best": 1.4,
+"right": true
+}
+],
+"max wide 13": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 1001.0,
+"input kept": true,
+"best": 1001.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": false,
+"weight": 1001.0,
+"input kept": true,
+"best": 1001,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 1001.0,
+"input kept": true,
+"best": 1001.0,
+"right": true
+}
+],
+"min huge 0": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 3.001,
+"input kept": false,
+"best": 3.001,
+"right": true
+},
+{
+"tree": true,
+"exact weights": false,
+"weight": 3.001,
+"input kept": true,
+"best": 3.001,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 3.001,
+"input kept": false,
+"best": 3.001,
+"right": true
+}
+],
+"max huge 0": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 3000001.0,
+"input kept": true,
+"best": 3000001.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": false,
+"weight": 3000001.0,
+"input kept": true,
+"best": 3000001.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 3000001.0,
+"input kept": true,
+"best": 3000001.0,
+"right": true
+}
+],
+"min huge 1": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 1.001,
+"input kept": false,
+"best": 1.001,
+"right": true
+},
+{
+"tree": true,
+"exact weights": false,
+"weight": 1.001,
+"input kept": true,
+"best": 1.001,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 1.001,
+"input kept": false,
+"best": 1.001,
+"right": true
+}
+],
+"max huge 1": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 2.0,
+"input kept": true,
+"best": 2.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": false,
+"weight": 2.0,
+"input kept": true,
+"best": 2,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 2.0,
+"input kept": true,
+"best": 2.0,
+"right": true
+}
+],
+"min huge 2": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 2.0,
+"input kept": false,
+"best": 2.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 2.0,
+"input kept": true,
+"best": 2,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 2.0,
+"input kept": false,
+"best": 2.0,
+"right": true
+}
+],
+"max huge 2": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 1000001.0,
+"input kept": true,
+"best": 1000001.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": false,
+"weight": 1000001.0,
+"input kept": true,
+"best": 1000001.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 1000001.0,
+"input kept": true,
+"best": 1000001.0,
+"right": true
+}
+],
+"min huge 3": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 1000000.001,
+"input kept": false,
+"best": 1000000.001,
+"right": true
+},
+{
+"tree": true,
+"exact weights": false,
+"weight": 1000000.001,
+"input kept": true,
+"best": 1000000.001,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 1000000.001,
+"input kept": false,
+"best": 1000000.001,
+"right": true
+}
+],
+"max huge 3": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 1000000.001,
+"input kept": true,
+"best": 1000000.001,
+"right": true
+},
+{
+"tree": true,
+"exact weights": false,
+"weight": 1000000.001,
+"input kept": true,
+"best": 1000000.001,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 1000000.001,
+"input kept": true,
+"best": 1000000.001,
+"right": true
+}
+],
+"min huge 4": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 2.002,
+"input kept": false,
+"best": 2.002,
+"right": true
+},
+{
+"tree": true,
+"exact weights": false,
+"weight": 2.002,
+"input kept": true,
+"best": 2.002,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 2.002,
+"input kept": false,
+"best": 2.002,
+"right": true
+}
+],
+"max huge 4": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 2000001.001,
+"input kept": true,
+"best": 2000001.001,
+"right": true
+},
+{
+"tree": true,
+"exact weights": false,
+"weight": 2000001.001,
+"input kept": true,
+"best": 2000001.001,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 2000001.001,
+"input kept": true,
+"best": 2000001.001,
+"right": true
+}
+],
+"min huge 5": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 1000000.003,
+"input kept": false,
+"best": 1000000.003,
+"right": true
+},
+{
+"tree": true,
+"exact weights": false,
+"weight": 1000000.003,
+"input kept": true,
+"best": 1000000.003,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 1000000.003,
+"input kept": false,
+"best": 1000000.003,
+"right": true
+}
+],
+"max huge 5": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 3000001.0,
+"input kept": true,
+"best": 3000001.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": false,
+"weight": 3000001.0,
+"input kept": true,
+"best": 3000001.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 3000001.0,
+"input kept": true,
+"best": 3000001.0,
+"right": true
+}
+],
+"min huge 7": [
+{
+"error": "NetworkXException: No minimum spanning arborescence in G.",
+"input kept": false,
+"best": null,
+"right": true
+},
+{
+"error": "NetworkXException: No minimum spanning arborescence in G.",
+"input kept": true,
+"best": null,
+"right": true
+},
+{
+"error": "NetworkXException: No minimum spanning arborescence in G.",
+"input kept": false,
+"best": null,
+"right": true
+}
+],
+"min huge 9": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 2.002,
+"input kept": false,
+"best": 2.002,
+"right": true
+},
+{
+"tree": true,
+"exact weights": false,
+"weight": 2.002,
+"input kept": true,
+"best": 2.002,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 2.002,
+"input kept": false,
+"best": 2.002,
+"right": true
+}
+],
+"max huge 9": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 3000001.0,
+"input kept": true,
+"best": 3000001.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": false,
+"weight": 3000001.0,
+"input kept": true,
+"best": 3000001.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 3000001.0,
+"input kept": true,
+"best": 3000001.0,
+"right": true
+}
+],
+"min huge 10": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 2000000.002,
+"input kept": false,
+"best": 2000000.002,
+"right": true
+},
+{
+"tree": true,
+"exact weights": false,
+"weight": 2000000.002,
+"input kept": true,
+"best": 2000000.002,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 2000000.002,
+"input kept": false,
+"best": 2000000.002,
+"right": true
+}
+],
+"max huge 10": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 4000000.0,
+"input kept": true,
+"best": 4000000.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": false,
+"weight": 4000000.0,
+"input kept": true,
+"best": 4000000.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 4000000.0,
+"input kept": true,
+"best": 4000000.0,
+"right": true
+}
+],
+"min huge 12": [
+{
+"error": "NetworkXException: No minimum spanning arborescence in G.",
+"input kept": false,
+"best": null,
+"right": true
+},
+{
+"error": "NetworkXException: No minimum spanning arborescence in G.",
+"input kept": true,
+"best": null,
+"right": true
+},
+{
+"error": "NetworkXException: No minimum spanning arborescence in G.",
+"input kept": false,
+"best": null,
+"right": true
+}
+],
+"issue": [
+{
+"tree": true,
+"exact weights": true,
+"weight": 31.0,
+"input kept": false,
+"best": 31.0,
+"right": true
+},
+{
+"tree": true,
+"exact weights": true,
+"weight": 31.0,
+"input kept": true,
+"best": 31.0,
+"right": true
+},
+{
+"error": "NetworkXException: No minimum spanning arborescence in G.",
+"input kept": false,
+"best": 31.0,
+"right": false
+}
+]
+}
 }
 }
